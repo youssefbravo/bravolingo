@@ -1,0 +1,215 @@
+== B1.1 | Although, and men with an N
+s: Although | *obwohl* means although. It kicks the verb to the end, just like *weil*.
+x: Ich gehe raus, **obwohl** es **regnet**. | I'm going out although it's raining.
+q: Er arbeitet, obwohl er krank ___ | ist. / ist heute. / sein. | Verb last.
+s: Some men get an -n | A small group of male words adds *-n* or *-en* everywhere except when he is the doer. Most end in E, like *Kollege*.
+x: **Der** Kollege kommt. | The colleague is coming.
+x: Ich sehe **den** Kolleg**en**. | I see the colleague.
+x: Ich spreche mit **dem** Nachbar**n**. | I'm talking to the neighbour.
+q: Ich kenne den ___ | Studenten. / Student. / Students. | *Student* is in the club: *den Studenten*.
+rule: obwohl: verb at the **end**
+rule: Kollege, Nachbar, Student, Herr: add **-n** or **-en**
+rule: Only the **doer** has no extra N
+trick: Trotzdem starts a new sentence, obwohl kicks the verb.
+
+== B1.2 | The storyteller's past
+s: The past in books | In conversation Germans say *ich habe gemacht*. In books and news they use a shorter past. Regular verbs add *-te*.
+x: Er **machte** die Tür auf. | He opened the door.
+x: Sie **wohnten** in Wien. | They lived in Vienna.
+q: Sie (she) ___ zwei Jahre in Rom. | lebte / lebtet / gelebt | Regular: add *-te*.
+s: Irregular ones change inside | Like English go, went. I and he have no ending at all.
+x: gehen → er **ging** | go → he went
+x: kommen → sie **kam** | come → she came
+x: sehen → ich **sah** | see → I saw
+q: Es war einmal ein König. Er ___ traurig. | war / warte / wart | Once upon a time: *er war*.
+rule: Speaking: **habe gemacht**. Writing: **machte**
+rule: Regular: add **-te**
+rule: Irregular: new vowel, **no** ending for ich and er
+trick: Swim, swam. Schwimmen, schwamm. English often shows you the vowel.
+
+== B1.3 | First this, then that
+s: Before, after, while | *bevor* is before, *nachdem* is after, *während* is while. All three kick the verb to the end.
+x: **Bevor** ich gehe, **esse** ich. | Before I go, I eat.
+x: **Während** ich koche, **höre** ich Musik. | While I cook, I listen to music.
+q: ___ ich dusche, singe ich. | Während / Nachdem / Seit | Both at once: *während*.
+s: The past before the past | Two things happened. Which came first? The earlier one takes *hatte* or *war* plus the past form.
+x: Nachdem ich **gegessen hatte**, ging ich los. | After I had eaten, I left.
+q: Der Zug ___ schon abgefahren, als ich kam. | war / hatte / ist | It moved, and it was earlier: *war abgefahren*.
+rule: bevor, nachdem, während: verb at the **end**
+rule: The earlier past: **hatte** or **war** + past form
+rule: After nachdem go **one step** back in time
+trick: Two pasts? Send the older one further back with had.
+
+== B1.4 | Of the, formally
+s: Of the | The car of my boss. For *der* and *das* words use *des* and add S to the noun. For *die* words and plurals use *der*.
+x: das Büro **des** Chef**s** | the boss's office
+x: das Ende **der** Woche | the end of the week
+q: der Name ___ Firma (die Firma) | der / des / die | A *die* word turns into *der*.
+s: Because of, despite, during | In formal German these take the same form.
+x: **wegen des** Wetter**s** | because of the weather
+x: **trotz des** Regen**s** | despite the rain
+q: während ___ Gesprächs (das Gespräch) | des / der / dem | *das* becomes *des*, and the noun gets S.
+rule: der and das → **des** + s
+rule: die and plural → **der**
+rule: wegen, trotz, während + **genitive**
+trick: The S of "boss's" lands twice in German: deS ChefS.
+
+== B1.5 | If I were rich
+s: If I were | For dreams use *wäre*, *hätte* and *würde*. They mean were, had and would.
+x: Wenn ich reich **wäre**, **würde** ich reisen. | If I were rich, I would travel.
+q: Wenn ich mehr Zeit ___, würde ich malen. | hätte / habe / wäre | If I had: *hätte*.
+s: Too late now | When the chance is gone, use *hätte* or *wäre* with the past form.
+x: Ich **hätte** das nicht **gekauft**. | I wouldn't have bought that.
+x: Ich **wäre** früher **gekommen**. | I would have come earlier.
+q: Wenn ich das gewusst ___, ... | hätte / wäre / würde | If I had known: *gewusst hätte*.
+rule: Dream: **wäre**, **hätte**, **würde**
+rule: Missed chance: hätte or wäre + **past form**
+rule: Wenn: verb at the **end**
+trick: Two dots mean it isn't real.
+
+== B1.6 | The more, the better
+s: The more, the better | Two halves, two comparisons. The first starts with *je* and ends with its verb. The second starts with *desto* and the verb follows.
+x: **Je** mehr ich übe, **desto** besser **spreche** ich. | The more I practise, the better I speak.
+q: Je länger ich warte, desto ___ | nervöser werde ich. / ich werde nervöser. / werde ich nervöser. | *desto*, comparison, verb.
+s: Three ways to give advice | From soft to direct.
+x: Du **solltest** mehr trinken. | You should drink more.
+x: **An deiner Stelle** würde ich schlafen. | If I were you, I'd sleep.
+x: **Wie wäre es mit** einem Spaziergang? | How about a walk?
+q: An deiner Stelle ___ ich zum Arzt gehen. | würde / werde / will | If I were you I would: *würde*.
+rule: je + verb at the **end**
+rule: desto + comparison + **verb**
+rule: If I were you: an deiner **Stelle**
+trick: Je kicks, desto kisses the verb.
+
+== B1.7 | To, in, on, at: places
+s: Going there | Cities and most countries take *nach*. Buildings and countries with *die* take *in*. People take *zu*.
+x: Ich fahre **nach** Hamburg. | I'm going to Hamburg.
+x: Ich fahre **in die** Schweiz. | I'm going to Switzerland.
+x: Ich gehe **zu** meiner Oma. | I'm going to my grandma's.
+q: Wir fliegen ___ Türkei. | in die / nach / zu der | *die Türkei* has a *die*, so *in die*.
+s: Water, islands and mountains | To the sea is *ans*. To an island is *auf*. To the mountains is *in die*.
+x: Wir fahren **ans** Meer. | We're going to the sea.
+x: Wir fahren **auf** eine Insel. | We're going to an island.
+q: Im Winter fahren wir ___ Berge. | in die / auf den / nach | Into the mountains: *in die Berge*.
+s: Being there | When you are already there, it's a dot, so use the dative.
+x: Ich bin **am** Meer. | I'm at the sea.
+x: Ich bin **in der** Schweiz. | I'm in Switzerland.
+q: Ich bin ___ Meer. | am / ans / im | Already there: *am Meer*.
+rule: Cities and countries: **nach**
+rule: Countries with die: **in die**
+rule: People: **zu**
+trick: Nach for names on a map, zu for people, in for things with walls.
+
+== B1.8 | Was done, must be done
+s: Passive in the past | Is built becomes was built. Just put *werden* into the past.
+x: Das Haus **wird gebaut**. | The house is being built.
+x: Das Haus **wurde gebaut**. | The house was built.
+x: Das Haus **ist gebaut worden**. | The house has been built.
+q: Die Bäume ___ 1990 gepflanzt. | wurden / werden / waren gewesen | Past passive: *wurden*.
+s: Must be done | With must and can, put the past form and *werden* at the end.
+x: Der Müll **muss getrennt werden**. | The rubbish must be sorted.
+q: Das Wasser kann ___ | getrunken werden. / werden getrunken. / trinken werden. | Past form first, then *werden*.
+s: By whom? | By a person is *von*. By a cause or a method is *durch*.
+x: **von** einem Kind gefunden | found by a child
+x: **durch** Feuer zerstört | destroyed by fire
+q: Der Wald wurde ___ einen Sturm zerstört. | durch / von / mit | A cause: *durch*.
+rule: Was done: **wurde** + past form
+rule: Must be done: muss + past form + **werden**
+rule: Person **von**, cause **durch**
+trick: Only werden travels in time. The past form never changes.
+
+== B1.9 | Pairs that belong together
+s: Both, neither, either | These come in twos. Open with one, close with the other.
+x: **sowohl** Deutsch **als auch** Englisch | both German and English
+x: **weder** Zeit **noch** Geld | neither time nor money
+x: **entweder** heute **oder** morgen | either today or tomorrow
+q: Ich habe weder Hunger ___ Durst. | noch / oder / und | Neither, nor: *weder, noch*.
+s: Not only, and yes but | The next two make you sound very fluent in a discussion.
+x: Er ist **nicht nur** klug, **sondern auch** nett. | He's not only clever but also nice.
+x: Das ist **zwar** teuer, **aber** gut. | It is expensive, but good.
+q: Der Kurs ist zwar schwer, ___ er macht Spaß. | aber / sondern / oder | *zwar* is always followed by *aber*.
+rule: neither, nor = weder ... **noch**
+rule: not only, but also = nicht nur ... **sondern auch**
+rule: true, but = zwar ... **aber**
+trick: Weder noch: we-DER, no-CH. Both words say no.
+
+== B1.10 | He said that...
+s: Easy ways to report | In conversation, use *dass*, or just say it without. You can also blame someone with *laut*.
+x: Er sagt, **dass** er krank **ist**. | He says that he's ill.
+x: Er sagt, er **ist** krank. | He says he's ill.
+x: **Laut** Polizei gab es zwei Verletzte. | According to the police two people were hurt.
+q: ___ Wetterbericht regnet es morgen. | Laut / Dass / Ob | According to: *laut*.
+s: The voice of the news | Newspapers use a special form that means: he says so, not us. For he and she, it ends in E.
+x: Er sagt, er **sei** krank. | He says he is ill.
+x: Sie sagt, sie **habe** keine Zeit. | She says she has no time.
+q: In the news: Der Minister sagt, er ___ zufrieden. | sei / ist gewesen / sein | News style of is: *sei*.
+rule: Talking: **dass** + verb at the end
+rule: News: er **sei**, er **habe**
+rule: According to = **laut**
+trick: Sei means "that's what they say".
+
+== B1.11 | Keeping long sentences in order
+s: Two walls | A German sentence has two walls. The verb in seat two is the left wall. The second verb part is the right wall. Everything else goes between them.
+x: Ich **habe** gestern im Park einen Freund **getroffen**. | I met a friend in the park yesterday.
+q: Which is right? | Ich muss heute lange arbeiten. / Ich muss arbeiten heute lange. / Ich heute muss lange arbeiten. | The second verb is the right wall.
+s: When, why, how, where | In the middle, the order is time, reason, manner, place. English often does the opposite.
+x: Ich fahre **morgen** **wegen der Arbeit** **mit dem Zug** **nach Köln**. | I'm going to Cologne by train tomorrow for work.
+q: Ich gehe ___ | heute Abend ins Kino. / ins Kino heute Abend. / ins heute Abend Kino. | Time before place.
+s: Two things in a row | First the person who gets it, then the thing. If the thing is just it, then it goes first.
+x: Ich gebe **dem Mann** **das Buch**. | I give the man the book.
+x: Ich gebe **es** **ihm**. | I give it to him.
+q: Ich zeige ___ | dir die Stadt. / die Stadt dir. / dich die Stadt. | Person first, then the thing.
+rule: Verb two on the left, second verb on the **right**
+rule: Middle: time, reason, manner, **place**
+rule: Person before **thing**
+trick: Te-Ka-Mo-Lo: temporal, kausal, modal, lokal. Germans learn it in school.
+
+== B1.12 | Adding details to anything
+s: After everything and nothing | After *alles*, *nichts*, *etwas* and *das*, the linking word is *was*.
+x: Das ist **alles, was** ich **weiß**. | That's all I know.
+q: Es gibt nichts, ___ ich lieber mache. | was / das / dass | After *nichts* comes *was*.
+s: Places take wo | Talking about a place? Then *wo* is always right.
+x: die Stadt, **wo** ich **wohne** | the city where I live
+q: Der Ort, ___ wir uns trafen | wo / was / wer | A place: *wo*.
+s: Whose | Whose is *dessen* for a man or a *das* word, and *deren* for a woman or plural.
+x: der Mann, **dessen** Hund bellt | the man whose dog is barking
+x: die Frau, **deren** Auto dort steht | the woman whose car is there
+q: Die Band, ___ Musik ich liebe (die Band) | deren / dessen / der | *die Band*, so *deren*.
+rule: alles, nichts, etwas + **was**
+rule: Places: **wo**
+rule: whose = **dessen**, and for die words **deren**
+trick: Dessen has the double S from "his", deren the R from "her".
+
+== B1.13 | The tiny words
+s: Words you can't translate | Germans put tiny words into sentences to add feeling. Without them you are correct, but you sound like a robot.
+x: Komm **doch** mit! | Come on, join us! (friendly push)
+x: Warte **mal**! | Hang on a sec! (casual)
+q: You want to sound friendly: Setz dich ___ | doch! / nicht! / nie! | *doch* makes it a warm invitation.
+s: Surprise, or shared knowledge | *ja* in the middle means we both know this, or: I'm surprised. *denn* makes questions friendly and curious.
+x: Das ist **ja** toll! | Wow, that's great!
+x: Was machst du **denn** hier? | What are you doing here?
+q: Friendly, curious: Wie heißt du ___? | denn / eben / halt | In questions, *denn* sounds curious.
+s: That's how it is | *halt* and *eben* mean: nothing we can do about it.
+x: Das ist **halt** so. | That's just how it is.
+q: Dann nehmen wir ___ den Bus. (nothing else to do) | eben / denn / wohl kaum | Accepting it: *eben* or *halt*.
+rule: Friendly push: **doch**
+rule: Curious question: **denn**
+rule: That's life: **halt**, **eben**
+trick: They live in the middle, right after the verb and the small words. Never at the front.
+
+== B1.14 | Winning an argument
+s: Five bricks | A good opinion has five bricks: say it, give a reason, give an example, admit the other side, finish.
+x: **Ich bin der Meinung, dass** ... | I'm of the opinion that ...
+x: **Ein Beispiel dafür ist** ... | An example of this is ...
+q: Which brick is "Zum Beispiel"? | example / reason / ending | *Zum Beispiel* means for example.
+s: Admit, then turn | You win people over by admitting something first. Then turn it round.
+x: **Einerseits** ist das teuer, **andererseits** ist es gut. | On the one hand it's expensive, on the other it's good.
+q: Einerseits ist die Stadt laut, ___ ist sie spannend. | andererseits / deshalb / weil | On the other hand: *andererseits*.
+s: Disagree nicely | Germans are direct, but these keep it friendly.
+x: **Da bin ich anderer Meinung.** | I see it differently.
+x: **Das stimmt schon, aber** ... | That's true, but ...
+q: Politest way to disagree? | Da bin ich anderer Meinung. / Quatsch! / Nein, falsch! | Firm but polite.
+rule: Opinion: Ich bin der **Meinung**, dass ...
+rule: On the one hand, on the other: einerseits, **andererseits**
+rule: Disagree: Da bin ich **anderer** Meinung
+trick: Five fingers: opinion, reason, example, other side, ending.

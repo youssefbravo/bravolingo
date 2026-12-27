@@ -1,0 +1,161 @@
+== B2.1 | Turning verbs into nouns
+s: The easiest noun in German | Take any verb, write it with a capital letter, put *das* in front. Done.
+x: lesen → **das Lesen** | to read → reading
+x: **Beim Kochen** höre ich Radio. | While cooking I listen to the radio.
+q: rauchen → ___ ist verboten. | Das Rauchen / Der Rauchen / Die Rauchen | Verbs used as nouns are always *das*.
+s: Serious texts love nouns | Many verbs also have a noun in *ung*. It is always *die*. What was the object now follows with *der* or *des*.
+x: Man **prüft** die Daten. → **die Prüfung** der Daten | checking the data
+q: entwickeln → | die Entwicklung / das Entwicklung / der Entwicklung | Words in *ung* are always *die*.
+s: Swap the sentence for a phrase | A whole because sentence can become two words.
+x: weil es regnete → **wegen des Regens** | because it rained → because of the rain
+q: bevor wir abfahren → | vor der Abfahrt / nach der Abfahrt / wegen der Abfahrt | Before the departure: *vor der Abfahrt*.
+rule: Verb as a noun: always **das**
+rule: Nouns in -ung: always **die**
+rule: While doing = **beim** + verb noun
+trick: Speaking lives from verbs, offices live from -ung.
+
+== B2.2 | The running man
+s: Running or done | Add D to a verb and it means doing it right now. Use the past form and it means already done.
+x: das **weinende** Kind | the crying child
+x: das **gekochte** Ei | the boiled egg
+q: das ___ Wasser (it is boiling now) | kochende / gekochte / kochen | Right now: verb plus D.
+s: They behave like adjectives | They stand before the noun and take the normal endings.
+x: ein **schlafender** Hund | a sleeping dog
+x: die **geschlossene** Tür | the closed door
+q: ein lächelnd___ Mann | er / es / e | *der Mann* after *ein*: *-er*.
+s: The long sandwich | In newspapers, a whole sentence can hide between *der* and its noun. Find *der*, jump to the noun, then read the middle.
+x: der **gestern eröffnete** Park | the park that was opened yesterday
+q: das von Kindern gemalte Bild. What is it about? | a picture / children / a painter | *das* belongs to *Bild*. The rest is filling.
+rule: Happening now: verb + **d**
+rule: Already done: the **past form**
+rule: Long ones: jump from der to the **noun**
+trick: D for "doing".
+
+== B2.3 | How sure are you?
+s: Guess with must, may, could | The same small verbs show how sure you are. From very sure to just maybe.
+x: Er **muss** zu Hause sein. | He must be at home. (very sure)
+x: Er **dürfte** zu Hause sein. | He's probably at home.
+x: Er **könnte** zu Hause sein. | He could be at home. (maybe)
+q: The lights are on. You're nearly certain. Sie ___ da sein. | muss / könnte / darf | Almost certain: *muss*.
+s: Guessing about the past | Put the past form and *haben* or *sein* at the end.
+x: Er **muss** es **vergessen haben**. | He must have forgotten it.
+q: Sie könnte den Zug ___ | verpasst haben. / verpassen haben. / haben verpasst. | Past form, then *haben*.
+s: They say, he claims | *soll* means people say so. *will* means he claims it himself, and you doubt it.
+x: Er **soll** reich **sein**. | He is said to be rich.
+x: Er **will** nichts **gewusst haben**. | He claims he knew nothing.
+q: Das Restaurant ___ sehr gut sein. (people say) | soll / will / darf | People say so: *soll*.
+rule: Sure **muss**, probably **dürfte**, maybe **könnte**
+rule: People say: **soll**
+rule: He claims: **will**
+trick: Soll is gossip, will is an excuse.
+
+== B2.4 | Avoiding the passive
+s: Can be done | Instead of the passive you can use *lässt sich* plus the verb. Germans find it elegant.
+x: Das Problem **lässt sich lösen**. | The problem can be solved.
+q: Die Tür lässt sich nicht ___ | öffnen. / geöffnet. / zu öffnen. | Plus the basic verb.
+s: Is to be done | *ist* with *zu* can mean can be, or must be. The situation tells you which.
+x: Das **ist** leicht **zu verstehen**. | That's easy to understand.
+x: Der Antrag **ist** bis Montag **abzugeben**. | The form must be handed in by Monday.
+q: Die Regeln sind ___ | zu beachten. / beachten. / beachtet zu. | *sind* plus *zu* plus verb.
+s: Able | The ending *bar* means able, like English washable.
+x: Das ist mach**bar**. | That's doable.
+x: Das Wasser ist trink**bar**. | The water is drinkable.
+q: It can be paid, it's affordable: | bezahlbar / bezahlend / bezahllos | *bar* means able.
+rule: can be done = **lässt sich** + verb
+rule: is to be done = **ist zu** + verb
+rule: -able = **-bar**
+trick: Bar as in "I'm able to go to the bar".
+
+== B2.5 | Verbs in a suit
+s: One verb becomes two words | In news and offices, a simple verb puts on a suit: a noun plus a small verb. You must learn these as one piece.
+x: entscheiden → eine Entscheidung **treffen** | to make a decision
+x: fragen → eine Frage **stellen** | to ask a question
+q: eine Entscheidung ___ | treffen / machen / stellen | In German you meet a decision.
+s: More suits you will see daily | Don't translate word by word. Picture the whole phrase.
+x: in Kraft **treten** | to come into force
+x: zur Verfügung **stehen** | to be available
+q: Das Gesetz ___ morgen in Kraft. | tritt / stellt / nimmt | *in Kraft treten*.
+rule: make a decision = eine Entscheidung **treffen**
+rule: ask a question = eine Frage **stellen**
+rule: be available = zur Verfügung **stehen**
+trick: When you talk, use the plain verb. When you write to an office, use the suit.
+
+== B2.6 | How, and with what result
+s: By doing | *indem* tells how you do it. The verb goes to the end.
+x: Man spart Geld, **indem** man selbst **kocht**. | You save money by cooking yourself.
+q: Du lernst schneller, ___ du laut sprichst. | indem / obwohl / sodass | By speaking: *indem*.
+s: So that | *sodass* gives the result.
+x: Es war laut, **sodass** ich nicht schlafen **konnte**. | It was loud, so I couldn't sleep.
+q: Er sprach leise, ___ ihn niemand hörte. | sodass / indem / damit | That was the result: *sodass*.
+s: Without doing | Same person in both parts? Use *ohne* and *zu*. Two different people? Use *ohne dass*.
+x: Er ging, **ohne** etwas **zu sagen**. | He left without saying anything.
+x: Er ging, **ohne dass** ich es **merkte**. | He left without me noticing.
+q: Sie ging, ohne sich ___ | zu verabschieden. / verabschieden. / verabschiedet. | Same person: *ohne ... zu*.
+rule: by doing = **indem**
+rule: with the result that = **sodass**
+rule: without doing = **ohne ... zu**
+trick: Indem is how, sodass is so what.
+
+== B2.7 | Cracking monster words
+s: Read from the right | Long words look scary, but the last part tells you what it is. Start there and walk left.
+x: die Kranken**versicherung** | insurance ... for the ill: health insurance
+x: die Umwelt**verschmutzung** | pollution ... of the environment
+q: What is a Handschuhfachlampe? | a lamp / a glove / a shelf | The last part is *Lampe*. It's the lamp in the glove box.
+s: Endings tell you the type | *ung*, *heit* and *keit* are things. *lich*, *ig* and *bar* describe. *ieren* is a verb.
+x: die Möglich**keit** | the possibility
+x: mög**lich** | possible
+q: Wissenschaftlich is | a describing word / a thing / a verb | *lich* describes: scientific.
+s: Monster sentences | First find the verb in seat two. Then find the second verb at the end. Then ask: who does it? Skip the rest at first.
+x: Die Forscher **haben** nach langer Arbeit ein Mittel **entdeckt**. | After long work the researchers have discovered a remedy.
+q: What do you look for first? | the verb / the longest word / the last comma | The verb holds the sentence together.
+rule: Long words: start at the **end**
+rule: -ung, -heit, -keit: always **die**
+rule: Long sentences: find the **verb** first
+trick: Eat the monster from the tail.
+
+== B2.8 | Only if, unless
+s: In case, provided that | *falls* means in case. *sofern* means provided that. Both kick the verb to the end.
+x: **Falls** es **regnet**, bleiben wir hier. | In case it rains, we'll stay here.
+q: ___ du Hilfe brauchst, ruf mich an. | Falls / Obwohl / Sodass | In case: *falls*.
+s: Unless | *es sei denn* means unless. After it comes a normal sentence.
+x: Ich komme, **es sei denn**, ich **bin** krank. | I'll come unless I'm ill.
+q: Wir gehen wandern, ___, es regnet. | es sei denn / falls / obwohl | Unless it rains: *es sei denn*.
+s: If without if | Put the verb first and you can drop if. English does it too: had I known.
+x: **Hätte** ich Zeit, würde ich kommen. | Had I time, I would come.
+q: Same meaning as "Wenn es regnet, ..." | Regnet es, ... / Es regnet, ... / Dass es regnet, ... | Verb first replaces *wenn*.
+rule: in case = **falls**
+rule: unless = **es sei denn**
+rule: Verb first can replace **wenn**
+trick: Falls: if it falls from the sky.
+
+== B2.9 | Three ways to say it
+s: Street, normal, formal | The same idea has three outfits. Pick the one that fits the person in front of you.
+x: Ich hab **keinen Bock**. | I can't be bothered. (street)
+x: Ich habe **keine Lust**. | I don't feel like it. (normal)
+x: Ich habe **kein Interesse**. | I'm not interested. (formal)
+q: You write to your landlord. Which outfit? | formal / street / slang | Letters to people you don't know: formal.
+s: Put something else first | Good writers don't start every sentence with the person. Put what matters into seat one. The verb still follows.
+x: **Besonders gut** **gefällt** mir das Ende. | What I like most is the ending.
+q: Diesen Film ___ | habe ich schon gesehen. / ich habe schon gesehen. / schon ich habe gesehen. | The film is in seat one, the verb is next.
+rule: Match the outfit to the **person**
+rule: Put what matters in seat **one**
+rule: Then comes the **verb**, always
+trick: Clothes and words: jeans, shirt, suit.
+
+== B2.10 | How Germans really sound
+s: Sounds disappear | In fast speech Germans swallow the ends. *ich habe* becomes *ich hab*. *nicht* becomes *nich*. It is not wrong. It is normal.
+x: **Ich hab** keine Zeit. | I've got no time.
+x: **Haste** mal 'ne Minute? | Got a minute? (hast du)
+q: Kommste mit? means | Kommst du mit? / Kommt er mit? / Komm mit! | *kommste* is *kommst du*.
+s: Buy yourself time | Nobody speaks without pauses. Use German fillers and you sound fluent while you think.
+x: **Na ja**, wie soll ich sagen ... | Well, how shall I put it ...
+x: **Sag mal**, ... | Say, tell me ...
+q: You need a second to think. Say | Na ja, also ... / Stopp! / Fertig! | *Na ja* and *also* buy you time.
+s: Rescue sentences | If you don't understand, don't switch to English. Use these.
+x: **Wie meinst du das?** | What do you mean by that?
+x: **Kannst du das anders sagen?** | Can you say that differently?
+q: Best way to stay in German? | Kannst du das anders sagen? / Sorry, English please? / Ich verstehe nichts! | You keep the conversation going.
+rule: ich habe → ich **hab**
+rule: hast du → **haste**
+rule: Didn't get it? Wie **meinst** du das?
+trick: Germans mumble the ends. Listen for the beginnings.

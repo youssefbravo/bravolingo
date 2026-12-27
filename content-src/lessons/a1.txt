@@ -1,0 +1,454 @@
+== L1 | Saying who you are
+s: Verbs change with the person | In English you say I come, but he comes. German does this for every person. Cut off the *en* at the end of the verb, then add a new ending.
+x: Ich komm**e** aus Ägypten. | I come from Egypt.
+x: Du komm**st** aus Berlin. | You come from Berlin.
+x: Er komm**t** aus Spanien. | He comes from Spain.
+q: du wohn___ | st / e / t | *du* always wants *-st*: *du wohnst*.
+s: I am, you are | The verb to be is irregular in German, just like in English. You will use it a hundred times a day, so learn it as a little song.
+x: Ich **bin** Tom. | I am Tom.
+x: Du **bist** nett. | You are nice.
+x: Sie **ist** aus Wien. | She is from Vienna.
+q: Ich ___ neu hier. | bin / ist / bist | I am is *ich bin*.
+s: The verb sits in seat two | Think of a German sentence as a row of seats. The verb always takes the second seat. Whatever you put first, the verb does not move.
+x: Ich **wohne** in Berlin. | I live in Berlin.
+x: In Berlin **wohne** ich. | In Berlin is where I live.
+x: Wo **wohnst** du? | Where do you live?
+q: Which one is right? | In Berlin wohne ich. / In Berlin ich wohne. / Ich in Berlin wohne. | *In Berlin* is seat one, so the verb *wohne* must be seat two.
+s: Two words for you | Germans have a friendly you and a polite you. Use *du* with friends, family and other students. Use *Sie* with strangers, at the doctor and in offices.
+x: Wie heißt **du**? | What's your name? (friendly)
+x: Wie heißen **Sie**? | What's your name? (polite)
+q: You talk to an official in an office. You say | Sie / du / er | Strangers and officials get the polite *Sie*.
+rule: ich **-e**, du **-st**, er and sie **-t**
+rule: ich **bin**, du **bist**, er **ist**
+rule: The verb is always in seat **two**
+trick: Clap it like a beat: E, S T, T. E, S T, T.
+
+== L2 | Everyone else, and saying not
+s: We, you all, they | You know I, you and he. Now the group. We and they simply use the full verb, exactly as it stands in the dictionary.
+x: Wir arbeit**en** heute. | We are working today.
+x: Ihr arbeit**et** viel. | You all work a lot.
+x: Sie arbeit**en** in Berlin. | They work in Berlin.
+q: Wir ___ in Köln. | wohnen / wohnt / wohnst | *wir* uses the full verb: *wohnen*.
+s: Jobs need no a | In English you are a teacher. In German you are simply teacher. For a woman, most jobs add the letters *-in*.
+x: Ich bin **Koch**. | I am a cook. (man)
+x: Ich bin **Köchin**. | I am a cook. (woman)
+q: She is a teacher. | Sie ist Lehrerin. / Sie ist eine Lehrer. / Sie ist Lehrer. | No word for a, and a woman is *Lehrerin*.
+s: Saying not | The word for not is *nicht*. It comes after the verb, right before the thing you are saying no to.
+x: Ich arbeite **nicht** hier. | I don't work here.
+x: Das ist **nicht** richtig. | That is not right.
+q: I don't live in Bonn. | Ich wohne nicht in Bonn. / Ich nicht wohne in Bonn. / Nicht ich wohne in Bonn. | Verb first, then *nicht*, then the thing you deny.
+s: As, at and in | Three little words go with work. *als* means as a job, *bei* means at a company, and *in* means in a city.
+x: Ich arbeite **als** Kellner. | I work as a waiter.
+x: Ich arbeite **bei** Siemens. | I work at Siemens.
+q: Er arbeitet ___ Ingenieur. | als / bei / in | A job title goes with *als*.
+rule: wir and sie = the **full** verb
+rule: Jobs: **no** word for a
+rule: nicht stands **right before** what you deny
+trick: Als = as. They both start with A and end with S.
+
+== L3 | My family, and yes, no, doch
+s: My and your | My is *mein* and your is *dein*. For a woman or for several people, add an E. That is the whole trick.
+x: Das ist **mein** Vater. | That is my father.
+x: Das ist **meine** Mutter. | That is my mother.
+x: Das sind **meine** Eltern. | Those are my parents.
+q: Das ist ___ Schwester. | meine / mein / dein | A sister is female, so add E: *meine Schwester*.
+s: To have | *haben* means to have. The B disappears for you and he. You also use it for things English says differently, like being hungry.
+x: Ich **habe** zwei Brüder. | I have two brothers.
+x: Du **hast** Zeit. | You have time.
+x: Er **hat** Hunger. | He is hungry.
+q: Du ___ eine Schwester. | hast / habst / hat | The B drops out: *du hast*.
+s: Yes or no questions | To ask a yes or no question, put the verb first. That is all. German has no extra word like do or does.
+x: **Sprichst** du Deutsch? | Do you speak German?
+x: **Hast** du Kinder? | Do you have children?
+q: Do you live here? | Wohnst du hier? / Du wohnst hier? / Tust du hier wohnen? | The verb jumps to the front: *Wohnst du hier?*
+s: The magic word doch | Someone asks a question with not in it, and you want to say: yes, I do! Then you don't say *ja*. You say *doch*. English has no word for it.
+x: Hast du **keinen** Hunger? **Doch**! | Aren't you hungry? Yes, I am!
+q: Sprichst du nicht Deutsch? You do! | Doch! / Ja! / Nein! | A question with not, and you disagree: *doch*.
+rule: Female or plural: mein + **e**
+rule: Yes or no question: the **verb** comes first
+rule: Yes to a "not" question: **doch**
+trick: Doch is the "Oh yes I do!" button.
+
+== L4 | Der, die, das
+s: Every thing has a colour | In German every noun belongs to one of three groups. In this app each group has a colour. *der* is blue, *die* is pink, *das* is green.
+x: **der** Tisch | the table
+x: **die** Lampe | the lamp
+x: **das** Bett | the bed
+q: Is there logic in why a table is der? | Mostly no / Yes, tables are men / Yes, it's the size | It's mostly habit. So always learn the noun together with its little word.
+s: The ending gives it away | Often the end of the word tells you the group. Words ending in E are mostly *die*. Words ending in *-chen* are always *das*.
+x: **die** Lamp**e** | the lamp
+x: **das** Mäd**chen** | the girl
+q: ___ Tasche | die / der / das | It ends in E, so it is most likely *die*.
+s: It is not always it | When you talk about a thing again, English says it. German uses he, she or it, matching the group. The table is he. The lamp is she.
+x: Der Tisch ist neu. **Er** ist groß. | The table is new. It is big.
+x: Die Lampe ist alt. **Sie** ist schön. | The lamp is old. It is beautiful.
+q: Das Sofa ist teuer. ___ kostet 900 Euro. | Es / Er / Sie | *das* becomes *es*.
+rule: der → **er**
+rule: die → **sie**
+rule: das → **es**
+trick: Listen to the last letter. deR and eR, diE and siE, daS and eS.
+
+== L5 | A, and not a
+s: New thing, known thing | The first time you mention something, say a: *ein*. The next time everybody knows it, so you say the.
+x: Das ist **ein** Schlüssel. **Der** Schlüssel ist klein. | That is a key. The key is small.
+q: You see something for the first time: Das ist ___ Lampe. | eine / die / der | New thing, so a: *eine Lampe*.
+s: Ein or eine | *der* and *das* words take *ein*. *die* words take *eine*, with an E. You already know that E from my mother.
+x: **ein** Stift | a pen
+x: **ein** Buch | a book
+x: **eine** Tasche | a bag
+q: ___ Brille | eine / ein / einer | *die Brille*, so *eine Brille*.
+s: Not a | To say not a, put a K in front. *ein* becomes *kein*, *eine* becomes *keine*. Easy.
+x: Das ist **kein** Stift. | That is not a pen.
+x: Ich habe **keine** Zeit. | I have no time.
+q: I don't have a bag. | Ich habe keine Tasche. / Ich habe nicht Tasche. / Ich habe nicht eine Tasche. | Not a is one word: *keine*.
+rule: der and das → **ein**
+rule: die → **eine**
+rule: Not a = **k** + ein
+trick: Kein is ein with a K for "Knocked out".
+
+== L6 | One and many, and who gets it
+s: Many things | English mostly adds an S for many. German has five ways. So learn the plural with the word. The good news: in the plural, "the" is always *die*.
+x: der Tisch, **die** Tisch**e** | the table, the tables
+x: die Lampe, **die** Lampe**n** | the lamp, the lamps
+x: das Handy, **die** Handy**s** | the phone, the phones
+q: die Tasche, die ___ | Taschen / Tasches / Tasche | Words ending in E add an N.
+s: Who does it, who gets it | In a sentence somebody does something, and something receives it. I have a pen. I am the doer. The pen receives. Germans mark the receiver. They call it accusative.
+x: Ich habe **einen** Stift. | I have a pen.
+q: Ich brauche den Computer. Which one is the receiver? | the computer / I / nobody | I need it. The computer receives the needing.
+s: Only der changes | Here is the best news of the day. Only the blue words change. *der* becomes *den*, and *ein* becomes *einen*. *die* and *das* stay exactly the same.
+x: Ich suche **den** Schlüssel. | I'm looking for the key.
+x: Ich suche **die** Tasche. | I'm looking for the bag.
+x: Ich suche **das** Buch. | I'm looking for the book.
+q: Ich habe ___ Drucker. (der Drucker) | einen / ein / eine | A blue word that receives: *einen*.
+rule: The for many things is always **die**
+rule: Receiver: der → **den**, ein → **einen**
+rule: die and das **don't change**
+trick: The blue man gets hit, so he says "nnn". deN, eineN.
+
+== L7 | I can
+s: Can is short | *können* means can. I and he are the same, and they have no ending at all.
+x: Ich **kann** schwimmen. | I can swim.
+x: Er **kann** gut kochen. | He can cook well.
+x: Du **kannst** singen. | You can sing.
+q: Sie (she) ___ Gitarre spielen. | kann / kannt / können | I and she are the same: *kann*.
+s: The sandwich | Now the most German thing of all. Can sits in seat two, and the other verb goes to the very end. Everything else is the filling in between.
+x: Ich **kann** heute nicht **kommen**. | I can't come today.
+x: **Kannst** du Klavier **spielen**? | Can you play the piano?
+q: I can speak German well. | Ich kann gut Deutsch sprechen. / Ich kann sprechen gut Deutsch. / Ich sprechen kann gut Deutsch. | The second verb waits at the very end.
+s: Liking to do something | To say you like doing something, use the normal verb and add *gern*.
+x: Ich koche **gern**. | I like cooking.
+x: Ich tanze **nicht gern**. | I don't like dancing.
+q: I like to read. | Ich lese gern. / Ich gern lese. / Ich mag lese. | Normal verb, then *gern*.
+rule: ich kann, er **kann** (the same)
+rule: Can in seat two, the other verb at the **end**
+rule: Like doing it = verb + **gern**
+trick: Sandwich: verb on top, verb at the bottom, filling in the middle.
+
+== L8 | When?
+s: Three small words | Clock times take *um*. Days take *am*. Months take *im*.
+x: **um** acht Uhr | at eight o'clock
+x: **am** Montag | on Monday
+x: **im** Mai | in May
+q: ___ Freitag | am / um / im | Days take *am*.
+s: Time first? The verb stays | You can start a sentence with the time. Then the person moves behind the verb, because the verb never leaves seat two.
+x: Am Montag **habe** ich Zeit. | On Monday I have time.
+q: Heute ___ | arbeite ich. / ich arbeite. / arbeiten ich. | *Heute* is seat one, so the verb is next.
+s: Careful with half | *halb acht* does not mean half past eight. It means half of the way to eight. So it is seven thirty.
+x: Es ist **halb acht**. | It is seven thirty.
+q: halb drei is | 2:30 / 3:30 / 3:00 | Halfway to three: two thirty.
+rule: Clock **um**, day **am**, month **im**
+rule: After a time word comes the **verb**
+rule: halb acht = **7:30**
+trick: Halb looks forward. Half of the next hour is done.
+
+== L9 | I would like
+s: Order politely | *Ich will* sounds like a small child. *Ich möchte* means I would like. Use it in every café and shop.
+x: Ich **möchte** einen Kaffee, bitte. | I'd like a coffee, please.
+x: Was **möchten** Sie trinken? | What would you like to drink?
+q: Er ___ ein Wasser. | möchte / möchtet / möchten | I and he are the same: *möchte*.
+s: What you order is the receiver | Remember the blue words? When you order one, *ein* becomes *einen*.
+x: Ich möchte **einen** Salat. | I'd like a salad.
+x: Ich möchte **eine** Suppe. | I'd like a soup.
+q: Ich möchte ___ Tee. (der Tee) | einen / ein / eine | A blue word that receives: *einen Tee*.
+s: Glue words together | Germans glue nouns together like toy bricks. The last brick decides the meaning and the group.
+x: die Tomaten + **die Suppe** = **die** Tomatensuppe | tomato soup
+x: der Apfel + **der Saft** = **der** Apfelsaft | apple juice
+q: das Obst + der Salat = | der Obstsalat / das Obstsalat / die Obstsalat | The last word *Salat* is *der*, so it wins.
+s: Eating changes | A few verbs change their vowel for you and he. Eat, take and read are the ones you need now.
+x: Du **isst** gern Fisch. | You like eating fish.
+x: Er **nimmt** die Pizza. | He takes the pizza.
+q: Er ___ viel Obst. | isst / esst / esse | *essen* changes: *er isst*.
+rule: Polite wish: ich **möchte**
+rule: In glued words the **last** part decides der, die or das
+rule: essen → er **isst**, nehmen → er **nimmt**
+trick: The boss sits at the back. The last brick rules the word.
+
+== L10 | Verbs that split
+s: The front part flies away | Some verbs have a small word stuck on the front, like get up in English. In a sentence that small part flies to the very end.
+x: Ich **stehe** um sieben **auf**. | I get up at seven. (aufstehen)
+x: Der Zug **kommt** um neun **an**. | The train arrives at nine. (ankommen)
+q: einkaufen: Ich ___ heute ___. | kaufe ... ein / einkaufe ... / ein ... kaufe | *ein* flies to the end: *Ich kaufe heute ein.*
+s: With can, it lands again | When another verb like can is there, the splitting verb goes to the end in one piece.
+x: Ich kann dich **abholen**. | I can pick you up.
+x: Wir möchten **aussteigen**. | We'd like to get off.
+q: Ich möchte früh ___. | aufstehen / stehe auf / auf stehen | Next to *möchte* it stays in one piece.
+s: How to hear it | Say the verb out loud. If you stress the front part, it splits. If you don't, it stays together.
+x: **ein**steigen: Ich steige ein. | to get on: I get on.
+x: ver**ste**hen: Ich verstehe. | to understand: I understand.
+q: Which verb splits? | ankommen / bekommen / verstehen | You stress *AN*kommen, so it splits.
+rule: The front part goes to the **end**
+rule: With can or would like it stays **together**
+rule: Stress on the front part means it **splits**
+trick: Loud front, long flight.
+
+== L11 | The past, part one
+s: Germans talk about the past with have | In English you say I bought, or I have bought. When speaking, Germans use the second way. Take *haben*, then add the past form.
+x: Ich **habe** Brot **gekauft**. | I bought bread.
+q: Ich ___ heute gearbeitet. | habe / bin / hat | *ich habe*, plus the past form.
+s: Build the past form | Put *ge* in front and a T at the end. Most verbs work like this.
+x: machen → **ge**mach**t** | do → done
+x: lernen → **ge**lern**t** | learn → learned
+q: spielen → | gespielt / spielt / gespielen | *ge*, the middle, T: *gespielt*.
+s: The sandwich again | *haben* sits in seat two. The past form waits at the end.
+x: Ich **habe** gestern Deutsch **gelernt**. | I studied German yesterday.
+q: What did you do today? | Was hast du heute gemacht? / Was hast du gemacht heute? / Was du hast heute gemacht? | The past form goes last.
+s: The rebels | Some very common verbs end in *-en* instead of T, and may change inside. Learn them one by one, like English eat, ate, eaten.
+x: Ich habe Pizza **gegessen**. | I ate pizza.
+x: Ich habe gut **geschlafen**. | I slept well.
+q: trinken → | getrunken / getrinkt / getrinken | Like drink, drunk: *getrunken*.
+rule: Past = **haben** + past form at the end
+rule: Regular: ge + stem + **t**
+rule: Rebels end in **en**
+trick: Ge-T it done. Ge in front, T at the end.
+
+== L12 | The past, part two
+s: Sometimes am instead of have | When you move from one place to another, Germans use *sein* instead of *haben*. I am gone, I am come. Old English did the same.
+x: Ich **bin** nach Hause **gegangen**. | I went home.
+x: Wir **sind** nach Köln **gefahren**. | We went to Cologne.
+q: Ich ___ nach Hamburg gefahren. | bin / habe / hat | You moved from one place to another: *bin*.
+s: Change counts too | When your state changes, also use *sein*. Asleep to awake. Child to grown up.
+x: Ich **bin** um sechs **aufgewacht**. | I woke up at six.
+x: Er **ist** krank **geworden**. | He got sick.
+q: Sie ___ müde geworden. | ist / hat / habe | A change of state takes *sein*.
+s: Two that break the rule | To stay and to be don't move, but they still use *sein*. Just learn these two.
+x: Ich **bin** zu Hause **geblieben**. | I stayed at home.
+x: Ich **bin** in Berlin **gewesen**. | I have been in Berlin.
+q: Wir ___ im Hotel geblieben. | sind / haben / seid | *bleiben* is one of the two special ones.
+rule: From A to B: past with **sein**
+rule: A change of state: past with **sein**
+rule: Also: bleiben and **sein** itself
+trick: Did it move from A to B? Then be. Otherwise have.
+
+== L13 | Where is it?
+s: Where changes the little word | When you say where something is, the German word for "the" changes. Germans call this the dative. *der* and *das* become *dem*. *die* becomes *der*.
+x: Ich bin in **dem** Park. | I am in the park. (der Park)
+x: Ich bin in **der** Bank. | I am in the bank. (die Bank)
+q: neben ___ Hotel (das Hotel) | dem / das / der | Where it is, so *das* becomes *dem*.
+s: Short forms | Germans are lazy. In dem becomes *im*. An dem becomes *am*. To the becomes *zum* or *zur*.
+x: Ich warte **am** Bahnhof. | I'm waiting at the station.
+x: Wie komme ich **zum** Bahnhof? | How do I get to the station?
+x: Wie komme ich **zur** Bank? | How do I get to the bank?
+q: Wie komme ich ___ Apotheke? (die Apotheke) | zur / zum / im | A *die* word takes *zur*.
+s: Left, right, straight on | Three words get you through every city.
+x: Gehen Sie **geradeaus**. | Go straight on.
+x: Dann **links**, dann **rechts**. | Then left, then right.
+q: geradeaus means | straight on / turn round / upstairs | *geradeaus* is straight on.
+rule: Where? der and das → **dem**
+rule: Where? die → **der**
+rule: To the = **zum** or, for die words, **zur**
+trick: Sing it: deM, deM, deR. Like humming mmm, mmm, rrr.
+
+== L14 | His and her
+s: Whose is it? | His is *sein*. Her is *ihr*. First ask: who owns it? A man, *sein*. A woman, *ihr*.
+x: Das ist Tom. Das ist **sein** Auto. | That's Tom. That's his car.
+x: Das ist Anna. Das ist **ihr** Auto. | That's Anna. That's her car.
+q: Anna und ___ Bruder | ihr / sein / seine | Anna owns the brother, so to say: *ihr Bruder*.
+s: Then look at the thing | Now the second step. If the thing is a *die* word or plural, add an E. Same as *meine*.
+x: **sein** Schlüssel, **seine** Küche | his key, his kitchen
+x: **ihr** Balkon, **ihre** Wohnung | her balcony, her flat
+q: Tom und ___ Wohnung (die Wohnung) | seine / sein / ihre | Tom: *sein*. *die Wohnung*: plus E.
+s: With names just add S | Tom's car works like English, but without the little comma mark.
+x: **Toms** Auto | Tom's car
+q: Anna's flat | Annas Wohnung / Anna's Wohnung / Wohnung Anna | Just an S, no apostrophe.
+rule: A man owns it: **sein**. A woman owns it: **ihr**
+rule: The thing is die or plural: add **e**
+rule: Names: just add **s**
+trick: Two questions. Who owns it? Then: what colour is the thing?
+
+== L15 | To me, to you
+s: The person who gets something | In I help you, or it pleases me, German uses special words. To me is *mir*. To you is *dir*.
+x: Die Stadt gefällt **mir**. | I like the city. (It pleases me.)
+x: Gefällt es **dir**? | Do you like it?
+q: I like Berlin. | Berlin gefällt mir. / Berlin gefällt ich. / Ich gefalle Berlin. | Berlin pleases to me: *mir*.
+s: Him and her | To him is *ihm*. To her is *ihr*. Notice the endings M and R. You know them from *dem* and *der*.
+x: Ich helfe **ihm**. | I'm helping him.
+x: Ich danke **ihr**. | I thank her.
+q: Tom braucht Hilfe. Ich helfe ___. | ihm / ihn / ihr | Help goes with the dative, and Tom is a man: *ihm*.
+s: Five verbs to know | A few verbs always want this dative person: help, thank, belong to, please, taste.
+x: Das Buch **gehört mir**. | The book belongs to me.
+x: Schmeckt es **dir**? | Do you like the taste?
+q: Das Auto gehört ___. (me) | mir / mich / ich | *gehören* always takes *mir*.
+rule: to me **mir**, to you **dir**
+rule: to him **ihm**, to her **ihr**
+rule: Always dative: helfen, danken, gehören, gefallen, **schmecken**
+trick: diR and deR end in R, ihM and deM end in M. The dative loves M and R.
+
+== L16 | Before, after, in, for
+s: Four time words | *vor* means before, or ago. *nach* means after. *in* means in, looking ahead.
+x: **vor** dem Essen | before the meal
+x: **nach** dem Essen | after the meal
+x: **in** einer Stunde | in an hour
+q: after work (die Arbeit) | nach der Arbeit / nach die Arbeit / vor der Arbeit | *nach* plus dative: *die* becomes *der*.
+s: Ago comes first | English says two days ago. German turns it round and puts the word in front.
+x: **vor** zwei Tagen | two days ago
+q: a week ago | vor einer Woche / eine Woche vor / nach einer Woche | *vor* comes first.
+s: For is different | *für* does not take the dative. It takes the receiver form, the accusative.
+x: Ich bleibe **für eine** Nacht. | I'm staying for one night.
+x: **für einen** Tag | for one day
+q: für ___ Monat (der Monat) | einen / einem / ein | *für* takes accusative: *einen*.
+rule: vor, nach, in (time) + **dative**
+rule: für + **accusative**
+rule: two days ago = **vor** zwei Tagen
+trick: Vor sounds like "fore", as in before.
+
+== L17 | I want, with and without
+s: I want | *wollen* means want. It is strong, so use it for plans, not for ordering coffee. The other verb goes to the end.
+x: Ich **will** Arzt **werden**. | I want to become a doctor.
+x: Wir **wollen** nach Italien **fahren**. | We want to go to Italy.
+q: Ich ___ Deutsch lernen. | will / wille / wollt | I and he have no ending: *will*.
+s: False friend | *ich will* is not I will. It means I want to. This mistake causes real confusion.
+x: Ich **will** heiraten. | I want to get married.
+q: Er will gehen. means | He wants to go / He will go / He is going | *will* means wants.
+s: With and without | *mit* means with and takes the dative. *ohne* means without and takes the accusative.
+x: **mit dem** Hund | with the dog
+x: **ohne den** Hund | without the dog
+q: Ich fahre mit ___ Bus. (der Bus) | dem / den / der | *mit* takes dative: *der* becomes *dem*.
+rule: ich will = I **want**
+rule: mit + **dative**
+rule: ohne + **accusative**
+trick: mit deM. The M in the middle word hums along.
+
+== L18 | Giving orders, and should
+s: Telling someone politely | Put the verb first, then *Sie*. That is an order, but a polite one. Add *bitte* and everyone is happy.
+x: **Nehmen Sie** die Tabletten. | Take the tablets.
+x: **Bleiben Sie** bitte im Bett. | Please stay in bed.
+q: Please drink a lot of tea. | Trinken Sie bitte viel Tee. / Sie bitte trinken viel Tee. / Trinkt Sie bitte viel Tee. | Verb first, then *Sie*.
+s: Someone told me to | *sollen* is should. Use it when another person says you must. My doctor says I should rest.
+x: Ich **soll** viel **schlafen**. | I'm supposed to sleep a lot.
+q: Der Arzt sagt, ich ___ nicht rauchen. | soll / sollt / solle | I and he are the same: *soll*.
+s: What hurts? | Two easy ways. Name the part and say *tut weh*. Or put *Schmerzen* on the end of the body part.
+x: Mein Bein **tut weh**. | My leg hurts.
+x: Ich habe Kopf**schmerzen**. | I have a headache.
+q: Meine Augen ___ weh. | tun / tut / tust | Two eyes, so plural: *tun weh*.
+rule: Polite order: **verb** first, then Sie
+rule: Someone else says so: ich **soll**
+rule: One part **tut** weh, two parts **tun** weh
+trick: Soll sounds like "so'll": "so I'll do it, because the doctor said so".
+
+== L19 | Was and had
+s: Two short past words | For to be and to have, Germans don't use the long past. They use two short words, all day long.
+x: Ich **war** müde. | I was tired.
+x: Ich **hatte** Hunger. | I was hungry. (I had hunger.)
+q: Gestern ___ ich krank. | war / hatte / bin | I was ill: *war*.
+s: The endings | I and he are the same again. You adds *-st*. We and they add *-n* or *-en*.
+x: du **warst**, wir **waren** | you were, we were
+x: du **hattest**, wir **hatten** | you had, we had
+q: Wo ___ du gestern? | warst / war / waren | *du* adds *-st*: *warst*.
+s: Past without ge | Verbs that start with *be*, *ver* or *er*, and verbs that end in *ieren*, don't take the *ge*.
+x: Ich habe dich nicht **verstanden**. | I didn't understand you.
+x: Wir haben **telefoniert**. | We talked on the phone.
+q: bezahlen → Ich habe ___. | bezahlt / gebezahlt / bezahlen | Starts with *be*, so no *ge*.
+rule: was = **war**, had = **hatte**
+rule: be-, ver-, er- verbs: past **without ge**
+rule: Verbs in -ieren: past **without ge**
+trick: They already have something stuck on the front. No room for another ge.
+
+== L20 | Hey, do this!
+s: Tell a friend | Take the *du* form, throw away *du* and the *-st*. What is left is your order.
+x: du machst → **Mach** das Licht aus! | Turn off the light!
+x: du kommst → **Komm** her! | Come here!
+q: du gehst → | Geh! / Gehst! / Gehen! | Throw away *du* and *-st*: *Geh!*
+s: Tell several friends | For a group, use the *ihr* form and just drop the word *ihr*.
+x: **Macht** bitte leise! | Please be quiet!
+x: **Kommt** rein! | Come in!
+q: You tell two friends: wait! | Wartet! / Warte! / Warten! | The *ihr* form without *ihr*: *Wartet!*
+s: Me, you, him | When a person is the receiver, use these words. Me is *mich*. You is *dich*. Him is *ihn*. Her is *sie*.
+x: Ruf **mich** an! | Call me!
+x: Ich sehe **ihn**. | I see him.
+q: Ich liebe ___. (you) | dich / du / dir | You as the receiver: *dich*.
+rule: Order to a friend: du form minus **-st**
+rule: Order to a group: the **ihr** form without ihr
+rule: me **mich**, you **dich**, him **ihn**
+trick: miCH and diCH rhyme. ihN ends in N, just like deN.
+
+== L21 | Must and may
+s: I must | *müssen* means must or have to. I and he have no ending and lose the dots.
+x: Ich **muss** jetzt **gehen**. | I have to go now.
+x: Du **musst** Deutsch **lernen**. | You have to learn German.
+q: Er ___ arbeiten. | muss / musst / müsst | I and he are the same: *muss*.
+s: I may | *dürfen* means to be allowed to. Use it for rules and for asking permission.
+x: Hier **darf** man **parken**. | You may park here.
+x: **Darf** ich hier **sitzen**? | May I sit here?
+q: ___ ich eine Frage stellen? | Darf / Muss / Dürfen | Asking for permission: *darf ich*.
+s: The big trap | You must not is not *muss nicht*. *muss nicht* means you don't have to. Must not is *darf nicht*. Mix them up and you get into trouble.
+x: Du **musst nicht** kommen. | You don't have to come.
+x: Du **darfst nicht** rauchen. | You must not smoke.
+q: You must not park here. | Hier darf man nicht parken. / Hier muss man nicht parken. / Hier kann man parken nicht. | Forbidden is *darf nicht*.
+rule: must = **müssen**, may = **dürfen**
+rule: Forbidden = **darf nicht**
+rule: muss nicht = **don't have to**
+trick: Darf nicht is the red sign. Muss nicht is a free day.
+
+== L22 | Bigger, better, best
+s: Add -er | Like English small, smaller. German adds *-er* to every adjective, even long ones. Short words often get two dots.
+x: klein, klein**er** | small, smaller
+x: groß, gr**ö**ß**er** | big, bigger
+q: schön → | schöner / mehr schön / schönst | Never use the word more. Just add *-er*.
+s: The most | For the best one, say *am* and add *sten*.
+x: Das ist **am** schön**sten**. | That is the most beautiful.
+q: klein, kleiner, | am kleinsten / am kleiner / kleinste am | *am* plus *sten*.
+s: Three you need every day | Good, much and like are irregular. Learn them like a rhyme.
+x: gut, **besser**, am **besten** | good, better, best
+x: viel, **mehr**, am **meisten** | much, more, most
+x: gern, **lieber**, am **liebsten** | like, prefer, like most
+q: Ich trinke ___ Tee als Kaffee. | lieber / gerner / besten | Prefer is *lieber*.
+s: Than or as | Different? Use *als*. The same? Use *so* and *wie*.
+x: Er ist größer **als** ich. | He is taller than me.
+x: Er ist **so** groß **wie** ich. | He is as tall as me.
+q: Die Hose ist teurer ___ das Hemd. | als / wie / so | They are different: *als*.
+rule: More: add **-er**. Most: am ...**sten**
+rule: Different: **als**
+rule: The same: so ... **wie**
+trick: gut, besser, am besten. You already know it: good, better, best.
+
+== L23 | Because, and building words
+s: The easy because | *denn* means because. It is easy, since nothing moves. After it comes a normal sentence.
+x: Ich bleibe zu Hause, **denn** ich **bin** krank. | I'm staying home because I'm ill.
+q: Ich lerne Deutsch, denn ___ | ich wohne in Berlin. / wohne ich in Berlin. / ich in Berlin wohne. | After *denn* the sentence stays normal.
+s: Turn it into the opposite | Put *un* in front of many adjectives and you get the opposite. Two words for the price of one.
+x: freundlich, **un**freundlich | friendly, unfriendly
+q: The opposite of glücklich is | unglücklich / nichtglücklich / glücklos | *un* in front.
+s: Without | Put *los* at the end and it means without. English does it too: homeless.
+x: arbeits**los** | unemployed, without work
+x: kosten**los** | free, without cost
+q: kostenlos means | free / expensive / lost | Without cost, so free.
+rule: denn: the word order stays **normal**
+rule: Opposite: **un-** in front
+rule: Without: **-los** at the end
+trick: los = less. Homeless, heimatlos.
+
+== L24 | I would like to, and dates
+s: Dreams and polite wishes | *Ich würde gern* means I would like to. The second verb goes to the end. You sound friendly at once.
+x: Ich **würde gern** mehr **reisen**. | I would like to travel more.
+q: Ich ___ gern Klavier spielen. | würde / werde / will | Would like is *würde gern*.
+s: First, second, third | For dates up to nineteen, add *-te*. From twenty on, add *-ste*. Three are special: first, third and seventh.
+x: der zwei**te**, der zwanzig**ste** | the second, the twentieth
+x: der **erste**, der **dritte**, der **siebte** | the first, the third, the seventh
+q: the 4th | der vierte / der vierste / der vier | Under twenty: add *-te*.
+s: On the third of May | On a date is *am*, and then the number gets an extra N.
+x: **am** dritte**n** Mai | on the third of May
+q: Ich habe am ___ Juni Geburtstag. | ersten / erste / eins | After *am* add N: *am ersten*.
+rule: I'd like to = ich **würde gern** ... verb at the end
+rule: 2 to 19: **-te**. From 20: **-ste**
+rule: On a date: **am** ...ten
+trick: Nineteen or less, just -te. Twenty and up get the S, because they are Senior.

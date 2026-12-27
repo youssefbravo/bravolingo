@@ -1,0 +1,240 @@
+== A2.1 | The past, complete
+s: One question decides | Every past form needs a helper: have or be. Ask yourself one thing. Did somebody go from A to B, or change? Then *sein*. If not, *haben*.
+x: Ich **habe** gegessen. | I ate.
+x: Ich **bin** gefahren. | I drove, I went.
+q: Wir ___ nach Rom geflogen. | sind / haben / seid | Berlin to Rome is A to B: *sind*.
+s: Where does ge go? | Normal verbs get *ge* in front. Splitting verbs get it in the middle, between the two parts.
+x: machen → **ge**macht | done
+x: aufmachen → auf**ge**macht | opened
+x: einkaufen → ein**ge**kauft | shopped
+q: anrufen → | angerufen / geanrufen / anrufen | *an*, then *ge*, then the rest.
+s: No ge at all | Verbs with a soft front like *be*, *ver*, *er*, *ent*, and all verbs in *ieren*, take no *ge*.
+x: besuchen → **besucht** | visited
+x: studieren → **studiert** | studied
+q: Ich habe meine Oma ___. | besucht / gebesucht / besuchen | *be* is a soft front: no *ge*.
+rule: A to B, or a change: **sein**
+rule: Splitting verbs: ge in the **middle**
+rule: be-, ver-, er-, ent-, -ieren: **no** ge
+trick: Ge slips into the gap. If there is no gap and the front is glued on, ge stays out.
+
+== A2.2 | Where is it, where does it go
+s: Dot or arrow | Nine little words, like in, on and under, can take two forms. Imagine a map. A dot means it is there. An arrow means it is going there.
+x: Das Buch liegt auf **dem** Tisch. | The book is on the table. (dot)
+x: Ich lege das Buch auf **den** Tisch. | I put the book on the table. (arrow)
+q: Ich gehe in ___ Küche. (die Küche) | die / der / dem | You are going there, an arrow: accusative, *die*.
+s: Two questions | *Wo?* asks for the dot, and you answer with the dative. *Wohin?* asks for the arrow, and you answer with the accusative.
+x: **Wo** bist du? Im Kino. | Where are you? At the cinema.
+x: **Wohin** gehst du? Ins Kino. | Where are you going? To the cinema.
+q: Das Bild hängt an ___ Wand. (die Wand) | der / die / den | It hangs there, a dot: dative, *der Wand*.
+s: Put and be | German has pairs. One verb is the action, the other is the result. Stand something up, then it stands. Lay it down, then it lies.
+x: Ich **stelle** die Flasche auf den Tisch. | I put the bottle on the table.
+x: Die Flasche **steht** auf dem Tisch. | The bottle is on the table.
+q: Die Zeitung ___ auf dem Sofa. | liegt / legt / stellt | It is already there and flat: *liegt*.
+rule: Dot, wo?: **dative**
+rule: Arrow, wohin?: **accusative**
+rule: Action **legen**, result **liegen**
+trick: Arrow and accusative both start with A.
+
+== A2.3 | Endings after ein
+s: Someone has to show the group | *ein* does not tell you if a word is *der* or *das*. So the adjective helps out. It takes the last letter: R, S or E.
+x: ein groß**er** Tisch | a big table (deR)
+x: ein groß**es** Haus | a big house (daS)
+x: eine groß**e** Stadt | a big city (diE)
+q: ein klein___ Hotel (das Hotel) | es / er / en | *das* ends in S, so the adjective does too.
+s: The receiver | When a blue word receives, everything gets an N. *einen* and also the adjective.
+x: Ich sehe **einen** groß**en** Berg. | I see a big mountain.
+q: Ich brauche einen neu___ Koffer. | en / er / es | Blue word, receiver: *-en*.
+s: Dative: always -en | After *einem* and *einer*, stop thinking. The adjective always ends in *-en*.
+x: in **einem** klein**en** Dorf | in a small village
+x: mit **einer** gut**en** Freundin | with a good friend
+q: in einer schön___ Stadt | en / e / er | Dative, so *-en*. Always.
+rule: ein + **-er**, **-es** or **-e**, like the last letter of der, das, die
+rule: After einen, einem and einer: **-en**
+rule: If you are not sure, say **-en**
+trick: Somebody has to wear the R, the S or the E. If ein doesn't, the adjective does.
+
+== A2.4 | Endings after der
+s: The easy version | *der*, *die* and *das* already show the group. So the adjective can relax. In the basic form it only gets an E.
+x: der rot**e** Apfel | the red apple
+x: die reif**e** Banane | the ripe banana
+x: das frisch**e** Brot | the fresh bread
+q: das neu___ Rezept | e / es / en | *das* already shows the S, so just E.
+s: Everything else is -en | Plural, dative, and the blue receiver all take *-en*.
+x: die rot**en** Äpfel | the red apples
+x: mit dem scharf**en** Messer | with the sharp knife
+x: Ich nehme den grün**en** Salat. | I'll take the green salad.
+q: Ich nehme die frisch___ Tomaten. | en / e / er | Plural after *die*: *-en*.
+s: Which one? This one | *welcher* and *dieser* simply copy the endings of *der*, *die*, *das*.
+x: **Welcher** Käse? **Dieser** Käse. | Which cheese? This cheese.
+x: **Welches** Brot? **Dieses** Brot. | Which bread? This bread.
+q: ___ Wurst möchten Sie? (die Wurst) | Welche / Welcher / Welches | *die* gives you *welche*.
+rule: After der, die, das in the basic form: **-e**
+rule: Plural, dative, den: **-en**
+rule: welcher and dieser copy **der, die, das**
+trick: The frying pan rule: five basic forms sizzle with E in the pan, everything else is -en.
+
+== A2.5 | Because and that
+s: The verb gets kicked to the end | *weil* means because. After it, the verb flies to the very last seat. This is the most famous rule of German.
+x: Ich lerne Deutsch, **weil** ich in Berlin **wohne**. | I'm learning German because I live in Berlin.
+q: Ich komme nicht, weil ich krank ___ | bin. / bin heute. / habe. | The verb comes last: *weil ich krank bin*.
+s: That works the same | *dass* means that. Same rule. Verb to the end.
+x: Ich glaube, **dass** er recht **hat**. | I think that he is right.
+q: Ich weiß, dass ___ | du müde bist. / du bist müde. / bist du müde. | After *dass* the verb goes last.
+s: Two verbs | If there are two verbs, the one that changes goes last of all, even behind the other one.
+x: ..., weil ich **arbeiten muss**. | ... because I have to work.
+x: ..., weil ich **gearbeitet habe**. | ... because I worked.
+q: ..., weil ich Deutsch ___ | sprechen will. / will sprechen. / sprechen wollen. | *will* is the verb that changes, so it is last.
+rule: weil, dass: the verb goes to the **end**
+rule: Two verbs: the one that **changes** is last
+rule: denn is easy, **weil** kicks the verb
+trick: Weil, dass, wenn, ob: kick the verb to the last spot.
+
+== A2.6 | Doing it to yourself
+s: Myself, yourself | Many German verbs need a little mirror word. I wash myself. I feel myself well. For he, she and they the mirror is always *sich*.
+x: Ich fühle **mich** gut. | I feel well.
+x: Er fühlt **sich** gut. | He feels well.
+q: Du musst ___ ausruhen. | dich / sich / mich | You and yourself: *dich*.
+s: Learn the mirror with the verb | English has no mirror here, German does. To be happy about, to hurry, to meet.
+x: Ich freue **mich**! | I'm happy! I'm looking forward to it!
+x: Wir treffen **uns** um acht. | We're meeting at eight.
+q: Wir beeilen ___ | uns. / sich. / mich. | We and ourselves: *uns*.
+s: Washing your hands | If you name the body part, the mirror word becomes *mir* or *dir*. Germans say: I wash to me the hands.
+x: Ich wasche **mir** die Hände. | I wash my hands.
+q: Putzt du ___ die Zähne? | dir / dich / sich | The teeth are named, so *dir*.
+rule: ich mich, du dich, wir uns, er and sie **sich**
+rule: Body part named: **mir**, **dir**
+rule: Always learn it with sich: **sich** freuen
+trick: Sich is a mirror. Look in and you see yourself.
+
+== A2.7 | If, and that's why
+s: If and whenever | *wenn* means if or whenever. The verb goes to the end. Then the second part starts straight with its verb.
+x: **Wenn** ich Zeit **habe**, **komme** ich. | If I have time, I'll come.
+q: Wenn es regnet, ___ | bleibe ich zu Hause. / ich bleibe zu Hause. / ich zu Hause bleibe. | The first part is seat one, so the verb is next. Verb, comma, verb.
+s: That's why | *deshalb* means that's why. It takes seat one, so the verb follows.
+x: Ich bin krank. **Deshalb** **bleibe** ich im Bett. | I'm ill. That's why I'm staying in bed.
+q: Ich brauche Geld. Deshalb ___ | suche ich Arbeit. / ich suche Arbeit. / ich Arbeit suche. | *Deshalb* is seat one, the verb is seat two.
+s: Still, anyway | *trotzdem* means even so. Same seat, same rule.
+x: Es regnet. **Trotzdem** **gehe** ich joggen. | It's raining. I'm going jogging anyway.
+q: Ich bin müde. ___ arbeite ich weiter. | Trotzdem / Deshalb / Weil | You'd expect the opposite, so *trotzdem*.
+rule: Wenn ... **verb, verb** ...
+rule: deshalb = that's why, **trotzdem** = anyway
+rule: After deshalb comes the **verb**
+trick: Verb, comma, verb. Two verbs kiss at the comma.
+
+== A2.8 | Super polite
+s: Could you | Turn can into could and every request becomes friendly. Just add two dots and an E.
+x: **Könnten** Sie mir helfen? | Could you help me?
+x: **Könntest** du das Fenster zumachen? | Could you close the window?
+q: Politest way to ask for the bill? | Könnte ich bitte zahlen? / Ich will zahlen! / Zahlen! | *Könnte ich* is polite everywhere.
+s: Would have, would be | *hätte* means would have, and *wäre* means would be. *Ich hätte gern* is the best way to order.
+x: Ich **hätte gern** die Suppe. | I'd like the soup.
+x: Das **wäre** super. | That would be great.
+q: Ich ___ gern einen Tisch für zwei. | hätte / habe / wäre | I'd like to have: *hätte gern*.
+s: Friendly advice | *sollte* means should. Use it to give advice.
+x: Du **solltest** mehr **schlafen**. | You should sleep more.
+q: Du ___ zum Arzt gehen. | solltest / sollst / würdest | Friendly advice: *solltest*.
+rule: could = **könnte**
+rule: I'd like = ich **hätte gern**
+rule: should = du **solltest**
+trick: Two dots make it soft. konnte is hard past, könnte is polite.
+
+== A2.9 | Had to, could, was allowed to
+s: Drop the dots, add -te | To put can, must and may into the past, remove the two dots and add *-te*.
+x: können → ich **konnte** | I could, was able to
+x: müssen → ich **musste** | I had to
+x: dürfen → ich **durfte** | I was allowed to
+q: Als Kind ___ ich früh ins Bett gehen. | musste / müsste / muss | Past of must: no dots, *musste*.
+s: Same sandwich | The other verb still waits at the end.
+x: Ich **konnte** gestern nicht **kommen**. | I couldn't come yesterday.
+q: I wanted to call you. | Ich wollte dich anrufen. / Ich wollte anrufen dich. / Ich will dich angerufen. | *wollte* in seat two, the verb last.
+s: Two words for when | One time in the past is *als*. Every time, or in the future, is *wenn*.
+x: **Als** ich sechs war, ... | When I was six ...
+x: **Wenn** ich müde bin, ... | When I'm tired ...
+q: ___ ich in die Schule kam, war ich sieben. | Als / Wenn / Wann | It happened once in the past: *als*.
+rule: Past of können: **konnte**, no dots
+rule: Once in the past: **als**
+rule: Every time: **wenn**
+trick: Once is als. Whenever is wenn.
+
+== A2.10 | Asking politely in a long sentence
+s: Pack your question | Where is the toilet is a bit direct. Germans pack it: Can you tell me, where the toilet is? Inside the packet, the verb goes to the end.
+x: Wo **ist** die Toilette? | Where is the toilet?
+x: Können Sie mir sagen, wo die Toilette **ist**? | Can you tell me where the toilet is?
+q: Wissen Sie, wann ___ | der Bus kommt? / kommt der Bus? / der Bus kommen? | In a packed question the verb is last.
+s: No question word? Use ob | If the question can be answered with yes or no, use *ob*. It means whether.
+x: Weißt du, **ob** er **kommt**? | Do you know if he's coming?
+q: Ich weiß nicht, ___ die Bank offen ist. | ob / dass / wenn | Whether it is open, yes or no: *ob*.
+rule: Packed question: verb at the **end**
+rule: Yes or no question inside: **ob**
+rule: Open with: Können Sie mir **sagen**, ...
+trick: If you can say "whether" in English, say ob.
+
+== A2.11 | Wait for, think of
+s: The little word belongs to the verb | English says wait for. German says wait on. You cannot guess it, so learn verb and little word as one piece.
+x: Ich **warte auf** den Bus. | I'm waiting for the bus.
+x: Ich **denke an** dich. | I'm thinking of you.
+q: Ich warte ___ dich. | auf / für / an | Always *warten auf*.
+s: The most useful five | Say each one out loud three times. Then make a sentence about your own life.
+x: Ich freue mich **auf** das Wochenende. | I'm looking forward to the weekend.
+x: Ich interessiere mich **für** Musik. | I'm interested in music.
+x: Es hängt **vom** Wetter ab. | It depends on the weather.
+q: Interessierst du dich ___ Kunst? | für / in / auf | *sich interessieren für*.
+s: What for? | To ask about a thing, put *wo* in front of the little word. If it starts with a vowel, slip in an R.
+x: **Worauf** wartest du? | What are you waiting for?
+x: **Wofür** interessierst du dich? | What are you interested in?
+q: ___ denkst du? | Woran / Wofür / Worauf | *denken an*: *wo*, R, *an*.
+rule: wait for = warten **auf**
+rule: think of = denken **an**
+rule: Ask about things: **wo(r)** + little word
+trick: Wait AUF the bus: you look up, because auf means up.
+
+== A2.12 | Things get done
+s: Who did it doesn't matter | The car is being repaired. By whom? We don't care. Use *werden* and the past form at the end.
+x: Das Auto **wird repariert**. | The car is being repaired.
+x: Hier **wird** Deutsch **gesprochen**. | German is spoken here.
+q: Die Pakete ___ heute geliefert. | werden / wird / sind | Several parcels: *werden*.
+s: Turn it round | The receiver of the normal sentence becomes the star.
+x: Man **öffnet** die Tür. | Someone opens the door.
+x: Die Tür **wird geöffnet**. | The door is being opened.
+q: Man baut das Haus. → | Das Haus wird gebaut. / Das Haus wird bauen. / Das Haus baut. | *wird* plus past form.
+s: Let someone else do it | *lassen* means have it done. You don't cut your own hair. You let it be cut.
+x: Ich **lasse** mir die Haare **schneiden**. | I'm getting my hair cut.
+q: Ich lasse mein Handy ___. | reparieren / repariert / zu reparieren | *lassen* plus the basic verb.
+rule: Passive = **werden** + past form
+rule: The basic past form goes to the **end**
+rule: Have it done = **lassen** + verb
+trick: Werden = become. The door becomes opened.
+
+== A2.13 | The man who...
+s: Glue two sentences | The man is nice. He lives here. Make it one: The man who lives here is nice. The who is simply *der*, *die* or *das*.
+x: Der Mann, **der** hier **wohnt**, ist nett. | The man who lives here is nice.
+x: Die Frau, **die** dort **steht**, ist meine Chefin. | The woman standing there is my boss.
+q: Das Kind, ___ dort spielt, ist mein Sohn. | das / der / die | *das Kind*, so *das*.
+s: Verb last, comma always | The extra sentence is like a packet. Comma in front, verb at the end.
+x: Das Buch, **das** ich **lese**, ist toll. | The book I'm reading is great.
+q: Which is right? | Der Film, der gestern lief, war gut. / Der Film, der lief gestern, war gut. / Der Film der gestern lief war gut. | Commas around it, verb at the end.
+s: If he is the receiver | In the man I know, I am the doer. He receives. So *der* becomes *den*.
+x: Der Mann, **den** ich **kenne**, ... | The man I know ...
+x: Der Mann, **dem** ich **helfe**, ... | The man I'm helping ...
+q: Der Pullover, ___ ich trage, ist neu. | den / der / dem | I wear it. It receives: *den*.
+rule: who, which, that = **der, die, das**
+rule: The verb goes to the **end**
+rule: Receiver: der → **den**
+trick: Look back for the group, look forward for the job.
+
+== A2.14 | Will, and in order to
+s: The future | Use *werden* plus the verb at the end. But if you say tomorrow, the normal present is enough.
+x: Ich **werde** dich **anrufen**. | I will call you.
+x: Morgen **komme** ich. | I'm coming tomorrow.
+q: Es ___ morgen regnen. | wird / will / werdet | The future is *werden*. *will* means wants.
+s: In order to | Say why you do something: *um*, then at the end *zu* and the verb.
+x: Ich lerne, **um** die Prüfung **zu bestehen**. | I study in order to pass the exam.
+q: Ich spare, um ein Auto ___ | zu kaufen. / kaufen. / kaufen zu. | *zu* stands right before the verb.
+s: To do | After many words, a second verb needs *zu*, like English to. After can, must and will it doesn't.
+x: Ich versuche, pünktlich **zu sein**. | I try to be on time.
+x: Ich muss gehen. | I have to go. (no zu)
+q: Ich habe keine Lust ___ | zu kochen. / kochen. / um kochen. | After *Lust haben* you need *zu*.
+rule: Future = **werden** + verb at the end
+rule: In order to = **um ... zu**
+rule: After can, must, will: **no** zu
+trick: Um opens the bracket, zu closes it.
