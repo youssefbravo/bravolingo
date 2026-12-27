@@ -86,4 +86,4 @@ for group in batches(todo,96):
     if time.time()-t0>A.seconds: break
     for t in left: fail[t["key"]]=fail.get(t["key"],0)+6
     json.dump(fail,open(FAIL,"w"))
-print("finished",flush=True)
+print("paused" if time.time()-t0>A.seconds else "finished",flush=True)
