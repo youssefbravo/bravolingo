@@ -1,0 +1,293 @@
+tschüs|Tschüs, bis morgen!|Bye, see you tomorrow!
+Möbelhaus|Das Möbelhaus hat bis acht Uhr offen.|The furniture shop is open until eight.
+eckig|Der Tisch ist nicht rund, er ist eckig.|The table is not round, it is angular.
+Viele Grüße|Viele Grüße aus Berlin!|Best regards from Berlin!
+von ... bis|Ich arbeite von neun bis fünf.|I work from nine to five.
+Disco|Am Samstag gehen wir in die Disco.|On Saturday we are going to the nightclub.
+S-Bahn|Die S-Bahn fährt alle zehn Minuten.|The city train runs every ten minutes.
+Navi|Mein Navi findet die Straße nicht.|My sat nav can't find the street.
+zentral|Die Wohnung liegt sehr zentral.|The flat is very central.
+WG|Ich wohne in einer WG mit drei Leuten.|I live in a shared flat with three people.
+Locke|Meine Schwester hat braune Locken.|My sister has brown curls.
+Türkisch|Mein Nachbar spricht Türkisch.|My neighbour speaks Turkish.
+Neubau|Wir wohnen in einem Neubau.|We live in a new building.
+Hausordnung|Die Hausordnung hängt im Flur.|The house rules are up in the hallway.
+Tourismus|Die Insel lebt vom Tourismus.|The island lives on tourism.
+Ferienwohnung|Wir mieten eine Ferienwohnung am Meer.|We are renting a holiday flat by the sea.
+Übernachtung|Die Übernachtung kostet achtzig Euro.|The overnight stay costs eighty euros.
+Halbpension|Wir haben ein Zimmer mit Halbpension gebucht.|We booked a room with half board.
+Rundfahrt|Die Rundfahrt dauert zwei Stunden.|The tour takes two hours.
+Quark|Ich esse Quark mit Obst.|I eat curd cheese with fruit.
+Kalbfleisch|Ein echtes Wiener Schnitzel ist aus Kalbfleisch.|A real Wiener schnitzel is made of veal.
+Bio|Sind die Eier Bio?|Are the eggs organic?
+Fleischerei|Die Fleischerei macht um sieben Uhr auf.|The butcher's opens at seven.
+Anmeldung|Für die Anmeldung brauchen Sie Ihren Pass.|For the registration you need your passport.
+Fortgeschrittene|Der Kurs ist für Fortgeschrittene.|The course is for advanced learners.
+Notarzt|Rufen Sie bitte den Notarzt!|Please call the emergency doctor!
+Krankenkasse|Meine Krankenkasse bezahlt die Tabletten.|My health insurance pays for the tablets.
+Versichertenkarte|Haben Sie Ihre Versichertenkarte dabei?|Do you have your insurance card with you?
+Krankmeldung|Ich brauche eine Krankmeldung für meinen Chef.|I need a sick note for my boss.
+brutto|Er verdient dreitausend Euro brutto.|He earns three thousand euros gross.
+netto|Wie viel ist das netto?|How much is that net?
+Stellenanzeige|Ich habe Ihre Stellenanzeige im Internet gelesen.|I read your job advert on the internet.
+Arbeitserlaubnis|Ohne Arbeitserlaubnis darf er nicht arbeiten.|Without a work permit he is not allowed to work.
+Biergarten|Im Sommer sitzen wir gern im Biergarten.|In summer we like sitting in the beer garden.
+Beilage|Als Beilage nehme ich Pommes.|I'll have fries as a side dish.
+Hauptspeise|Was möchten Sie als Hauptspeise?|What would you like as a main course?
+Getränkekarte|Können wir bitte die Getränkekarte haben?|Can we have the drinks menu, please?
+Apfelschorle|Eine große Apfelschorle, bitte.|A large apple spritzer, please.
+reklamieren|Die Schuhe sind kaputt, ich möchte sie reklamieren.|The shoes are broken, I'd like to complain about them.
+Prost|Prost! Auf deinen neuen Job!|Cheers! To your new job!
+Kindertagesstätte|Unsere Tochter geht in die Kindertagesstätte.|Our daughter goes to nursery.
+Kita|Ich hole die Kinder von der Kita ab.|I'm picking the children up from nursery.
+Gesamtschule|Mein Sohn besucht eine Gesamtschule.|My son goes to a comprehensive school.
+Berufsschule|Zweimal pro Woche geht er in die Berufsschule.|Twice a week he goes to vocational school.
+Volkshochschule|Ich lerne Deutsch an der Volkshochschule.|I'm learning German at the adult education centre.
+Absender|Der Absender steht auf dem Umschlag.|The sender is on the envelope.
+Empfänger|Der Empfänger war nicht zu Hause.|The recipient was not at home.
+Pin|Bitte geben Sie Ihre Pin ein.|Please enter your PIN.
+Bürgeramt|Ich habe morgen einen Termin beim Bürgeramt.|I have an appointment at the citizens' office tomorrow.
+Ausländerbehörde|Die Ausländerbehörde hat mir geschrieben.|The immigration office has written to me.
+Standesamt|Sie heiraten im Mai auf dem Standesamt.|They are getting married at the registry office in May.
+Bescheinigung|Ich brauche eine Bescheinigung vom Arzt.|I need a certificate from the doctor.
+Aufenthaltserlaubnis|Meine Aufenthaltserlaubnis ist bis Juni gültig.|My residence permit is valid until June.
+Verlängerung|Ich möchte eine Verlängerung beantragen.|I'd like to apply for an extension.
+Wartenummer|Ziehen Sie bitte eine Wartenummer.|Please take a queue number.
+Verkehrsschild|Was bedeutet dieses Verkehrsschild?|What does this road sign mean?
+Beifahrer|Der Beifahrer liest die Karte.|The front passenger reads the map.
+Fußgängerzone|In der Fußgängerzone darf man nicht fahren.|You are not allowed to drive in the pedestrian zone.
+Radweg|Du gehst auf dem Radweg!|You're walking on the cycle path!
+Parkhaus|Das Auto steht im Parkhaus.|The car is in the multi-storey car park.
+Benutzer|Der Benutzer hat das Passwort vergessen.|The user has forgotten the password.
+chatten|Ich chatte jeden Abend mit meiner Familie.|I chat with my family every evening.
+posten|Sie postet jeden Tag ein Foto.|She posts a photo every day.
+gestreift|Ich suche ein gestreiftes Hemd.|I'm looking for a striped shirt.
+einfarbig|Die Krawatte ist einfarbig blau.|The tie is plain blue.
+Creme|Die Creme ist gut für trockene Haut.|The cream is good for dry skin.
+Kosmetik|Kosmetik kaufe ich in der Drogerie.|I buy cosmetics at the chemist's.
+Sehnsucht|Er hat Sehnsucht nach seiner Familie.|He longs for his family.
+Geborgenheit|Kinder brauchen Liebe und Geborgenheit.|Children need love and a sense of security.
+Integration|Die Sprache ist wichtig für die Integration.|Language is important for integration.
+integrieren|Sie hat sich schnell integriert.|She integrated quickly.
+sich integrieren|Sie hat sich schnell integriert.|She integrated quickly.
+Kulturschock|In den ersten Wochen hatte ich einen Kulturschock.|In the first weeks I had a culture shock.
+Mentalität|Die Mentalität hier ist anders.|The mentality here is different.
+Migration|Das Museum zeigt die Geschichte der Migration.|The museum shows the history of migration.
+Kindheitstraum|Pilot war mein Kindheitstraum.|Being a pilot was my childhood dream.
+Lebensabschnitt|Jetzt beginnt ein neuer Lebensabschnitt.|A new phase of life is starting now.
+Reue|Er zeigte keine Reue.|He showed no remorse.
+Altersheim|Meine Oma wohnt in einem Altersheim.|My grandma lives in a retirement home.
+Wohngemeinschaft|In unserer Wohngemeinschaft kochen wir oft zusammen.|In our shared flat we often cook together.
+Fassade|Die Fassade wird neu gestrichen.|The façade is being repainted.
+Müll trennen|In Deutschland muss man den Müll trennen.|In Germany you have to sort your rubbish.
+Altpapier|Altpapier kommt in die blaue Tonne.|Waste paper goes in the blue bin.
+Altglas|Bring das Altglas bitte zum Container.|Please take the glass to the recycling container.
+Hausverwaltung|Die Heizung ist kaputt, ruf die Hausverwaltung an.|The heating is broken, call the property management.
+Ruhezeit|Ab 22 Uhr ist Ruhezeit.|Quiet hours start at 10 pm.
+Haushaltsgerät|Alte Haushaltsgeräte brauchen viel Strom.|Old household appliances use a lot of electricity.
+Waschmittel|Wir haben kein Waschmittel mehr.|We have no detergent left.
+Putzmittel|Die Putzmittel stehen unter der Spüle.|The cleaning products are under the sink.
+Trockner|Der Pullover darf nicht in den Trockner.|The sweater mustn't go in the dryer.
+Arbeitsmarkt|Der Arbeitsmarkt hat sich verändert.|The labour market has changed.
+Arbeitsamt|Ich habe einen Termin beim Arbeitsamt.|I have an appointment at the job centre.
+Arbeitsvertrag|Lesen Sie den Arbeitsvertrag genau.|Read the employment contract carefully.
+unbefristet|Mein Vertrag ist unbefristet.|My contract is permanent.
+Nebenjob|Neben dem Studium hat sie einen Nebenjob.|Alongside her studies she has a side job.
+Ferienjob|Mein Bruder sucht einen Ferienjob.|My brother is looking for a holiday job.
+Fachkraft|Deutschland sucht Fachkräfte.|Germany is looking for skilled workers.
+Facharbeiter|Der Betrieb braucht mehr Facharbeiter.|The company needs more skilled workers.
+Azubi|Unser neuer Azubi fängt im August an.|Our new apprentice starts in August.
+Weiterbildung|Die Firma bezahlt meine Weiterbildung.|The company pays for my further training.
+Fortbildung|Nächste Woche bin ich auf einer Fortbildung.|Next week I'm on a training course.
+Umschulung|Sie macht eine Umschulung zur Erzieherin.|She is retraining as a nursery teacher.
+Zertifikat|Nach der Prüfung bekommst du ein Zertifikat.|After the exam you get a certificate.
+Anschreiben|Das Anschreiben soll nur eine Seite lang sein.|The cover letter should be only one page long.
+Bewerbungsunterlagen|Schicken Sie Ihre Bewerbungsunterlagen per E-Mail.|Send your application documents by email.
+Betriebsrat|Der Betriebsrat hilft den Angestellten.|The works council helps the employees.
+Tarifvertrag|Der Tarifvertrag regelt den Lohn.|The collective agreement regulates pay.
+Kundenservice|Der Kundenservice ist nur morgens erreichbar.|Customer service can only be reached in the morning.
+Vertretung|Frau Kaya ist krank, ich bin ihre Vertretung.|Ms Kaya is ill, I'm her stand-in.
+Folie|Auf der nächsten Folie sehen Sie eine Grafik.|On the next slide you see a graphic.
+Fristverlängerung|Ich habe um eine Fristverlängerung gebeten.|I asked for a deadline extension.
+teamfähig|Wir suchen teamfähige Mitarbeiter.|We are looking for employees who work well in a team.
+selbstständig arbeiten|In diesem Job muss man selbstständig arbeiten.|In this job you have to work independently.
+Elternzeit|Er nimmt drei Monate Elternzeit.|He is taking three months of parental leave.
+Mutterschutz|Meine Kollegin ist gerade im Mutterschutz.|My colleague is on maternity leave right now.
+Sozialversicherung|Die Sozialversicherung wird vom Lohn abgezogen.|Social insurance is deducted from wages.
+Rentenversicherung|Jeden Monat zahle ich in die Rentenversicherung ein.|Every month I pay into the pension insurance.
+Altenpfleger|Altenpfleger haben einen schweren Beruf.|Geriatric nurses have a hard job.
+Dachdecker|Der Dachdecker repariert das Dach.|The roofer is repairing the roof.
+Reinigungskraft|Die Reinigungskraft kommt abends ins Büro.|The cleaner comes to the office in the evening.
+Empfehlungsschreiben|Mein Professor schreibt mir ein Empfehlungsschreiben.|My professor is writing me a letter of recommendation.
+Konsum|Der Konsum von Fleisch geht zurück.|The consumption of meat is going down.
+Konsument|Die Konsumenten achten auf den Preis.|Consumers pay attention to the price.
+Schlussverkauf|Im Schlussverkauf ist alles billiger.|In the clearance sale everything is cheaper.
+Onlineshop|Der Onlineshop liefert kostenlos.|The online shop delivers free of charge.
+Lieferzeit|Die Lieferzeit beträgt drei Tage.|The delivery time is three days.
+Widerruf|Ein Widerruf ist innerhalb von 14 Tagen möglich.|Withdrawal is possible within 14 days.
+Kaufvertrag|Beide müssen den Kaufvertrag unterschreiben.|Both have to sign the purchase contract.
+Anzahlung|Für das Auto muss ich eine Anzahlung leisten.|I have to pay a deposit for the car.
+Finanzamt|Das Finanzamt hat mir Geld zurückgezahlt.|The tax office paid me money back.
+Einnahme|Die Einnahmen sind höher als die Ausgaben.|The takings are higher than the expenses.
+Sparkasse|Ich habe ein Konto bei der Sparkasse.|I have an account at the savings bank.
+Kontoauszug|Ich drucke meine Kontoauszüge am Automaten aus.|I print my bank statements at the machine.
+Dauerauftrag|Die Miete bezahle ich per Dauerauftrag.|I pay the rent by standing order.
+Lastschrift|Möchten Sie per Lastschrift bezahlen?|Would you like to pay by direct debit?
+Bankleitzahl|Früher brauchte man die Bankleitzahl.|You used to need the bank code.
+Geldschein|Der Automat nimmt keine Geldscheine.|The machine doesn't take banknotes.
+Mahnung|Ich habe die Rechnung vergessen und eine Mahnung bekommen.|I forgot the bill and got a reminder.
+Haftpflichtversicherung|Eine Haftpflichtversicherung ist sehr wichtig.|Liability insurance is very important.
+Verkaufsgespräch|Im Verkaufsgespräch war er sehr freundlich.|He was very friendly during the sales talk.
+Slogan|Den Slogan kennt in Deutschland jeder.|Everyone in Germany knows the slogan.
+Vorsorgeuntersuchung|Gehen Sie regelmäßig zur Vorsorgeuntersuchung.|Go for a check-up regularly.
+Frauenarzt|Sie hat einen Termin beim Frauenarzt.|She has an appointment at the gynaecologist's.
+Gesundheitskarte|Ohne Gesundheitskarte müssen Sie selbst bezahlen.|Without a health card you have to pay yourself.
+Ausgleich|Sport ist ein guter Ausgleich zur Arbeit.|Sport is a good balance to work.
+Wellness|Wir machen ein Wochenende Wellness.|We're having a wellness weekend.
+Kur|Nach der Operation fährt er zur Kur.|After the operation he is going for a health cure.
+Verzicht|Der Verzicht auf Zucker fällt mir schwer.|Doing without sugar is hard for me.
+Abnahme|Die Statistik zeigt eine leichte Abnahme.|The statistics show a slight decrease.
+Bundesland|Berlin ist eine Stadt und ein Bundesland.|Berlin is a city and a federal state.
+Altstadt|Die Altstadt ist fast tausend Jahre alt.|The old town is almost a thousand years old.
+Metropole|Berlin ist eine internationale Metropole.|Berlin is an international metropolis.
+Ostsee|Im Sommer fahren viele Berliner an die Ostsee.|In summer many Berliners go to the Baltic Sea.
+Wasserfall|Hinter dem Wald gibt es einen Wasserfall.|Behind the forest there is a waterfall.
+Kreuzfahrt|Meine Großeltern machen eine Kreuzfahrt.|My grandparents are going on a cruise.
+Pauschalreise|Bei der Pauschalreise ist der Flug inklusive.|The flight is included in the package holiday.
+Städtereise|Wir planen eine Städtereise nach Wien.|We're planning a city break in Vienna.
+Rundreise|Die Rundreise führt durch ganz Ägypten.|The round trip goes through all of Egypt.
+Hochsaison|In der Hochsaison sind die Hotels teuer.|In high season the hotels are expensive.
+Reiserücktrittsversicherung|Haben Sie eine Reiserücktrittsversicherung?|Do you have travel cancellation insurance?
+Stornierung|Die Stornierung ist kostenlos.|Cancellation is free of charge.
+Buchung|Ich habe eine Frage zu meiner Buchung.|I have a question about my booking.
+Zwischenlandung|Der Flug hat eine Zwischenlandung in Istanbul.|The flight has a stopover in Istanbul.
+Sicherheitskontrolle|Die Schlange an der Sicherheitskontrolle ist lang.|The queue at the security check is long.
+Großraumwagen|Ich reserviere einen Platz im Großraumwagen.|I'm reserving a seat in the open-plan carriage.
+Monatskarte|Mit der Monatskarte fahre ich durch ganz Berlin.|With the monthly ticket I travel all over Berlin.
+sich orientieren|In der neuen Stadt muss ich mich erst orientieren.|In the new city I have to get my bearings first.
+exotisch|Auf dem Markt gibt es exotische Früchte.|There are exotic fruits at the market.
+überlaufen|Der Strand ist im August völlig überlaufen.|The beach is completely overrun in August.
+Umweltproblem|Plastik ist ein großes Umweltproblem.|Plastic is a big environmental problem.
+Verschmutzung|Die Verschmutzung der Meere nimmt zu.|The pollution of the seas is increasing.
+Atomkraftwerk|2023 wurden die letzten Atomkraftwerke abgeschaltet.|The last nuclear power plants were shut down in 2023.
+Windkraft|Viel Strom kommt heute aus Windkraft.|A lot of electricity comes from wind power today.
+Windrad|Auf dem Feld stehen zehn Windräder.|There are ten wind turbines in the field.
+Solaranlage|Auf unserem Dach ist eine Solaranlage.|There is a solar panel system on our roof.
+nachhaltig|Wir versuchen, nachhaltig zu leben.|We try to live sustainably.
+Nachhaltigkeit|Nachhaltigkeit ist für viele Kunden wichtig.|Sustainability is important to many customers.
+Energieverbrauch|Der Energieverbrauch steigt im Winter.|Energy consumption rises in winter.
+Tierschutz|Sie arbeitet ehrenamtlich im Tierschutz.|She volunteers in animal protection.
+Naturschutzgebiet|Im Naturschutzgebiet sind Hunde an der Leine.|In the nature reserve dogs are on a lead.
+Mehrweg|Ich nehme lieber Mehrweg als Plastik.|I prefer reusable to plastic.
+Mülltrennung|Mülltrennung ist in Deutschland normal.|Waste separation is normal in Germany.
+Zerstörung|Der Sturm brachte Zerstörung.|The storm brought destruction.
+Niederschlag|Morgen gibt es kaum Niederschlag.|There will be hardly any precipitation tomorrow.
+Tau|Am Morgen lag Tau auf der Wiese.|In the morning there was dew on the meadow.
+Bildungssystem|Das Bildungssystem ist in jedem Bundesland anders.|The education system is different in every federal state.
+Hauptschule|Nach der Hauptschule machte er eine Ausbildung.|After secondary school he did vocational training.
+Abiturient|Die Abiturienten feiern ihren Abschluss.|The school leavers are celebrating their graduation.
+Schulpflicht|In Deutschland gibt es Schulpflicht.|Schooling is compulsory in Germany.
+Klassenfahrt|Die Klassenfahrt geht nach Hamburg.|The school trip is going to Hamburg.
+Nachhilfe|Ich gebe Kindern Nachhilfe in Mathe.|I tutor children in maths.
+Stichwort|Notieren Sie nur Stichwörter.|Only note down keywords.
+unterstreichen|Unterstreichen Sie die Verben.|Underline the verbs.
+zuordnen|Ordnen Sie die Bilder den Texten zu.|Match the pictures to the texts.
+Fakultät|Die Fakultät hat eine eigene Bibliothek.|The faculty has its own library.
+Dozent|Unser Dozent erklärt sehr gut.|Our lecturer explains very well.
+Studienplatz|Sie hat einen Studienplatz in Medizin bekommen.|She got a university place in medicine.
+Bachelor|Er hat seinen Bachelor in Berlin gemacht.|He did his bachelor's in Berlin.
+Germanistik|Meine Lehrerin hat Germanistik studiert.|My teacher studied German language and literature.
+Betriebswirtschaft|Betriebswirtschaft ist ein beliebtes Studienfach.|Business administration is a popular degree subject.
+Wortart|Zu welcher Wortart gehört dieses Wort?|Which part of speech is this word?
+Endung|Achte auf die Endung!|Pay attention to the ending!
+Betonung|Die Betonung liegt auf der ersten Silbe.|The stress is on the first syllable.
+unverständlich|Die Durchsage war unverständlich.|The announcement was incomprehensible.
+undeutlich|Er spricht sehr undeutlich.|He speaks very unclearly.
+soziale Medien|Soziale Medien kosten viel Zeit.|Social media take up a lot of time.
+Forum|Ich habe die Antwort in einem Forum gefunden.|I found the answer in a forum.
+Internetanschluss|Die Wohnung hat noch keinen Internetanschluss.|The flat doesn't have an internet connection yet.
+Flatrate|Mein Vertrag hat eine Flatrate.|My contract has a flat rate.
+Tarif|Welcher Tarif ist am günstigsten?|Which tariff is the cheapest?
+Guthaben|Ich habe kein Guthaben mehr auf dem Handy.|I have no credit left on my phone.
+SIM-Karte|Sie brauchen eine deutsche SIM-Karte.|You need a German SIM card.
+Anhang|Den Lebenslauf finden Sie im Anhang.|You'll find the CV in the attachment.
+Betreff|Schreib immer einen Betreff in die E-Mail.|Always put a subject in the email.
+Anrede|Nach der Anrede kommt ein Komma.|A comma follows the salutation.
+Datenschutz|Datenschutz ist in Deutschland sehr wichtig.|Data protection is very important in Germany.
+Zeitungsbericht|Der Zeitungsbericht war sehr interessant.|The newspaper report was very interesting.
+Leserbrief|Er hat einen Leserbrief an die Zeitung geschrieben.|He wrote a letter to the editor.
+Talkshow|Gestern war die Ministerin in einer Talkshow.|The minister was on a talk show yesterday.
+Trickfilm|Die Kinder sehen einen Trickfilm.|The children are watching an animated film.
+Leinwand|Das Kino hat eine riesige Leinwand.|The cinema has a huge screen.
+Übertragung|Die Übertragung beginnt um 20 Uhr.|The broadcast starts at 8 pm.
+E-Book|Im Zug lese ich ein E-Book.|I read an e-book on the train.
+Grafik|Die Grafik zeigt die Bevölkerung von Berlin.|The graphic shows the population of Berlin.
+Bundestag|Der Bundestag sitzt in Berlin.|The German parliament sits in Berlin.
+Bundeskanzler|Der Bundestag wählt den Bundeskanzler.|The parliament elects the Federal Chancellor.
+Bundespräsident|Der Bundespräsident wohnt im Schloss Bellevue.|The Federal President lives in Bellevue Palace.
+Koalition|Die zwei Parteien bilden eine Koalition.|The two parties are forming a coalition.
+Bürgerinitiative|Die Bürgerinitiative kämpft für mehr Radwege.|The citizens' initiative is fighting for more cycle paths.
+Ehrenamt|Viele Menschen haben ein Ehrenamt.|Many people do voluntary work.
+Hilfsorganisation|Sie arbeitet für eine Hilfsorganisation.|She works for an aid organisation.
+Kindergeld|Eltern bekommen jeden Monat Kindergeld.|Parents receive child benefit every month.
+Diskriminierung|Diskriminierung ist verboten.|Discrimination is forbidden.
+Bundeswehr|Mein Cousin ist bei der Bundeswehr.|My cousin is in the German armed forces.
+Terror|Die Menschen haben Angst vor Terror.|People are afraid of terror.
+Wiedervereinigung|Die Wiedervereinigung war 1990.|Reunification was in 1990.
+Flüchtlingsheim|Freiwillige geben Deutschkurse im Flüchtlingsheim.|Volunteers give German courses at the refugee accommodation.
+Einbürgerung|Für die Einbürgerung braucht man oft B1.|For naturalisation you often need B1.
+Zusammenleben|Regeln helfen beim Zusammenleben.|Rules help with living together.
+Atelier|Die Künstlerin arbeitet in ihrem Atelier.|The artist works in her studio.
+Eintrittspreis|Der Eintrittspreis ist zehn Euro.|The admission price is ten euros.
+Kabarett|Am Freitag gehen wir ins Kabarett.|On Friday we're going to the cabaret.
+Volksfest|Das Oktoberfest ist ein bekanntes Volksfest.|The Oktoberfest is a well-known folk festival.
+Jahrmarkt|Auf dem Jahrmarkt gibt es Zuckerwatte.|There's candyfloss at the fair.
+Weihnachtsmarkt|Auf dem Weihnachtsmarkt trinken wir Glühwein.|At the Christmas market we drink mulled wine.
+Adventskalender|Der Adventskalender hat 24 Türchen.|The Advent calendar has 24 little doors.
+Einweihungsparty|Am Samstag ist unsere Einweihungsparty.|Our house-warming party is on Saturday.
+Rutsche|Die Kinder wollen auf die Rutsche.|The children want to go on the slide.
+Kochrezept|Das Kochrezept ist von meiner Oma.|The recipe is from my grandma.
+Backpulver|Für den Kuchen brauchst du Backpulver.|You need baking powder for the cake.
+dünsten|Das Gemüse zehn Minuten dünsten.|Steam the vegetables for ten minutes.
+knusprig|Die Brötchen sind schön knusprig.|The rolls are nice and crispy.
+satt werden|Von einem Salat werde ich nicht satt.|A salad doesn't fill me up.
+Imbissbude|An der Imbissbude gibt es gute Pommes.|The snack stand has good fries.
+Currywurst|Eine Currywurst mit Pommes, bitte.|A curry sausage with fries, please.
+Döner|In Berlin isst man oft Döner.|In Berlin people often eat döner.
+Schnitzel|Das Schnitzel ist größer als der Teller.|The schnitzel is bigger than the plate.
+Bratwurst|Auf dem Grill liegen noch zwei Bratwürste.|There are two more sausages on the grill.
+Leberwurst|Ich esse Brot mit Leberwurst.|I eat bread with liver sausage.
+Rotkohl|Zur Ente gibt es Rotkohl und Klöße.|The duck comes with red cabbage and dumplings.
+Petersilie|Zum Schluss kommt Petersilie auf die Suppe.|Finally, parsley goes on the soup.
+Lebkuchen|Im Dezember backen wir Lebkuchen.|In December we bake gingerbread.
+Vollkornbrot|Vollkornbrot macht lange satt.|Wholemeal bread keeps you full for a long time.
+Johannisbeere|Im Garten wachsen rote Johannisbeeren.|Redcurrants grow in the garden.
+Konserve|Konserven sind lange haltbar.|Tinned food keeps for a long time.
+Schneidebrett|Leg das Fleisch auf das Schneidebrett.|Put the meat on the chopping board.
+Stammtisch|Jeden Mittwoch treffen sie sich am Stammtisch.|Every Wednesday they meet at their regulars' table.
+Begründung|Schreiben Sie eine kurze Begründung.|Write a short justification.
+insbesondere|Ich mag Obst, insbesondere Mango.|I like fruit, mangoes in particular.
+gleichfalls|Danke, gleichfalls!|Thanks, you too!
+erstens|Erstens habe ich keine Zeit.|Firstly, I don't have time.
+zweitens|Zweitens ist es zu teuer.|Secondly, it's too expensive.
+drittens|Und drittens will ich nicht.|And thirdly, I don't want to.
+einerseits|Einerseits ist der Job interessant, andererseits schlecht bezahlt.|On the one hand the job is interesting, on the other hand it's badly paid.
+je ... desto|Je mehr ich übe, desto besser spreche ich.|The more I practise, the better I speak.
+demnach|Er ist krank und kommt demnach nicht.|He is ill and accordingly isn't coming.
+folglich|Es gab Streik, folglich fuhr kein Zug.|There was a strike, consequently no train ran.
+Verwechslung|Das war eine Verwechslung.|That was a mix-up.
+kindlich|Er hat eine kindliche Freude an Zügen.|He takes a childlike pleasure in trains.
+konsequent|Du musst konsequent jeden Tag üben.|You have to practise consistently every day.
+inoffiziell|Das ist noch inoffiziell.|That's still unofficial.
+vorbildlich|Ihr Verhalten war vorbildlich.|Her behaviour was exemplary.
+Baumwollstoff|Das Hemd ist aus Baumwollstoff.|The shirt is made of cotton fabric.
+Kante|Ich habe mich an der Kante gestoßen.|I bumped into the edge.
+Zahlung|Die Zahlung ist heute angekommen.|The payment arrived today.
+Viereck|Zeichnen Sie ein Viereck.|Draw a square.
+Schlauch|Der Schlauch der Waschmaschine ist undicht.|The washing machine hose is leaking.
+Kategorie|In welche Kategorie gehört das?|Which category does that belong in?
+Aufkleber|Auf dem Laptop sind viele Aufkleber.|There are lots of stickers on the laptop.
+Locher|Kannst du mir den Locher geben?|Can you give me the hole punch?
+Zeitraum|In welchem Zeitraum haben Sie dort gearbeitet?|During which period did you work there?
+Rückgang|Es gibt einen Rückgang der Preise.|There is a decline in prices.
+Anreise|Die Anreise dauert fünf Stunden.|The journey there takes five hours.
