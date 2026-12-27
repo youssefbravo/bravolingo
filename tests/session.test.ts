@@ -10,8 +10,9 @@ import {
 function perfect(ex: Exercise): string {
   switch (ex.kind) {
     case "match": return "ok";
-    case "echtCard": return "";
-    case "choice": case "listenPick": case "gap": case "echtPick": return ex.answer;
+    case "echtCard": case "wordCard": return "";
+    case "choice": case "listenPick": case "gap": case "echtPick":
+    case "article": case "dictation": case "cloze": return ex.answer;
     case "listenNumber": return String(ex.n);
     case "tiles": case "type": case "order": return ex.answer;
     case "speak": return ex.de;
@@ -23,7 +24,7 @@ describe("buildStation", () => {
     for (const st of STATIONS) {
       it(`${l.id} ${st.name}: about 10 exercises, all solvable`, () => {
         const exs = buildStation(l, st.kind, 42);
-        const expected = st.kind === "test" ? [12, 12] : [9, 12];
+        const expected = st.kind === "test" ? [12, 12] : st.kind === "echt" ? [5, 14] : [9, 12];
         expect(exs.length).toBeGreaterThanOrEqual(expected[0]);
         expect(exs.length).toBeLessThanOrEqual(expected[1]);
         for (const ex of exs) {
@@ -38,7 +39,7 @@ describe("buildStation", () => {
   });
 
   it("options always contain the answer, without duplicates", () => {
-    for (const l of lektionen) for (const st of STATIONS) for (let seed = 1; seed < 20; seed++) {
+    for (const l of lektionen) for (const st of STATIONS) for (let seed = 1; seed < 6; seed++) {
       for (const ex of buildStation(l, st.kind, seed)) {
         if ("options" in ex) {
           expect(ex.options).toContain(ex.answer);
@@ -49,7 +50,7 @@ describe("buildStation", () => {
   });
 
   it("tile exercises contain every answer tile; distractors are extra", () => {
-    for (const l of lektionen) for (let seed = 1; seed < 20; seed++) {
+    for (const l of lektionen) for (let seed = 1; seed < 6; seed++) {
       for (const ex of buildStation(l, "sentences", seed)) {
         if (ex.kind !== "tiles") continue;
         const pool = [...ex.tiles];

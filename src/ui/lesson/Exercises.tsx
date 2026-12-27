@@ -3,14 +3,18 @@
 import { useEffect, useMemo, useRef, useState } from "react";
 import { say } from "../../audio/tts";
 import { listen, sttAvailable } from "../../audio/stt";
+import type { EchtCard } from "../../content/types";
 import type { Result } from "../../engine/check";
 import type {
-  ChoiceEx, EchtCardEx, EchtPickEx, Exercise, GapEx, ListenNumberEx, ListenPickEx,
-  MatchEx, OrderEx, SpeakEx, TilesEx, TypeEx
+  ArticleEx, ChoiceEx, ClozeEx, DictationEx, EchtCardEx, EchtPickEx, Exercise, GapEx, ListenNumberEx, ListenPickEx,
+  MatchEx, OrderEx, SpeakEx, TilesEx, TypeEx, WordCardEx
 } from "../../engine/exercises";
+import { getBank } from "../../content/bank";
+import { label } from "../../engine/gender";
 import { rng, shuffle } from "../../engine/text";
 import { Audio, De } from "../common/Bits";
 import { IconMic, IconSpeaker } from "../common/Icons";
+import { Tap, WordView } from "../common/Word";
 
 export interface ExProps<E extends Exercise> {
   ex: E;
@@ -34,7 +38,11 @@ export const TITLES: Record<Exercise["kind"], string> = {
   order: "Put the words in order",
   speak: "Say this sentence",
   echtCard: "Echt Deutsch",
-  echtPick: "Which fits best?"
+  echtPick: "Which fits best?",
+  wordCard: "New word",
+  article: "der, die or das?",
+  dictation: "Write what you hear",
+  cloze: "Finish the word"
 };
 
 export function titleFor(ex: Exercise): string {
@@ -56,6 +64,10 @@ export function ExerciseView(props: ExProps<Exercise>) {
     case "order": return <Order {...(props as ExProps<OrderEx>)} />;
     case "speak": return <Speak {...(props as ExProps<SpeakEx>)} />;
     case "echtCard": return <EchtCardView {...(props as ExProps<EchtCardEx>)} />;
+    case "wordCard": return <WordCard {...(props as ExProps<WordCardEx>)} />;
+    case "article": return <ArticlePick {...(props as ExProps<ArticleEx>)} />;
+    case "dictation": return <Dictation {...(props as ExProps<DictationEx>)} />;
+    case "cloze": return <Cloze {...(props as ExProps<ClozeEx>)} />;
     case "echtPick": return <EchtPick {...(props as ExProps<EchtPickEx>)} />;
   }
 }
@@ -248,7 +260,7 @@ function Tiles({ ex, value, setValue, result }: ExProps<TilesEx>) {
         ) : (
           <>
             {ex.audio && <Audio text={ex.audio} slow={false} />}
-            <span className="prompt-sentence" lang={ex.to === "en" ? "de" : "en"}>{ex.prompt}</span>
+            {ex.to === "en" ? <Tap className="prompt-sentence" text={ex.prompt} /> : <span className="prompt-sentence">{ex.prompt}</span>}
           </>
         )}
       </div>
@@ -300,7 +312,7 @@ function GermanInput({ value, setValue, result, placeholder }: { value: string; 
   return (
     <>
       <textarea
-        ref={ref} rows={3} lang="de"
+        ref={ref} rows={2} lang="de"
         className={`text-input ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}
         autoCapitalize="sentences" autoCorrect="off" autoComplete="off" spellCheck={false}
         placeholder={placeholder} aria-label="Your answer in German" value={value} disabled={!!result}
@@ -317,7 +329,7 @@ function GermanInput({ value, setValue, result, placeholder }: { value: string; 
 function TypeDe({ ex, value, setValue, result }: ExProps<TypeEx>) {
   return (
     <>
-      <div className="prompt"><span className="prompt-sentence">{ex.prompt}</span></div>
+      <div className="prompt column"><span className="prompt-sentence">{ex.prompt}</span>{ex.hint && <span className="hint">{ex.hint}</span>}</div>
       <GermanInput value={value} setValue={setValue} result={result} placeholder="Auf Deutsch …" />
     </>
   );
@@ -372,7 +384,7 @@ function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
               ? result.marks.map((m, i) => (
                   <span key={i} className={m.ok ? "word-ok" : "word-bad"}>{m.word} </span>
                 ))
-              : ex.de}
+              : <Tap text={ex.de} />}
           </span>
         </div>
         <span className="hint">{ex.en}</span>
@@ -394,15 +406,84 @@ function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
   );
 }
 
+/* ---------- word bank ---------- */
+
+function WordCard({ ex }: ExProps<WordCardEx>) {
+  const w = getBank()?.byId.get(ex.word);
+  useEffect(() => {
+    if (w) say(label(w));
+  }, [w]);
+  return w ? <WordView w={w} big /> : <button type="button" className="hint">Word not found</button>;
+}
+
+const ARTICLES = ["der", "die", "das"] as const;
+
+function ArticlePick({ ex, value, result, onAuto, setValue }: ExProps<ArticleEx>) {
+  return (
+    <>
+      <div className="prompt column center article-prompt">
+        <span className={`prompt-word ${result ? `art art-${ex.answer}` : ""}`} lang="de">
+          {result ? <b>{ex.answer}</b> : <span className="art-blank">?</span>} {ex.noun}
+        </span>
+        <span className="hint">{ex.en}</span>
+      </div>
+      <div className="article-row" role="radiogroup">
+        {ARTICLES.map((a) => (
+          <button
+            key={a} type="button" role="radio" aria-checked={value === a} disabled={!!result}
+            className={`article-btn a-${a} ${result ? (a === ex.answer ? "is-right" : value === a ? "is-wrong" : "off") : ""}`}
+            onClick={() => {
+              setValue(a);
+              say(`${ex.answer} ${ex.noun}`);
+              onAuto(a);
+            }}
+          >
+            {a}
+          </button>
+        ))}
+      </div>
+    </>
+  );
+}
+
+function Dictation({ ex, value, setValue, result }: ExProps<DictationEx>) {
+  useEffect(() => say(ex.answer), [ex]);
+  return (
+    <>
+      <div className="prompt center"><Audio text={ex.answer} big /></div>
+      <GermanInput value={value} setValue={setValue} result={result} placeholder="Was hörst du?" />
+    </>
+  );
+}
+
+function Cloze({ ex, value, setValue, result }: ExProps<ClozeEx>) {
+  const [a, b] = ex.text.split("___");
+  const shown = value ? (value.toLowerCase().startsWith(ex.first.toLowerCase()) ? value : ex.first + value) : ex.first + "…";
+  return (
+    <>
+      <div className="prompt column">
+        <p className="gap-sentence" lang="de">
+          {a}<span className={`gap-slot ${result ? (result.ok ? "is-right" : "is-wrong") : ""}`}>{result && !result.ok ? ex.answer : shown}</span>{b}
+        </p>
+        <span className="hint">{ex.en}</span>
+      </div>
+      <GermanInput value={value} setValue={setValue} result={result} placeholder={`${ex.first}…`} />
+    </>
+  );
+}
+
 /* ---------- echt ---------- */
 
 function EchtCardView({ ex }: ExProps<EchtCardEx>) {
-  const c = ex.card;
+  return <EchtCardBox c={ex.card} />;
+}
+
+export function EchtCardBox({ c }: { c: EchtCard }) {
   return (
     <div className="echt-card">
       <div className="echt-row book">
         <span className="echt-label">Im Buch</span>
-        <span className="echt-phrase" lang="de">{c.book}</span>
+        <Tap className="echt-phrase" text={c.book} />
         <Audio text={c.book} slow={false} />
       </div>
       <div className="echt-row real">
@@ -410,7 +491,7 @@ function EchtCardView({ ex }: ExProps<EchtCardEx>) {
         <div className="echt-list">
           {c.real.map((r) => (
             <div key={r} className="echt-item">
-              <span className="echt-phrase" lang="de">{r}</span>
+              <Tap className="echt-phrase" text={r} />
               <Audio text={r} slow={false} />
             </div>
           ))}

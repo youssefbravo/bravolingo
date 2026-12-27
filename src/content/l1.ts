@@ -1,7 +1,7 @@
 /* L1 · Hallo! Wer bist du? — aligned to Menschen A1.1. Original content. */
 import type { Lektion } from "./types";
 
-const l1: Lektion = {
+const l1: Omit<Lektion, "level" | "label"> = {
   "id": "L1",
   "line": "U1",
   "color": "#55a630",

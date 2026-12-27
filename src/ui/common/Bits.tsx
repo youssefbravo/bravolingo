@@ -1,6 +1,6 @@
 /* Shared little components: mascot, article-colored German, audio buttons,
    progress ring, line badge, grammar card. */
-import type { ReactNode } from "react";
+import { Fragment, type ReactNode } from "react";
 import { say } from "../../audio/tts";
 import { genderOf } from "../../engine/articles";
 import type { GrammarCard } from "../../content/types";
@@ -89,15 +89,31 @@ export function LineBadge({ line, color, small = false }: { line: string; color:
 }
 
 const W = ["wer", "wie", "woher", "wo", "was", "wann", "warum", "wohin"];
-/** Which slot holds the verb: first in yes/no questions, else second. */
+/** Which slot holds the verb: marked bold (verb-last clauses), first in yes/no
+    questions and orders, else second. */
 function verbSlot(row: string[]): number {
-  const yesNo = row[row.length - 1].trim().endsWith("?") && !W.includes(row[0].toLowerCase());
+  if (row.some((c) => c.includes("**"))) return -1;
+  const yesNo = /[?!]$/.test(row[row.length - 1].trim()) && !W.includes(row[0].toLowerCase());
   return yesNo ? 0 : 1;
+}
+
+/** **bold** and line breaks in card texts. */
+export function Rich({ text }: { text: string }) {
+  return (
+    <>
+      {text.split("\n").map((l, i) => (
+        <Fragment key={i}>
+          {i > 0 && <br />}
+          {l.split(/\*\*(.+?)\*\*/).map((t, j) => (j % 2 ? <b key={j}>{t}</b> : t.replace(/\*/g, "")))}
+        </Fragment>
+      ))}
+    </>
+  );
 }
 
 /** Table cell: color article phrases, leave the rest. */
 function Cell({ text }: { text: string }) {
-  return genderOf(text) ? <De text={text} /> : <>{text}</>;
+  return !text.includes("**") && genderOf(text) ? <De text={text} /> : <Rich text={text} />;
 }
 
 export function GrammarCardView({ card, color }: { card: GrammarCard; color?: string }) {
@@ -107,7 +123,7 @@ export function GrammarCardView({ card, color }: { card: GrammarCard; color?: st
       {card.parts.map((part, i) => (
         <section key={i} className="gpart">
           <h3>{part.h}</h3>
-          {part.p && <p>{part.p}</p>}
+          {part.p && <p><Rich text={part.p} /></p>}
           {part.table && (
             <div className="gtable-wrap">
               <table className="gtable">
@@ -126,19 +142,19 @@ export function GrammarCardView({ card, color }: { card: GrammarCard; color?: st
           )}
           {part.order && (
             <div className="gorder">
-              <div className="gorder-row gorder-head"><span>1</span><span>2</span><span>3</span></div>
+              {!part.order.flat().some((c) => c.includes("**")) && <div className="gorder-row gorder-head"><span>1</span><span>2</span><span>3</span></div>}
               {part.order.map((row, r) => {
                 const verb = verbSlot(row);
                 return (
                   <div key={r} className="gorder-row">
-                    {row.map((c, j) => <span key={j} className={j === verb ? "slot-verb" : ""}>{c}</span>)}
+                    {row.map((c, j) => <span key={j} className={j === verb ? "slot-verb" : ""}><Rich text={c} /></span>)}
                   </div>
                 );
               })}
               <p className="gorder-legend"><span className="slot-verb">verb</span></p>
             </div>
           )}
-          {part.note && <p className="gnote">{part.note}</p>}
+          {part.note && <p className="gnote"><Rich text={part.note} /></p>}
         </section>
       ))}
     </div>

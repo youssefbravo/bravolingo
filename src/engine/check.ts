@@ -64,7 +64,15 @@ export function courseWords(lang: Lang, content: Lektion[] = lektionen): Set<str
     }
     builtFor = content;
   }
-  return wordSets[lang];
+  return lang === "de" && bankForms.size ? bankForms : wordSets[lang];
+}
+
+/* Once the word bank is loaded its forms count as real words too. */
+let bankForms: Set<string> = new Set();
+let foldedForms: Set<string> | null = null;
+export function addKnownForms(forms: Iterable<string>) {
+  bankForms = new Set([...courseWords("de"), ...forms]);
+  foldedForms = null;
 }
 
 /* ---------- text answers ---------- */
@@ -102,7 +110,7 @@ export function checkText(input: string, accepted: string[], lang: Lang): TextRe
     if (oneTypo(iw, words(a), known)) return { verdict: "typo", matched: a };
   }
   if (lang === "de") {
-    const foldedKnown = new Set([...known].map(foldUmlauts));
+    const foldedKnown = known === bankForms ? (foldedForms ??= new Set([...known].map(foldUmlauts))) : new Set([...known].map(foldUmlauts));
     const fiw = iw.map(foldUmlauts);
     for (const a of accepted) {
       if (oneTypo(fiw, words(a).map(foldUmlauts), foldedKnown)) return { verdict: "typo", matched: a };
@@ -138,12 +146,23 @@ export function grade(ex: Exercise, value: string): Result {
     case "match":
       return { ok: value === "ok", verdict: value === "ok" ? "correct" : "wrong", correct: "" };
     case "echtCard":
+    case "wordCard":
       return { ok: true, verdict: "correct", correct: "" };
     case "choice":
     case "listenPick":
       return pick(value, ex.answer);
     case "gap":
       return { ...pick(value, ex.answer, ex.text.replace("___", ex.answer)), why: ex.why };
+    case "article":
+      return { ...pick(value, ex.answer, `${ex.answer} ${ex.noun}`), why: ex.why };
+    case "dictation":
+      return { ...fromText(checkText(value, [ex.answer], "de"), ex.answer), why: ex.en };
+    case "cloze": {
+      // The first letters are printed in the box: accept the rest alone too.
+      const r = checkText(value, [ex.answer], "de");
+      const rest = r.verdict === "wrong" ? checkText(ex.first + value.trim(), [ex.answer], "de") : r;
+      return { ...fromText(rest, ex.answer), correct: ex.full, why: ex.hint };
+    }
     case "echtPick":
       return { ...pick(value, ex.answer), why: ex.note };
     case "listenNumber": {

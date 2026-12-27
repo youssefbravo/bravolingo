@@ -1,7 +1,7 @@
 /* L3 · Familie & Sprachen — aligned to Menschen A1.1. Original content. */
 import type { Lektion } from "./types";
 
-const l3: Lektion = {
+const l3: Omit<Lektion, "level" | "label"> = {
   "id": "L3",
   "line": "U3",
   "color": "#8c6dab",

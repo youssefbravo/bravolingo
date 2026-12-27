@@ -9,7 +9,7 @@ const dir = process.argv[2];
 const REPORT = process.argv.includes("--report");
 if (!dir) throw new Error("Give the folder with deu.txt and de_50k.txt");
 
-const PHRASES = ["Viele Grüße", "am liebsten", "von ... bis", "Guten Appetit", "wie viele", "wie viel", "ein bisschen", "gute Besserung", "stimmt so",
+const PHRASES = ["zu Hause", "Viele Grüße", "am liebsten", "von ... bis", "Guten Appetit", "wie viele", "wie viel", "ein bisschen", "gute Besserung", "stimmt so",
   "zum Beispiel", "hin und zurück", "einmal pro Woche", "in Zukunft", "ab und zu", "gar nicht", "zum Glück", "gut gelaunt", "schlecht gelaunt",
   "soziale Medien", "im Gegensatz zu", "im Vergleich zu", "im Grunde", "im Allgemeinen", "vor allem", "je ... desto", "nach wie vor", "nicht nur", "auf jeden Fall",
   "auf keinen Fall", "von wegen", "zur Zeit", "in der Regel", "unter anderem", "so dass", "mit Absicht", "Berliner Mauer", "Europäische Union", "Angebot und Nachfrage", "Erste Hilfe", "künstliche Intelligenz", "biologisch abbaubar", "geschweige denn"];

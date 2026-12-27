@@ -1,0 +1,479 @@
+== B1.1 | Beziehungen | beziehung | Feelings and reasons
+card: The n-declension, and obwohl
+h: Some men get an -n
+t: subject | every other case
+t: der Kollege | den / dem Kolleg**en**
+t: der Student | den / dem Student**en**
+t: der Herr | den / dem Herr**n**
+p: Masculine people and animals ending in **-e**, **-ent**, **-ant**, **-ist**, plus Herr, Mensch, Nachbar, Bauer.
+h: obwohl = although
+p: Verb at the end: Wir sind Freunde, **obwohl** wir oft **streiten**.
+g: Ich habe meinen ___ getroffen. | Kollegen / Kollege / Kolleger | I met my colleague. | der Kollege, object → -n.
+g: Kennen Sie ___ Müller? | Herrn / Herr / Herren | Do you know Mr Müller? | Object → Herrn.
+g: Wir streiten oft, ___ wir uns lieben. | obwohl / weil / trotzdem | We often argue although we love each other. | although + verb last → obwohl.
+g: Ich helfe dem ___. | Nachbarn / Nachbar / Nachbars | I help the neighbour. | Dative → Nachbarn.
+g: Obwohl er müde ist, ___ er weiter. | arbeitet / er arbeitet / arbeiten | Although he's tired he keeps working. | Verb, comma, verb.
+g: Ich kann mich auf dich ___. | verlassen / vertrauen / glauben | I can rely on you. | sich verlassen auf.
+g: Sie hat sich ___ ihn verliebt. | in / an / mit | She fell in love with him. | sich verlieben in + accusative.
+g: Das ist die Meinung eines ___. | Experten / Experte / Expert | That's the opinion of an expert. | n-declension.
+s: Ich kann mich immer auf dich verlassen. | I can always rely on you.
+s: Obwohl wir verschieden sind, verstehen wir uns gut. | Although we are different, we get on well.
+s: Sie haben sich im Internet kennengelernt. | They met on the internet. | They met online.
+s: Vertrauen ist wichtiger als alles andere. | Trust is more important than anything else.
+s: Er hat sich bei mir entschuldigt. | He apologised to me. | He apologized to me.
+s: Ich habe mich mit meinem Kollegen gestritten. | I had an argument with my colleague. | I argued with my colleague.
+s: Ich vermisse meine Familie sehr. | I miss my family very much. | I miss my family a lot.
+s: Wir haben uns endlich wieder vertragen. | We have finally made up. | We finally made up.
+s: Sie ist eifersüchtig, obwohl es keinen Grund gibt. | She is jealous although there is no reason.
+s: Darüber möchte ich nicht reden. | I don't want to talk about that. | I'd rather not talk about it.
+e: Sie haben sich getrennt. | Die haben Schluss gemacht. ; Es ist aus. | "Schluss machen" = to break up.
+e: Er mag sie sehr. | Er steht auf sie. ; Er ist voll verknallt. | "auf jemanden stehen" = to fancy someone.
+k: Your friend asks whether you like the new neighbour. You do! | Ich glaube, ich steh auf ihn. / Ich stehe neben ihm. / Er steht mir. | Careful: "Er steht mir" would mean he suits you like a jacket.
+r: Bester Freund | You had an argument with your partner | Tell what happened, how you feel, ask for advice
+
+== B1.2 | Lebensgeschichten | lebenslauf | Written stories
+card: Präteritum, the storytelling past
+h: Regular: -te
+t: ich / er | wohn**te** | wir / sie | wohn**ten**
+t: du | wohn**test** | ihr | wohn**tet**
+h: Irregular: new vowel, no ending for ich and er
+t: gehen | ging | kommen | kam
+t: finden | fand | sehen | sah
+t: geben | gab | bleiben | blieb
+t: fahren | fuhr | schreiben | schrieb
+n: Speak with the perfect, **read and write** stories with the Präteritum. In speech you only need: war, hatte, gab, ging, dachte, wusste and the modals.
+g: Er ___ 1990 nach Berlin. | kam / kamte / kommte | He came to Berlin in 1990. | kommen → kam.
+g: Sie ___ zehn Jahre in Kairo. | lebte / lebt gestern / lob | She lived in Cairo for ten years. | Regular: lebte.
+g: Es ___ einmal ein König. | war / wurde / hatte | Once upon a time there was a king. | Fairy-tale start: Es war einmal.
+g: Plötzlich ___ das Licht aus. | ging / gehte / gang | Suddenly the light went out. | gehen → ging.
+g: Wir ___ eine kleine Wohnung. | fanden / findeten / fandten | We found a small flat. | finden → fanden.
+g: Niemand ___ die Antwort. | wusste / wisste / wußten | Nobody knew the answer. | wissen → wusste.
+g: Er ___ ihr einen Brief. | schrieb / schreibte / schriebte | He wrote her a letter. | ei → ie.
+g: Damals ___ es kein Internet. | gab / gibt / gebte | Back then there was no internet. | es gibt → es gab.
+s: Es war einmal ein armes Mädchen. | Once upon a time there was a poor girl.
+s: Er wuchs in einem kleinen Dorf auf. | He grew up in a small village.
+s: Mit zwanzig ging sie ins Ausland. | At twenty she went abroad.
+s: Damals gab es noch kein Internet. | Back then there was no internet yet.
+s: Ich wusste nicht, was ich sagen sollte. | I didn't know what to say. | I didn't know what I should say.
+s: Plötzlich stand er vor meiner Tür. | Suddenly he was standing at my door. | Suddenly he stood in front of my door.
+s: Sie verließ ihre Heimat mit einem Koffer. | She left her home country with one suitcase.
+s: Am Anfang fiel mir alles schwer. | At first everything was hard for me.
+s: Ein Zufall änderte sein Leben. | A coincidence changed his life. | A coincidence changed his life forever.
+s: Ich dachte, du kommst nicht mehr. | I thought you weren't coming any more.
+e: Ich hatte Glück. | Schwein gehabt! ; Glück gehabt! | A pig means luck in German.
+e: Ich hatte Pech. | So ein Pech! ; Dumm gelaufen. | "Dumm gelaufen" = tough luck, said about yourself or others.
+k: You nearly missed the last train, but caught it. | Schwein gehabt! / Ich habe ein Schwein. / Armes Schwein! | "Armes Schwein" means poor thing.
+r: Journalistin | She interviews you about your life | Tell your path to Germany as a story
+
+== B1.3 | Wohnen & Nachbarn | wohnen3 | After, before, while
+card: Time clauses and the past perfect
+h: What was first?
+t: word | meaning | tense
+t: bevor | before | any
+t: nachdem | after | one step further back
+t: während | while | same time
+t: bis | until | any
+t: seit / seitdem | since | present!
+t: sobald | as soon as | any
+h: Past of the past
+p: **hatte / war** + participle: Nachdem ich **gegessen hatte**, ging ich schlafen.
+n: "I have lived here since 2020" = Ich **wohne** seit 2020 hier. Still true → present tense.
+g: Nachdem wir ___ hatten, gingen wir. | gegessen / aßen / essen | After we had eaten we left. | hatten + participle.
+g: ___ ich in Berlin wohne, spreche ich mehr Deutsch. | Seitdem / Bevor / Nachdem | Since I've lived in Berlin I speak more German. | since → seitdem.
+g: Mach das Licht aus, ___ du gehst. | bevor / nachdem / während | Turn off the light before you go. | before → bevor.
+g: ___ ich koche, deckst du den Tisch. | Während / Bis / Seit | While I cook you set the table. | Same time → während.
+g: Warte hier, ___ ich zurückkomme. | bis / seit / bevor als | Wait here until I come back. | until → bis.
+g: Als ich ankam, ___ der Zug schon abgefahren. | war / hatte / ist | When I arrived the train had already left. | sein-verb → war abgefahren.
+g: Ich ___ seit drei Jahren hier. | wohne / habe gewohnt / wohnte | I've lived here for three years. | Still true → present.
+g: ___ er da ist, fangen wir an. | Sobald / Bis / Während | As soon as he's here we'll start. | as soon as → sobald.
+s: Seit wann wohnst du in dieser WG? | How long have you lived in this shared flat? | Since when have you lived in this shared flat?
+s: Bevor du einziehst, müssen wir streichen. | Before you move in we have to paint.
+s: Der Nachbar hat sich über den Lärm beschwert. | The neighbour complained about the noise. | The neighbor complained about the noise.
+s: Während ich arbeite, höre ich Musik. | While I work I listen to music.
+s: Nachdem er ausgezogen war, war es ruhig. | After he had moved out it was quiet.
+s: Bitte nehmen Sie Rücksicht auf die Nachbarn. | Please be considerate of the neighbours. | Please be considerate of the neighbors.
+s: Sobald ich den Vertrag habe, rufe ich an. | As soon as I have the contract I'll call.
+s: Die Heizung ist schon wieder kaputt. | The heating is broken again.
+s: Wer ist diese Woche mit Putzen dran? | Whose turn is it to clean this week?
+s: Wir suchen einen neuen Mitbewohner. | We're looking for a new flatmate. | We are looking for a new roommate.
+e: Du musst heute putzen. | Du bist dran! ; Du bist mit Putzen dran. | "Wer ist dran?" = whose turn is it, also in games.
+e: Es ist unordentlich. | Hier sieht's aus wie Sau! ; Was für ein Saustall! | Pigs again: Sau makes everything stronger.
+k: It's your flatmate's turn to clean, remind them nicely. | Du bist heute dran, oder? / Putz sofort! / Du bist Putzfrau. | "oder?" makes it soft.
+r: Nachbarin im Treppenhaus | She complains about your party | Apologise, explain, agree on rules
+
+== B1.4 | Beruf & Bewerbung | beruf3 | Formal German
+card: Genitive and formal connectors
+h: The genitive = of
+t: der | des Chef**s** | die | der Firma
+t: das | des Team**s** | plural | der Kollegen
+p: der Name **des** Mann**es**, das Büro **der** Chefin. Short nouns take **-es**.
+h: Prepositions with genitive
+p: **wegen, trotz, während, (an)statt**: wegen **des** Wetters, während **der** Arbeit.
+n: Spoken Germans often say "wegen **dem** Wetter". In applications and exams write the genitive.
+g: Das ist das Büro ___ Chefs. | des / der / dem | That's the boss's office. | der Chef → des Chefs.
+g: Wegen ___ Krankheit konnte ich nicht kommen. | der / die / den | Because of the illness I couldn't come. | die Krankheit → der.
+g: Während ___ Arbeitszeit ist das verboten. | der / die / dem | During working hours that is forbidden. | während + genitive.
+g: Der Name ___ ist Meier. (die Kollegin) | der Kollegin / die Kollegin / des Kollegin | The colleague's name is Meier. | die → der.
+g: Trotz des ___ habe ich gut gearbeitet. | Stresses / Stress / Stressen | Despite the stress I worked well. | Genitive → -es.
+g: Statt eines ___ schicke ich eine E-Mail. | Briefes / Brief / Briefen | Instead of a letter I'm sending an email. | statt + genitive.
+g: Ich bewerbe mich ___ die Stelle als Koch. | um / an / nach | I'm applying for the position as a cook. | sich bewerben um.
+g: Anfang ___ Monats bekomme ich mein Gehalt. | des / der / dem | At the beginning of the month I get my salary. | der Monat → des.
+s: Hiermit bewerbe ich mich um die Stelle. | I hereby apply for the position.
+s: Während der Probezeit kann man schnell kündigen. | During the probation period you can give notice quickly.
+s: Was sind die Aufgaben des neuen Mitarbeiters? | What are the tasks of the new employee?
+s: Ich habe eine Ausbildung als Koch gemacht. | I did vocational training as a cook. | I trained as a cook.
+s: Trotz der Überstunden macht die Arbeit Spaß. | Despite the overtime the work is fun.
+s: Welche Stärken haben Sie? | What strengths do you have? | What are your strengths?
+s: Ich arbeite gern im Team. | I like working in a team.
+s: Mit freundlichen Grüßen | Kind regards | Yours sincerely
+s: Über eine Einladung würde ich mich freuen. | I would be pleased to receive an invitation.
+s: Wegen des Streiks fahren heute keine Busse. | There are no buses today because of the strike.
+e: Er wurde gekündigt. | Er ist geflogen. ; Die haben ihn rausgeschmissen. | "fliegen" = to be fired.
+e: Ich habe heute blau gemacht. | Ich mach heute blau. | "blaumachen" = to skip work. Not something to tell your boss.
+k: You end an email to a company you're applying to. | Mit freundlichen Grüßen / Liebe Grüße / Tschüssi | "Liebe Grüße" is for people you know.
+r: Personalchef | Second interview for your dream job | Strengths, weaknesses, salary, questions about the company
+
+== B1.5 | Geld & Konsum | konsum | If I were rich
+card: Unreal wishes and conditions
+h: If ... , then ...
+p: Wenn ich reich **wäre**, **würde** ich ein Haus **kaufen**.
+t: verb | unreal form
+t: sein | wäre
+t: haben | hätte
+t: können / müssen / dürfen | könnte / müsste / dürfte
+t: wissen / kommen / geben | wüsste / käme / gäbe
+t: all others | würde + infinitive
+h: Too late (past)
+p: Wenn ich das **gewusst hätte**, **wäre** ich nicht **gekommen**. = If I had known that, I wouldn't have come.
+n: You can drop **wenn** and start with the verb: **Hätte** ich mehr Geld, ...
+g: Wenn ich mehr Zeit ___, würde ich reisen. | hätte / habe / hatte | If I had more time I would travel. | Unreal → hätte.
+g: Wenn ich du ___, würde ich sparen. | wäre / war / bin | If I were you I would save. | Unreal → wäre.
+g: Wenn er das gewusst ___, wäre er gekommen. | hätte / hat / wäre | If he had known he would have come. | wissen + haben → hätte.
+g: Was ___ du mit einer Million machen? | würdest / wurdest / wirst du | What would you do with a million? | would → würdest.
+g: Ich ___ gern reich! | wäre / hätte / würde | I'd like to be rich! | sein → wäre.
+g: Das ___ du mir sagen müssen! | hättest / wärst / hast du | You should have told me that! | Too late: hättest ... müssen.
+g: Ohne dich ___ ich das nicht geschafft. | hätte / wäre / habe | Without you I wouldn't have managed it. | schaffen + haben → hätte.
+g: ___ ich mehr Geld, würde ich umziehen. | Hätte / Habe / Wäre | If I had more money I would move. | wenn dropped → verb first.
+s: Was würdest du mit einer Million Euro machen? | What would you do with a million euros?
+s: Wenn ich mehr verdienen würde, könnte ich sparen. | If I earned more I could save.
+s: An deiner Stelle würde ich das nicht kaufen. | In your place I wouldn't buy that. | If I were you I wouldn't buy that.
+s: Das kann ich mir nicht leisten. | I can't afford that.
+s: Hätte ich das bloß früher gewusst! | If only I had known that earlier!
+s: Ich möchte das umtauschen. | I would like to exchange this. | I'd like to exchange that.
+s: Es lohnt sich nicht, das zu reparieren. | It isn't worth repairing that. | It's not worth fixing.
+s: Leider habe ich den Kassenzettel verloren. | Unfortunately I've lost the receipt.
+s: Ohne deine Hilfe hätte ich es nicht geschafft. | Without your help I wouldn't have managed it.
+s: Am Ende des Monats bin ich immer pleite. | At the end of the month I'm always broke.
+e: Ich habe kein Geld mehr. | Ich bin pleite. ; Ich bin blank. | "Kohle" and "Knete" are slang for money.
+e: Das kostet sehr viel. | Das kostet ein Vermögen! ; Das ist Abzocke! | "Abzocke" = rip-off.
+k: A club wants 25 euros entry. | Das ist ja Abzocke! / Das ist eine Kohle. / Ich zahle ein Vermögen. | The right word for unfair prices.
+r: Kundenservice am Telefon | You want to return broken headphones without a receipt | Explain, insist politely, find a solution
+
+== B1.6 | Gesundheit & Lebensstil | gesund3 | Advice and comparisons
+card: je ... desto, and sollte
+h: The more ..., the better ...
+o: Je mehr ich übe, desto besser | spreche | ich.
+p: **Je** + -er + verb at the **end**, **desto** + -er + verb **directly after**.
+h: Three ways to advise
+t: Du **solltest** ... | You should ...
+t: An deiner Stelle **würde** ich ... | If I were you ...
+t: Es wäre besser, wenn du ... | It would be better if you ...
+h: Comparatives before a noun
+p: ein gesünder**es** Leben, die best**e** Lösung: -er / -st first, **then** the normal ending.
+g: Je mehr du übst, ___ besser wirst du. | desto / dann / als | The more you practise the better you get. | je ... desto.
+g: Je ___ man wird, desto weiser ist man. | älter / alt / am ältesten | The older you get the wiser you are. | je + comparative.
+g: Je länger ich warte, desto nervöser ___ ich. | werde / ich werde / wird | The longer I wait the more nervous I get. | Verb right after the comparative.
+g: Ich brauche ein ___ Bett. | größeres / größer / große | I need a bigger bed. | größer + es.
+g: Das ist die ___ Lösung. | beste / besten / am besten | That's the best solution. | die + subject → -e.
+g: Du ___ mehr schlafen. | solltest / sollst du / würdest | You should sleep more. | Advice → solltest.
+g: Es wäre besser, wenn du zum Arzt ___. | gehen würdest / gehst würde / gingst würdest | It would be better if you went to the doctor. | würde goes last.
+g: Er verzichtet ___ Zucker. | auf / von / ohne | He does without sugar. | verzichten auf + accusative.
+s: Je früher du anfängst, desto besser ist es. | The earlier you start the better it is.
+s: Du solltest dich mehr ausruhen. | You should rest more.
+s: Ich versuche, weniger Zucker zu essen. | I'm trying to eat less sugar.
+s: Seitdem ich Sport mache, schlafe ich besser. | Since I started doing sport I sleep better.
+s: Der Arzt hat mich krankgeschrieben. | The doctor has signed me off sick. | The doctor gave me a sick note.
+s: Die Tabletten haben starke Nebenwirkungen. | The tablets have strong side effects.
+s: Ich habe mir das Rauchen abgewöhnt. | I gave up smoking. | I have quit smoking.
+s: Es wäre besser, wenn du zum Arzt gehst. | It would be better if you went to the doctor.
+s: Ein Spaziergang tut mir immer gut. | A walk always does me good.
+s: Je mehr ich lerne, desto mehr verstehe ich. | The more I learn the more I understand.
+e: Ich bin sehr gestresst. | Ich krieg die Krise! ; Ich kann nicht mehr. | "Ich kann nicht mehr" can also mean you're full after eating.
+e: Mach dir keine Sorgen. | Keine Panik! ; Mach dir keinen Kopf. | Literally: don't make yourself a head.
+k: Your friend worries about a small mistake. | Mach dir keinen Kopf! / Du hast keinen Kopf. / Kopf hoch weg! | "Kopf hoch!" would also be kind: chin up.
+r: Hausärztin | You sleep badly and have a lot of stress | Describe it, react to advice, make a plan
+
+== B1.7 | Reisen & Regionen | reise3 | Local colour
+card: Prepositions of place, complete
+h: Where are you going?
+t: goal | wohin? | wo?
+t: city, most countries | nach Berlin | in Berlin
+t: country with article | in die Türkei | in der Türkei
+t: building, inside | ins Hotel | im Hotel
+t: person | zu Anna | bei Anna
+t: water, border | ans Meer | am Meer
+t: island, mountain | auf die Insel | auf der Insel
+t: home | nach Hause | zu Hause
+n: **bei** = at someone's place. You sleep **bei** a friend, never "mit".
+g: Wir fahren ___ Türkei. | in die / nach / nach der | We're going to Turkey. | Country with article → in die.
+g: Im Sommer fahren wir ___ Meer. | ans / am / zum in | In summer we go to the sea. | wohin + water → ans.
+g: Ich übernachte ___ einer Freundin. | bei / mit / zu | I'm staying at a friend's place. | At someone's → bei.
+g: Sie wohnt ___ der Insel Rügen. | auf / in / an | She lives on the island of Rügen. | Island → auf.
+g: Ich gehe jetzt ___ Hause. | nach / zu / in | I'm going home now. | Direction → nach Hause.
+g: Er ist nicht ___ Hause. | zu / nach / im | He isn't at home. | Location → zu Hause.
+g: Wir gehen heute ___ Oma. | zu / nach / bei | We're going to grandma's today. | To a person → zu.
+g: Mein Zimmer liegt ___ dritten Stock. | im / am / auf dem | My room is on the third floor. | im Stock.
+s: Warst du schon mal in der Schweiz? | Have you ever been to Switzerland?
+s: Ich habe bei Freunden übernachtet. | I stayed overnight with friends. | I stayed with friends.
+s: Am Wochenende fahren wir an die Ostsee. | At the weekend we're going to the Baltic Sea. | On the weekend we're driving to the Baltic Sea.
+s: Muss man hier vorher reservieren? | Do you have to book in advance here? | Do you have to reserve in advance here?
+s: Die Landschaft hat mich sehr beeindruckt. | The landscape impressed me a lot.
+s: Wir haben uns in der Altstadt verlaufen. | We got lost in the old town.
+s: Lohnt sich ein Ausflug dorthin? | Is a trip there worth it?
+s: Ich möchte die Buchung stornieren. | I would like to cancel the booking. | I'd like to cancel the reservation.
+s: Die Einheimischen waren sehr gastfreundlich. | The locals were very hospitable.
+s: Von Berlin nach Potsdam ist es nicht weit. | It's not far from Berlin to Potsdam.
+e: Guten Tag! | Moin! ; Servus! ; Grüß Gott! | "Moin" works all day, not only in the morning. | Hamburg: Moin! ; Bayern: Servus! Grüß Gott! ; Schweiz: Grüezi! ; Berlin: Tach!
+e: Das Brötchen | Die Schrippe ; Die Semmel | Order the local word and people smile. | Berlin: Schrippe ; Bayern: Semmel ; Stuttgart: Weckle ; Hamburg: Rundstück
+k: You enter a bakery in Hamburg at 5 pm. | Moin! / Guten Morgen! / Grüezi! | Moin is for the whole day.
+r: Freund aus Süddeutschland | You plan a trip through Germany together | Choose regions, transport, places to sleep
+
+== B1.8 | Natur & Umwelt | natur3 | The passive, all tenses
+card: Passive: past, modal, von and durch
+h: Same recipe, other forms of werden
+t: now | Der Müll **wird** getrennt.
+t: story past | Der Wald **wurde** zerstört.
+t: perfect | Der Baum **ist** gefällt **worden**.
+t: with modal | Das Wasser **muss** gespart **werden**.
+h: By whom?
+p: Person → **von** + dative. Means or cause → **durch** + accusative.
+n: No "ge" on **worden** in the passive. geworden = has become.
+g: Viele Wälder ___ zerstört. (Präteritum) | wurden / würden / waren geworden | Many forests were destroyed. | Past passive → wurden.
+g: Das Problem muss gelöst ___. | werden / worden / sein werden | The problem has to be solved. | Modal + participle + werden.
+g: Das Haus ist 1900 gebaut ___. | worden / geworden / werden | The house was built in 1900. | Perfect passive → worden.
+g: Das Dorf wurde ___ einen Sturm zerstört. | durch / von / mit | The village was destroyed by a storm. | Cause → durch.
+g: Das Kind wurde ___ einem Hund gebissen. | von / durch / bei | The child was bitten by a dog. | Doer → von + dative.
+g: Hier ___ nicht geraucht werden. | darf / darf es / dürfen | Smoking is not allowed here. | Modal passive.
+g: Plastik kann ___ werden. | recycelt / recyceln / gerecycelt | Plastic can be recycled. | Participle without ge-.
+g: Wann ___ das Auto erfunden? | wurde / war / hat | When was the car invented? | Past passive → wurde.
+s: Der Müll muss getrennt werden. | The rubbish has to be separated. | Trash has to be separated.
+s: Viele Tierarten sind bedroht. | Many animal species are threatened.
+s: Die Bäume wurden im Winter gefällt. | The trees were cut down in winter.
+s: Dagegen muss etwas getan werden. | Something must be done about it. | Something has to be done about that.
+s: Durch das Hochwasser wurden Häuser zerstört. | Houses were destroyed by the flood.
+s: Ich versuche, Plastik zu vermeiden. | I try to avoid plastic. | I'm trying to avoid plastic.
+s: Der Klimawandel betrifft uns alle. | Climate change affects us all.
+s: Strom wird immer teurer. | Electricity is getting more and more expensive.
+s: Das Gesetz ist geändert worden. | The law has been changed.
+s: Wie kann man Energie sparen? | How can you save energy? | How can one save energy?
+e: Das ist mir egal. | Ist mir schnuppe. ; Juckt mich nicht. | "Juckt mich nicht" = doesn't itch me, youth slang.
+e: Es regnet stark. | Es schüttet! ; Es gießt wie aus Eimern! | Buckets instead of cats and dogs.
+k: Heavy rain, you call home to say you'll wait. | Es schüttet, ich warte noch. / Es regnet Katzen. / Der Regen gießt mich. | No cats and dogs in German.
+r: Mitbewohner | You want to live greener in the WG | Suggest three rules and defend them
+
+== B1.9 | Bildung & Lernen | schule3 | Two-part connectors
+card: Pairs that belong together
+h: Six pairs
+t: German | English
+t: nicht nur ..., sondern auch ... | not only ... but also ...
+t: sowohl ... als auch ... | both ... and ...
+t: entweder ... oder ... | either ... or ...
+t: weder ... noch ... | neither ... nor ...
+t: zwar ..., aber ... | it's true that ..., but ...
+t: einerseits ..., andererseits ... | on the one hand ...
+n: **weder noch** is already negative: no extra nicht or kein.
+g: Er spricht ___ Englisch als auch Arabisch. | sowohl / weder / entweder | He speaks both English and Arabic. | als auch → sowohl.
+g: Ich habe weder Zeit ___ Lust. | noch / oder / auch | I have neither time nor desire. | weder ... noch.
+g: Sie ist nicht nur klug, ___ auch fleißig. | sondern / aber / noch | She's not only clever but also hard-working. | nicht nur ... sondern auch.
+g: Entweder du lernst ___ du fällst durch. | oder / noch / und | Either you study or you fail. | entweder ... oder.
+g: Der Kurs ist ___ teuer, aber sehr gut. | zwar / weder / obwohl | The course is expensive, true, but very good. | zwar ... aber.
+g: Einerseits möchte ich reisen, ___ brauche ich Geld. | andererseits / anderseits auch / sondern | On the one hand I want to travel, on the other hand I need money. | einerseits ... andererseits.
+g: Ich bereite mich ___ die Prüfung vor. | auf / für / zu | I'm preparing for the exam. | sich vorbereiten auf.
+g: Weder er noch sie ___ gekommen. | ist / sind nicht / hat | Neither he nor she came. | weder noch needs no nicht.
+s: Ich spreche sowohl Arabisch als auch Englisch. | I speak both Arabic and English.
+s: Er hat weder angerufen noch geschrieben. | He neither called nor wrote.
+s: Entweder wir gehen jetzt oder wir bleiben. | Either we go now or we stay.
+s: Der Kurs ist zwar schwer, aber interessant. | The course is difficult but interesting.
+s: Ich bereite mich auf die B1-Prüfung vor. | I'm preparing for the B1 exam.
+s: Lernen macht nicht nur schlau, sondern auch Spaß. | Learning not only makes you smart, it's also fun.
+s: Ich kann mir Namen schlecht merken. | I'm bad at remembering names. | I can't remember names well.
+s: Du hast große Fortschritte gemacht! | You've made great progress! | You have made great progress!
+s: Mir fällt das Schreiben schwer. | Writing is hard for me. | I find writing difficult.
+s: Übung macht den Meister. | Practice makes perfect.
+e: Ich verstehe gar nichts. | Ich verstehe nur Bahnhof! | Literally "I only understand train station". Germans love this one.
+e: Ich habe das Wort vergessen. | Mir liegt's auf der Zunge! ; Wie heißt das noch mal? | "Wie heißt das noch mal?" buys you time in any conversation.
+k: A film is in dialect and you understand nothing. | Ich versteh nur Bahnhof. / Ich bin am Bahnhof. / Der Bahnhof versteht mich nicht. | The most famous German idiom.
+r: Studienberaterin | You want to study or do an apprenticeship | Compare both paths with einerseits / andererseits
+
+== B1.10 | Medien & Kommunikation | medien3 | What others said
+card: Reporting what people say
+h: Four ways to report
+t: Er sagt, **dass** er krank ist. | He says that he is ill.
+t: Er sagt, er **ist** krank. | without dass: normal word order
+t: Er sagt, er **sei** krank. | newspaper style
+t: **Laut** Anna ist er krank. | according to Anna
+h: News style: sei, habe, könne
+p: Konjunktiv I: stem + **-e** for er/sie: er **habe**, er **könne**, er **komme**. Only sein is special: er **sei**, sie **seien**.
+n: You need to **recognise** it in the news. You don't have to say it.
+g: Sie sagt, ___ sie keine Zeit hat. | dass / das / ob | She says that she has no time. | that → dass.
+g: Der Minister sagte, er ___ zufrieden. | sei / seid / sein | The minister said he was satisfied. | Reported speech → sei.
+g: ___ Wetterbericht regnet es morgen. | Laut / Leise / Durch | According to the forecast it will rain tomorrow. | according to → laut.
+g: Er fragte, ___ ich mitkomme. | ob / wenn / dass | He asked whether I'm coming along. | Yes/no question → ob.
+g: Die Firma teilt mit, sie ___ keine Fehler gemacht. | habe / haben hat / hast | The company says it has made no mistakes. | Konjunktiv I of haben: habe.
+g: Sie meint, das ___ stimmen. | könne / könnt / kannst | She thinks that may be right. | Konjunktiv I: könne.
+g: Hast du gehört, was er ___ hat? | gesagt / sagen / sagte | Did you hear what he said? | hat + participle.
+g: Angeblich ___ er sehr reich. | ist / sei dass / sein | Supposedly he's very rich. | angeblich already means "people say".
+s: Er hat gesagt, dass er später kommt. | He said that he is coming later. | He said he's coming later.
+s: Sie hat gefragt, ob du Zeit hast. | She asked whether you have time. | She asked if you have time.
+s: Ich habe gelesen, dass die Mieten steigen. | I read that rents are rising. | I've read that rents are going up.
+s: Man soll nicht alles glauben. | You shouldn't believe everything. | One shouldn't believe everything.
+s: Schalt bitte die Benachrichtigungen aus. | Please turn off the notifications.
+s: Der Beitrag wurde tausendmal geteilt. | The post was shared a thousand times.
+s: Laut einer Umfrage lesen Jugendliche weniger. | According to a survey teenagers read less.
+s: Angeblich hat er im Lotto gewonnen. | Supposedly he won the lottery. | Allegedly he won the lottery.
+s: Könnten Sie ihm etwas ausrichten? | Could you give him a message?
+s: Ich bin bis fünf Uhr erreichbar. | I can be reached until five o'clock. | I am reachable until five.
+e: Er hat gesagt: "Ich komme nicht." | Und er so: "Ich komm nicht." Und ich so: "Echt?" | "und ich so" is exactly English "and I was like".
+e: Das glaube ich nicht. | Erzähl keinen Quatsch! ; Verarsch mich nicht. | The second one is vulgar, for close friends only.
+k: A friend tells an unbelievable story. | Erzähl keinen Quatsch! / Das ist eine Lüge, bitte. / Du redest gut. | Friendly disbelief.
+r: Freundin | You read crazy news this morning | Retell it, say who said what, give your opinion
+
+== B1.11 | Politik & Geschichte | gesellschaft3 | Opinions in public
+card: Verb position: the complete map
+h: Every German sentence has a bracket
+t: type | verb | example
+t: statement | 2nd | Ich **gehe** heute wählen.
+t: yes/no, order | 1st | **Gehst** du wählen?
+t: weil, dass, ob ... | last | ..., weil ich wählen **gehe**.
+h: The middle: time, reason, manner, place
+p: **Te-Ka-Mo-Lo**: Ich fahre **morgen** (Te) **wegen der Arbeit** (Ka) **mit dem Zug** (Mo) **nach Bonn** (Lo).
+h: Two objects
+p: Two nouns: dative first: Ich gebe **dem Kind** **das Buch**. Pronoun jumps ahead: Ich gebe **es** dem Kind.
+g: Ich fahre ___ nach Bonn. | morgen mit dem Zug / mit dem Zug morgen / nach morgen Zug | I'm going to Bonn by train tomorrow. | Time before manner.
+g: Ich gebe ___ Buch. | dem Kind das / das dem Kind / das Kind dem | I give the child the book. | Two nouns → dative first.
+g: Ich gebe ___. (das Buch, ihm) | es ihm / ihm es / es ihn | I give it to him. | Two pronouns → accusative first.
+g: Nächstes Jahr ___ in Berlin gewählt. | wird / es wird / werden | There will be elections in Berlin next year. | Verb in position 2.
+g: Ich finde, dass alle wählen ___. | sollten / sollte / sollen es | I think that everyone should vote. | Plural, verb last.
+g: 1989 ___ die Berliner Mauer. | fiel / fallte / ist fallen | The Berlin Wall fell in 1989. | fallen → fiel.
+g: Meiner ___ nach ist das falsch. | Meinung / Idee / Denken | In my opinion that is wrong. | meiner Meinung nach.
+g: Ich bin ___ dieses Gesetz. | gegen / dagegen / wider | I'm against this law. | gegen + accusative.
+s: Meiner Meinung nach ist das ungerecht. | In my opinion that is unfair.
+s: Die Mauer fiel im November 1989. | The Wall fell in November 1989.
+s: Wer in Deutschland leben will, braucht Geduld. | Whoever wants to live in Germany needs patience.
+s: Ich bin dafür, dass Busse kostenlos sind. | I'm in favour of buses being free.
+s: Viele Menschen gingen auf die Straße. | Many people took to the streets.
+s: Das Parlament hat das Gesetz beschlossen. | The parliament passed the law.
+s: Darf man mit achtzehn wählen? | Are you allowed to vote at eighteen? | Can you vote at eighteen?
+s: Ich sehe das ganz anders. | I see that quite differently. | I see it completely differently.
+s: Alle Menschen sollten die gleichen Rechte haben. | All people should have the same rights.
+s: Früher war Deutschland geteilt. | Germany used to be divided.
+e: Ich bin nicht deiner Meinung. | Seh ich anders. ; Nee, find ich nicht. | Germans disagree directly. It isn't rude, it's interest.
+e: Du hast recht. | Stimmt. ; Da ist was dran. ; Eben! | "Eben!" = exactly, that's what I'm saying.
+k: Your friend says exactly what you think. | Eben! / Oben! / Vielleicht nicht. | One word, very native.
+r: Bekannter bei einem Abendessen | You discuss whether public transport should be free | Give your opinion, agree and disagree
+
+== B1.12 | Kultur & Feste | kultur3 | All relative clauses
+card: Relative clauses: was, wo, dessen
+h: Beyond der, die, das
+t: after | use | example
+t: alles, nichts, etwas, das | was | Alles, **was** ich weiß ...
+t: a place | wo | Die Stadt, **wo** ich wohne ...
+t: whose (der / das) | dessen | Der Mann, **dessen** Auto ...
+t: whose (die / plural) | deren | Die Frau, **deren** Sohn ...
+t: with preposition | auf den, mit dem ... | Der Bus, **auf den** ich warte ...
+n: The preposition always stands **before** the pronoun. German never leaves it hanging at the end.
+g: Das ist alles, ___ ich weiß. | was / das / dass | That's all I know. | alles → was.
+g: Die Stadt, ___ ich geboren bin, ist klein. | in der / die / in die | The city where I was born is small. | in + dative → in der.
+g: Der Mann, ___ Hund bellt, ist mein Nachbar. | dessen / deren / der | The man whose dog is barking is my neighbour. | der Mann → dessen.
+g: Die Frau, ___ Kinder hier spielen, ist Ärztin. | deren / dessen / die | The woman whose children play here is a doctor. | die Frau → deren.
+g: Das Konzert, ___ ich mich freue, ist morgen. | auf das / das auf / worauf das | The concert I'm looking forward to is tomorrow. | freuen auf → auf das.
+g: Es gibt nichts, ___ mich mehr nervt. | was / das / wo | There's nothing that annoys me more. | nichts → was.
+g: Der Freund, ___ ich gesprochen habe, kommt. | mit dem / dem mit / mit den | The friend I talked to is coming. | mit + dative.
+g: Wer das ___, ist verrückt. | macht / machen / man macht | Whoever does that is crazy. | wer = whoever + er-form.
+s: Das ist genau das, was ich gesucht habe. | That is exactly what I was looking for. | That's exactly what I was looking for.
+s: Der Film, von dem ich erzählt habe, läuft heute. | The film I told you about is on today.
+s: Karneval wird vor allem im Rheinland gefeiert. | Carnival is mainly celebrated in the Rhineland.
+s: Gibt es etwas, was du nicht magst? | Is there anything you don't like? | Is there something you don't like?
+s: Die Band, deren Lied du magst, spielt hier. | The band whose song you like is playing here.
+s: Was unternehmt ihr am Wochenende? | What are you doing at the weekend? | What are you up to this weekend?
+s: Heiligabend feiern wir mit der Familie. | We celebrate Christmas Eve with the family.
+s: Das ist der Ort, an dem wir uns trafen. | That is the place where we met. | This is the place where we met.
+s: Ich habe schon lange nicht mehr getanzt. | I haven't danced for a long time.
+s: Es hat sich gelohnt, früh zu kommen. | It was worth coming early.
+e: Die Party war langweilig. | War voll öde. ; Tote Hose! | "Tote Hose" (dead trousers) = nothing going on.
+e: Die Stimmung war sehr gut. | Da ging's ab! ; Die Stimmung war mega. | "abgehen" = to go off.
+k: A friend asks how the club was. It was empty. | Tote Hose. / Kaputte Hose. / Die Hose war leer. | Dead trousers, yes really.
+r: Kollege | He's never experienced your country's biggest celebration | Explain it: when, why, food, music
+
+== B1.13 | Kochen & Genießen | essen3 | Recipes and small words
+card: Modal particles: doch, mal, ja, eben, halt, denn
+h: Tiny words, native sound
+t: word | feeling | example
+t: mal | soft, casual | Guck **mal**!
+t: doch | come on / but you know | Komm **doch** mit!
+t: ja | we both know / surprise | Das ist **ja** toll!
+t: denn | friendly question | Was machst du **denn**?
+t: halt / eben | that's just how it is | Das ist **halt** so.
+t: eigentlich | by the way | Wie heißt du **eigentlich**?
+n: They have no translation and no stress. Add one per sentence and you sound two levels better.
+h: doch = the answer
+p: Du kommst **nicht**? – **Doch!** It says yes to a negative question.
+g: Komm ___ mal her! | doch / ja / denn | Do come here a moment! | Friendly push → doch (mal).
+g: Was ist ___ passiert? | denn / doch / halt | What happened? | Question → denn.
+g: Magst du keinen Käse? – ___! | Doch / Ja / Nein doch | Don't you like cheese? – Yes, I do! | Yes to a negative → doch.
+g: Das ist ___ lecker! | ja / denn / mal | Wow, that's tasty! | Surprise → ja.
+g: Da kann man nichts machen, das ist ___ so. | halt / denn / mal | Nothing to be done, that's just how it is. | Accepting → halt.
+g: Probier ___! | mal / denn / halt nicht | Try it! | Casual order → mal.
+g: Die Zwiebeln werden klein ___. | geschnitten / schneiden / geschneidet | The onions are cut up small. | Recipe passive.
+g: Wo kommst du ___ her? | eigentlich / halt / mal | Where are you from, by the way? | by the way → eigentlich.
+s: Probier doch mal! | Go on, try it! | Try it!
+s: Was gibt es denn heute zu essen? | What is there to eat today? | What's for dinner today?
+s: Zuerst die Zwiebeln klein schneiden. | First chop the onions finely. | First cut the onions into small pieces.
+s: Dann alles zwanzig Minuten kochen lassen. | Then let everything cook for twenty minutes.
+s: Das riecht ja lecker! | That smells delicious! | Wow, that smells tasty!
+s: Hast du keinen Hunger? Doch! | Aren't you hungry? Yes, I am! | Aren't you hungry? I am!
+s: Kannst du mir mal das Salz geben? | Can you pass me the salt? | Can you give me the salt?
+s: Der Kuchen ist leider nichts geworden. | Unfortunately the cake didn't turn out well.
+s: Das Rezept habe ich von meiner Mutter. | I have the recipe from my mother. | I got the recipe from my mother.
+s: Bei uns isst man viel schärfer. | Where I'm from people eat much spicier food.
+e: Das schmeckt sehr gut. | Boah, lecker! ; Schmeckt mega! | Say it with your mouth full and it's perfect.
+e: Ich bin satt. | Ich platze gleich! ; Ich kann nicht mehr. | Germans ask twice. Then they believe you.
+k: Your friend says: "Du magst kein Sushi, oder?" But you love it. | Doch, total! / Ja, ich mag. / Nein, ich mag. | "Doch" exists exactly for this moment.
+r: Freunde beim Kochabend | You teach them a dish from home | Explain the steps, use mal, doch, ja
+
+== B1.14 | Diskutieren | denken3 | Arguments that work
+card: Building an argument
+h: Five building blocks
+t: step | phrase
+t: opinion | Ich bin der Meinung, dass ...
+t: reason | Der Grund dafür ist, dass ...
+t: example | Zum Beispiel ... / Ein gutes Beispiel ist ...
+t: counter | Es stimmt zwar, dass ..., aber ...
+t: summary | Zusammenfassend kann man sagen, dass ...
+n: This is the exact plan for the B1 speaking and writing exam. Learn one phrase per block by heart.
+h: Connectors by effect
+t: result | deshalb, deswegen, daher, also
+t: contrast | trotzdem, dennoch, jedoch
+t: addition | außerdem, zusätzlich
+g: Ich bin der ___, dass das richtig ist. | Meinung / Meinen / Idee | I am of the opinion that this is right. | der Meinung sein.
+g: Es ist teuer. ___ dauert es lange. | Außerdem / Trotzdem / Obwohl | It's expensive. Besides, it takes a long time. | Adding → außerdem.
+g: Es stimmt ___, dass es teuer ist, aber es lohnt sich. | zwar / aber / weder | It's true that it's expensive, but it's worth it. | zwar ... aber.
+g: Das Wetter war schlecht. ___ hatten wir Spaß. | Dennoch / Deswegen / Außer | The weather was bad. Still, we had fun. | Contrast → dennoch.
+g: Ich stimme Ihnen ___. | zu / ein / an | I agree with you. | zustimmen.
+g: Das hängt ___ ab, wie viel es kostet. | davon / darauf / dafür | That depends on how much it costs. | abhängen von → davon.
+g: Im Vergleich ___ früher ist es besser. | zu / mit als / von | Compared to before it's better. | im Vergleich zu.
+g: Der Grund dafür ist, ___ viele keine Zeit haben. | dass / weil dass / denn | The reason is that many have no time. | Der Grund ist, dass.
+s: Ich bin der Meinung, dass jeder Sport machen sollte. | I am of the opinion that everyone should do sport.
+s: Da stimme ich dir völlig zu. | I completely agree with you there. | I totally agree with you.
+s: Das kommt darauf an. | That depends. | It depends.
+s: Ein großer Vorteil ist, dass man Zeit spart. | A big advantage is that you save time.
+s: Außerdem ist es besser für die Umwelt. | Besides, it is better for the environment.
+s: Es gibt sowohl Vorteile als auch Nachteile. | There are both advantages and disadvantages.
+s: Darf ich kurz etwas dazu sagen? | May I briefly say something about that?
+s: Ich verstehe, was Sie meinen. | I understand what you mean. | I see what you mean.
+s: Zusammenfassend kann man sagen, dass es sich lohnt. | In summary one can say that it is worth it.
+s: Davon bin ich nicht überzeugt. | I'm not convinced of that. | I am not convinced.
+e: Das kommt darauf an. | Kommt drauf an. ; Jein. | "Jein" = ja + nein. A real word!
+e: Das ist Unsinn. | So ein Quatsch! ; Blödsinn! | Strong but fine among friends.
+k: Someone asks "Magst du Berlin?" and the answer is yes and no. | Jein. / Neija. / Vielleicht nein ja. | Best invention of the German language.
+r: Prüfer in der B1-Prüfung | Topic: Should children have mobile phones? | Opinion, two reasons, example, counter-argument, conclusion

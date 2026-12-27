@@ -59,8 +59,13 @@ export interface GrammarCard {
   parts: GrammarPart[];
 }
 
+export type Level = "A1.1" | "A1.2" | "A2" | "B1" | "B2";
+
 export interface Lektion {
   id: string;
+  level: Level;
+  /** "Lektion 13" in A1 (same numbers as the book), "A2.4" later */
+  label: string;
   /** U-Bahn line label, e.g. "U1" */
   line: string;
   color: string;
@@ -77,12 +82,4 @@ export interface Lektion {
   picks: EchtPick[];
   roleplay: Roleplay;
   grammar: GrammarCard;
-}
-
-/** A Lektion that is not written yet: shown locked on the map. */
-export interface FutureLektion {
-  id: string;
-  line: string;
-  title: string;
-  grammar: string;
 }

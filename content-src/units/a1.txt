@@ -1,0 +1,746 @@
+== L4 | Wohnung & Möbel | wohnen | Furniture, prices, opinions
+card: der, das, die and er, es, sie
+h: Every noun has a gender
+t: gender | the | it
+t: masculine | der Tisch | er
+t: neuter | das Bett | es
+t: feminine | die Lampe | sie
+t: plural | die Stühle | sie
+n: "It" copies the article: de**r** → e**r**, da**s** → e**s**, di**e** → si**e**.
+h: Trick: the ending tells you
+t: ending | article | example
+t: -e | die (mostly) | die Lampe
+t: -chen | das (always) | das Mädchen
+t: -er | der (mostly) | der Computer
+g: Das ist ___ Tisch. | der / die / das | That is the table. | Tisch is masculine: der Tisch.
+g: Wie teuer ist ___ Lampe? | die / der / das | How expensive is the lamp? | Lampe ends in -e: die Lampe.
+g: ___ Bett ist sehr groß. | Das / Der / Die | The bed is very big. | das Bett is neuter.
+g: Der Stuhl ist schön. ___ kostet 40 Euro. | Er / Es / Sie | The chair is nice. It costs 40 euros. | der Stuhl → er.
+g: Das Sofa ist neu. ___ ist blau. | Es / Er / Sie | The sofa is new. It is blue. | das Sofa → es.
+g: Die Lampe ist alt. ___ ist kaputt. | Sie / Er / Es | The lamp is old. It is broken. | die Lampe → sie.
+g: Die Stühle sind billig. ___ kosten nur 20 Euro. | Sie / Er / Es | The chairs are cheap. They cost only 20 euros. | Plural is always die → sie.
+g: Der Schrank ist ___ teuer. | zu / nach / von | The wardrobe is too expensive. | zu + adjective = too.
+s: Wie viel kostet der Tisch? | How much does the table cost? | How much is the table?
+s: Der Schrank ist sehr groß. | The wardrobe is very big.
+s: Die Lampe ist zu teuer. | The lamp is too expensive.
+s: Das Sofa kostet nur 90 Euro. | The sofa costs only 90 euros.
+s: Wie findest du das Bett? | What do you think of the bed? | How do you find the bed?
+s: Ich finde es schön. | I think it is beautiful. | I think it's nice. | I find it beautiful.
+s: Der Teppich ist hässlich. | The carpet is ugly.
+s: Die Stühle sind nicht praktisch. | The chairs are not practical.
+s: Das ist ein gutes Angebot. | That is a good offer.
+s: Wir brauchen einen Schreibtisch. | We need a desk.
+e: Das ist sehr teuer. | Boah, ist das teuer! ; Das ist ja mega teuer. | "Boah" shows surprise. "mega" makes any adjective stronger.
+e: Das gefällt mir. | Voll schön! ; Sieht gut aus. | "voll" = really, totally.
+k: You see a price you can't believe. Say it naturally. | Boah, ist das teuer! / Der Preis ist hoch. / Das ist ein Preis. | Ist das teuer! with the verb first is how Germans express surprise.
+r: Verkäufer im Möbelhaus | You are in a furniture shop and need a lamp | Ask the price, give an opinion, decide
+
+== L5 | Dinge & Material | dinge | Things, colours, "what is that called?"
+card: ein, eine, kein, keine
+h: New thing → ein. Known thing → der.
+t: | der | das | die | plural
+t: a | ein Stift | ein Buch | eine Brille | Stifte
+t: not a | kein Stift | kein Buch | keine Brille | keine Stifte
+p: First mention: Das ist **ein** Stift. After that: **Der** Stift ist blau.
+n: "Not a" is never "nicht ein". It is always **kein**.
+h: nicht or kein?
+p: **kein** kills a noun: Ich habe kein Geld. **nicht** kills everything else: Das ist nicht teuer.
+g: Das ist ___ Schlüssel. | ein / eine / einen | That is a key. | der Schlüssel → ein.
+g: Ist das ___ Brille? | eine / ein / einer | Is that a pair of glasses? | die Brille → eine.
+g: Das ist ___ Buch, das ist ein Heft. | kein / keine / nicht | That's not a book, that's an exercise book. | das Buch → kein.
+g: Das sind ___ Fotos. | keine / kein / nicht | Those are not photos. | Plural → keine.
+g: Ich habe ___ Zeit. | keine / kein / nicht | I have no time. | die Zeit → keine Zeit.
+g: Die Flasche ist ___ schwer. | nicht / keine / kein | The bottle is not heavy. | Adjective → nicht.
+g: Das ist eine Tasche. ___ Tasche ist aus Leder. | Die / Eine / Der | That's a bag. The bag is made of leather. | Second mention → definite article.
+g: Die Kette ist ___ Metall. | aus / von / mit | The necklace is made of metal. | Material → aus.
+s: Was ist das? | What is that? | What's that?
+s: Das ist ein Kugelschreiber. | That is a ballpoint pen. | That's a pen.
+s: Wie heißt das auf Deutsch? | What is that called in German? | What's that called in German?
+s: Wie schreibt man das? | How do you write that? | How do you spell that?
+s: Können Sie das bitte wiederholen? | Can you repeat that, please?
+s: Das ist keine Uhr. | That is not a watch. | That's not a clock.
+s: Die Brille ist aus Plastik. | The glasses are made of plastic.
+s: Ich habe leider kein Feuerzeug. | Unfortunately I don't have a lighter.
+s: Der Schlüssel ist klein und rund. | The key is small and round.
+s: Ich verstehe das Wort nicht. | I don't understand the word.
+e: Können Sie das bitte wiederholen? | Wie bitte? ; Nochmal bitte? | "Was?" works with friends but sounds rude to strangers.
+e: Ich weiß das nicht. | Keine Ahnung. ; Weiß ich nicht. | Germans often drop "das" and start with the verb.
+k: You didn't hear the lady at the counter. What do you say? | Wie bitte? / Was? / Nochmal! | "Wie bitte?" is always polite.
+r: Freund im Café | You forgot the German word for something on the table | Describe it: colour, shape, material
+
+== L6 | Büro & Technik | buero | Plural and the accusative
+card: Plural and the accusative
+h: Plural: five patterns
+t: pattern | one | many
+t: -e / ¨-e | der Tisch | die Tische
+t: -er / ¨-er | das Kind | die Kinder
+t: -(e)n | die Lampe | die Lampen
+t: - / ¨- | der Computer | die Computer
+t: -s | das Handy | die Handys
+n: Nouns ending in -e almost always add -n. Foreign words often add -s. In the plural the article is always **die**.
+h: Accusative: only "der" changes
+t: | der | das | die | plural
+t: subject | der Drucker | das Handy | die Maus | die Stifte
+t: object | den Drucker | das Handy | die Maus | die Stifte
+t: a (object) | einen Drucker | ein Handy | eine Maus | Stifte
+p: After haben, brauchen, suchen, finden, kaufen: ask "who or what?" That is the accusative.
+g: Ich brauche ___ Drucker. | einen / ein / eine | I need a printer. | der Drucker, object → einen.
+g: Hast du ___ Handy? | ein / einen / eine | Do you have a mobile? | das Handy stays ein.
+g: Ich suche ___ Schlüssel. | den / der / dem | I'm looking for the key. | der → den in the accusative.
+g: Wir haben zwei ___. | Computer / Computern / Computers | We have two computers. | der Computer, die Computer: no change.
+g: Im Büro sind drei ___. | Lampen / Lampe / Lampes | There are three lamps in the office. | -e → -en.
+g: Ich habe heute ___ Termin. | keinen / kein / keine | I have no appointment today. | der Termin, object → keinen.
+g: Er schreibt ___ E-Mail. | eine / einen / ein | He is writing an email. | die E-Mail stays eine.
+g: Die ___ sind neu. | Handys / Handy / Handyen | The mobiles are new. | Foreign word → -s.
+s: Ich brauche einen Termin. | I need an appointment.
+s: Hast du einen Stift? | Do you have a pen?
+s: Ich habe heute keine Zeit. | I have no time today. | I don't have time today.
+s: Wo sind die Rechnungen? | Where are the invoices? | Where are the bills?
+s: Mein Chef sucht den Kalender. | My boss is looking for the calendar.
+s: Der Drucker ist kaputt. | The printer is broken.
+s: Wir haben viele Kunden. | We have many customers. | We have a lot of customers.
+s: Ich schreibe eine Nachricht. | I am writing a message. | I'm writing a message.
+s: Die Kollegin hat zwei Bildschirme. | The colleague has two screens.
+s: Wie ist deine Telefonnummer? | What is your phone number? | What's your phone number?
+e: Ich rufe dich an. | Ich meld mich! ; Ich ruf dich an. | "Ich meld mich" = I'll be in touch.
+e: Auf Wiederhören! | Tschüs! ; Bis dann! | "Auf Wiederhören" is only for the phone and formal.
+k: You end a phone call with a friend. | Alles klar, bis dann! / Auf Wiederhören! / Gute Reise! | "Auf Wiederhören" is for offices and strangers.
+r: Kollege im Büro | Your computer is broken | Ask for help and borrow what you need
+
+== L7 | Freizeit | freizeit | Hobbies, can and can't
+card: können and the sentence bracket
+h: können
+t: ich / er / sie | kann
+t: du | kannst
+t: wir / sie / Sie | können
+t: ihr | könnt
+n: ich and er are identical and have no ending. That is true for all modal verbs.
+h: The bracket
+p: The modal is in position 2. The second verb waits at the very end, in the infinitive.
+o: Ich | kann | gut schwimmen.
+o: Er | kann | nicht kochen.
+o: Kannst | du | Gitarre spielen?
+h: gern
+p: verb + **gern** = to like doing. Ich koche gern. = I like cooking.
+g: ___ du Klavier spielen? | Kannst / Kann / Könnt | Can you play the piano? | du → kannst.
+g: Er ___ sehr gut kochen. | kann / kannt / kannst | He can cook very well. | er → kann, no -t.
+g: Ich kann leider nicht ___. | schwimmen / schwimme / schwimmt | Unfortunately I can't swim. | Second verb: infinitive at the end.
+g: ___ ihr Ski fahren? | Könnt / Können / Kannst | Can you all ski? | ihr → könnt.
+g: Ich spiele ___ Fußball. | gern / gut gern / mögen | I like playing football. | verb + gern.
+g: Was ___ du in der Freizeit? | machst / machen / macht | What do you do in your free time? | du → machst.
+g: Meine Eltern ___ gut tanzen. | können / kann / könnt | My parents can dance well. | sie (they) → können.
+g: Ich gehe ___ ins Kino. | oft / viel / sehr | I often go to the cinema. | How often? → oft.
+s: Kannst du Gitarre spielen? | Can you play the guitar? | Can you play guitar?
+s: Ich kann nicht gut tanzen. | I can't dance well. | I cannot dance well.
+s: Was sind deine Hobbys? | What are your hobbies?
+s: Ich koche sehr gern. | I like cooking very much. | I really like cooking. | I love cooking.
+s: Mein Bruder spielt oft Fußball. | My brother often plays football. | My brother often plays soccer.
+s: Du kannst super singen! | You can sing really well! | You sing great!
+s: Wir treffen am Samstag Freunde. | We are meeting friends on Saturday. | We're meeting friends on Saturday.
+s: Ich lese lieber Bücher. | I prefer reading books. | I prefer to read books.
+s: Kann ich hier rauchen? | Can I smoke here?
+s: Das ist leider nicht möglich. | Unfortunately that is not possible.
+e: Das ist sehr gut. | Geil! ; Krass! ; Richtig gut! | "geil" is everyday slang among friends, never in the office.
+e: Ich habe Lust. | Ich hab Bock! ; Ich bin dabei! | "Bock haben" = to be up for it (slang).
+k: A friend plays you a great song. React naturally. | Richtig gut! / Das ist korrekt. / Ich bin gut. | "Richtig gut" fits everywhere.
+r: Neue Person im Sprachkurs | You want to get to know each other | Ask about hobbies and find one you share
+
+== L8 | Zeit & Termine | zeit | Clock, days, making plans
+card: Time words and verb in position 2
+h: Which little word?
+t: word | for | example
+t: um | clock time | um acht Uhr
+t: am | day, part of day | am Montag, am Abend
+t: im | month, season | im Mai, im Sommer
+t: von ... bis | from ... to | von neun bis zwölf
+n: Only exception: **in der** Nacht.
+h: The verb never moves from position 2
+o: Ich | gehe | am Montag ins Kino.
+o: Am Montag | gehe | ich ins Kino.
+p: If time comes first, the subject jumps behind the verb.
+h: halb is a trap
+p: **halb acht** = 7:30, half way *to* eight.
+g: Der Film beginnt ___ 20 Uhr. | um / am / im | The film starts at 8 pm. | Clock time → um.
+g: ___ Samstag habe ich Zeit. | Am / Um / Im | On Saturday I have time. | Day → am.
+g: Der Kurs ist ___ neun bis zwölf Uhr. | von / um / am | The course is from nine to twelve. | von ... bis.
+g: Am Abend ___ ich zu Hause. | bin / ich bin / ist | In the evening I am at home. | Verb in position 2, then the subject.
+g: Es ist halb drei. = ___ | 2:30 Uhr / 3:30 Uhr / 3:15 Uhr | It is half past two. | halb drei = half way to three.
+g: Ich arbeite nicht in ___ Nacht. | der / die / dem | I don't work at night. | in der Nacht is the exception.
+g: ___ Sommer fahren wir ans Meer. | Im / Am / Um | In summer we go to the sea. | Season → im.
+g: Hast du ___ Lust? | heute Abend / am Abend heute / Abend | Do you feel like it this evening? | this evening = heute Abend.
+s: Wie spät ist es? | What time is it?
+s: Es ist halb acht. | It is half past seven. | It's half past seven. | It's seven thirty.
+s: Hast du am Freitag Zeit? | Do you have time on Friday? | Are you free on Friday?
+s: Am Montag kann ich nicht. | I can't on Monday. | On Monday I can't.
+s: Gehen wir zusammen ins Kino? | Shall we go to the cinema together?
+s: Der Kurs beginnt um neun Uhr. | The course starts at nine o'clock. | The course begins at nine.
+s: Heute Abend gehe ich ins Konzert. | This evening I am going to a concert. | Tonight I'm going to a concert.
+s: Tut mir leid, ich habe keine Zeit. | I'm sorry, I have no time. | Sorry, I don't have time.
+s: Vielleicht nächste Woche? | Maybe next week?
+s: Wann hast du Zeit? | When do you have time? | When are you free?
+e: Gute Idee, ich komme gern. | Klar, bin dabei! ; Passt! ; Klingt gut. | "Passt" = works for me.
+e: Leider habe ich keine Zeit. | Sorry, schaff ich nicht. ; Geht leider nicht. | "schaffen" here = to make it.
+k: A friend asks: "Freitag um acht?" You agree. | Passt! / Es ist acht. / Ich passe. | "Ich passe" would mean you're skipping your turn.
+r: Freundin am Telefon | You want to meet this week | Suggest a time, react to a no, agree
+
+== L9 | Essen & Trinken | essen | Food, polite wishes
+card: möchten and compound nouns
+h: möchten = would like
+t: ich / er / sie | möchte
+t: du | möchtest
+t: wir / sie / Sie | möchten
+t: ihr | möchtet
+p: Politer than "Ich will". The object is accusative: Ich möchte **einen** Kaffee.
+h: Glued words
+p: der Apfel + **der Kuchen** = **der** Apfelkuchen. The last part decides the article and the meaning.
+t: die Tomate + die Suppe | die Tomatensuppe
+t: das Obst + der Salat | der Obstsalat
+t: der Käse + das Brot | das Käsebrot
+h: Four strange verbs
+p: essen: du **isst**, er **isst**. nehmen: du **nimmst**, er **nimmt**. mögen: ich **mag**. sprechen: du **sprichst**.
+g: Ich ___ einen Kaffee, bitte. | möchte / möchten / mag | I would like a coffee, please. | ich → möchte.
+g: Was ___ du trinken? | möchtest / möchte / möchtet | What would you like to drink? | du → möchtest.
+g: Ich möchte ___ Salat. | einen / ein / eine | I'd like a salad. | der Salat, object → einen.
+g: Er ___ keinen Fisch. | isst / esst / essen | He doesn't eat fish. | essen: e → i.
+g: Ich ___ keinen Käse. | mag / möge / magt | I don't like cheese. | mögen: ich mag.
+g: ___ Kartoffelsuppe schmeckt gut. | Die / Der / Das | The potato soup tastes good. | die Suppe decides.
+g: Wir ___ zwei Bier, bitte. | nehmen / nimmt / nehmt | We'll take two beers, please. | wir → nehmen.
+g: Trinkst du ___ Tee? | gern / lecker / mögen | Do you like drinking tea? | verb + gern.
+s: Ich möchte bestellen, bitte. | I would like to order, please. | I'd like to order, please.
+s: Was möchten Sie trinken? | What would you like to drink?
+s: Ich nehme die Tomatensuppe. | I'll have the tomato soup. | I'll take the tomato soup.
+s: Isst du gern Fisch? | Do you like eating fish? | Do you like fish?
+s: Das schmeckt sehr gut. | That tastes very good. | It tastes very good.
+s: Ich trinke lieber Tee. | I prefer tea. | I prefer drinking tea.
+s: Zum Frühstück esse ich Brot mit Käse. | For breakfast I eat bread with cheese.
+s: Haben Sie auch vegetarische Gerichte? | Do you also have vegetarian dishes?
+s: Ich habe großen Hunger. | I am very hungry. | I'm very hungry.
+s: Die Rechnung, bitte. | The bill, please. | The check, please.
+e: Ich möchte einen Kaffee, bitte. | Ich nehm 'nen Kaffee. ; Einen Kaffee, bitte. | "Ich krieg ..." is also normal at the bakery.
+e: Ich möchte bezahlen. | Zahlen, bitte! ; Können wir zahlen? | Then: "Zusammen oder getrennt?"
+k: At the bakery it's your turn. | Ich hätte gern zwei Brötchen. / Geben Sie Brötchen! / Ich will Brötchen. | "Ich hätte gern" is the golden phrase in shops.
+r: Kellner im Restaurant | You are hungry and vegetarian | Order food and a drink, then pay
+
+== L10 | Unterwegs | reise | Trains, travel, separable verbs
+card: Separable verbs
+h: The prefix flies to the end
+o: Der Zug | fährt | um acht Uhr ab.
+o: Ich | steige | in Köln um.
+o: Wann | kommst | du an?
+t: verb | meaning | ich ...
+t: ab·fahren | depart | ich fahre ab
+t: an·kommen | arrive | ich komme an
+t: ein·steigen | get on | ich steige ein
+t: um·steigen | change | ich steige um
+t: an·rufen | call | ich rufe an
+n: Listen for the stress. **AN**kommen: stress on the prefix → it separates. be**KOM**men: no stress → it stays.
+h: With a modal verb
+p: Then it sticks together at the end: Ich muss in Köln **umsteigen**.
+g: Der Zug ___ um 9 Uhr ab. | fährt / fahren / abfährt | The train leaves at 9. | abfahren: fährt ... ab.
+g: Wann kommst du in Berlin ___? | an / ab / um | When do you arrive in Berlin? | ankommen → an at the end.
+g: Wir müssen in Hannover ___. | umsteigen / steigen um / um steigen | We have to change in Hanover. | With a modal verb it stays together.
+g: Ich ___ dich heute Abend an. | rufe / anrufe / ruft | I'll call you this evening. | anrufen: rufe ... an.
+g: Bitte ___ Sie hier aus. | steigen / aussteigen / steigt | Please get off here. | aussteigen: steigen ... aus.
+g: Ich fahre ___ dem Bus. | mit / bei / auf | I go by bus. | Transport → mit + dative.
+g: Von welchem ___ fährt der Zug? | Gleis / Halt / Platz | Which platform does the train leave from? | Platform at the station = das Gleis.
+g: Sie ___ mich vom Bahnhof ab. | holt / abholt / holst | She picks me up from the station. | abholen: holt ... ab.
+s: Wann fährt der Zug ab? | When does the train leave? | When does the train depart?
+s: Ich komme um zehn Uhr an. | I arrive at ten o'clock. | I'm arriving at ten.
+s: Sie müssen in Leipzig umsteigen. | You have to change in Leipzig.
+s: Der Zug hat zehn Minuten Verspätung. | The train is ten minutes late. | The train has a ten-minute delay.
+s: Holst du mich ab? | Will you pick me up? | Are you picking me up?
+s: Ich nehme die U-Bahn. | I'm taking the underground. | I take the subway. | I take the underground.
+s: Wo ist die Haltestelle? | Where is the stop?
+s: Steigen Sie bitte ein! | Please get on!
+s: Eine Fahrkarte nach Hamburg, bitte. | A ticket to Hamburg, please. | One ticket to Hamburg, please.
+s: Ich rufe dich später an. | I'll call you later. | I will call you later.
+e: Der Zug hat Verspätung. | Die Bahn wieder ... ; Zug fällt aus. | Complaining about Deutsche Bahn is the best small talk in Germany.
+e: Die Straßenbahn kommt. | Die Tram kommt. ; Die Bahn kommt. | In Berlin people say "die Tram". | München: die Tram ; Köln: die Bahn
+k: You need to know if this train goes to Alexanderplatz. | Fährt die zum Alex? / Ist das Alexanderplatz hier? / Wo ist mein Zug? | Berliners call it "der Alex".
+r: Frau am Schalter der Bahn | You want to go to Hamburg tomorrow | Ask about time, platform, changing and price
+
+== L11 | Mein Tag | alltag | The perfect tense with haben
+card: Talking about the past: Perfekt with haben
+h: haben + ge...t
+o: Ich | habe | gestern Pizza gemacht.
+o: Was | hast | du am Sonntag gemacht?
+t: type | infinitive | participle
+t: regular | machen | gemacht
+t: -t / -d stem | arbeiten | gearbeitet
+t: irregular | lesen | gelesen
+t: separable | einkaufen | eingekauft
+t: -ieren | telefonieren | telefoniert
+n: Trick: regular = ge + **t**. Irregular = ge + **en**, often with a new vowel (trinken → getrunken). Learn those as a rhyme: singen gesungen, trinken getrunken, finden gefunden.
+p: In spoken German this is THE past tense. "Ich machte" sounds like a book.
+g: Ich habe gestern lange ___. | gearbeitet / gearbeiten / arbeitet | I worked for a long time yesterday. | -t stem: ge-arbeit-et.
+g: ___ du schon gegessen? | Hast / Bist / Habst | Have you eaten yet? | essen + haben.
+g: Wir haben einen Film ___. | gesehen / geseht / sehen | We watched a film. | Irregular: gesehen.
+g: Er hat im Supermarkt ___. | eingekauft / geeinkauft / einkauft | He shopped at the supermarket. | Separable: ein-ge-kauft.
+g: Ich habe mit Mama ___. | telefoniert / getelefoniert / telefonieren | I talked to mum on the phone. | -ieren never takes ge-.
+g: Was habt ihr am Wochenende ___? | gemacht / gemachen / machen | What did you do at the weekend? | Regular: ge-mach-t.
+g: Sie ___ einen Brief geschrieben. | hat / ist / haben | She wrote a letter. | sie (she) → hat.
+g: Ich habe den Text ___. | gelesen / gelest / lesen | I read the text. | Irregular: gelesen.
+s: Was hast du gestern gemacht? | What did you do yesterday?
+s: Ich habe lange geschlafen. | I slept for a long time. | I slept in.
+s: Wir haben zusammen gekocht. | We cooked together.
+s: Hast du gut geschlafen? | Did you sleep well?
+s: Ich habe die Wohnung aufgeräumt. | I tidied up the flat. | I cleaned up the apartment.
+s: Er hat den ganzen Tag gearbeitet. | He worked all day. | He worked the whole day.
+s: Hast du schon gefrühstückt? | Have you had breakfast yet? | Did you have breakfast already?
+s: Ich habe meine Hausaufgaben vergessen. | I forgot my homework.
+s: Am Abend habe ich ferngesehen. | In the evening I watched TV.
+s: Wir haben viel gelacht. | We laughed a lot.
+e: Ich habe nichts gemacht. | Hab nix gemacht. ; Einfach gechillt. | In speech "ich habe" shrinks to "hab".
+e: Ich bin sehr müde. | Ich bin voll fertig. ; Ich bin so kaputt. | "fertig" and "kaputt" both mean exhausted here.
+k: Monday morning, a colleague asks: "Und, wie war's?" | Super, hab einfach gechillt. / Es ist Montag. / Ich war Wochenende. | "Wie war's?" asks about the weekend.
+r: Kollegin am Montag | She asks about your weekend | Tell her three things you did, ask back
+
+== L12 | Feste & Jahreszeiten | feste | The perfect tense with sein
+card: Perfekt with sein
+h: Movement or change → sein
+o: Ich | bin | nach Berlin gefahren.
+o: Er | ist | um sieben aufgestanden.
+t: A → B | gehen, fahren, fliegen, kommen, laufen
+t: change of state | aufstehen, einschlafen, aufwachsen, sterben
+t: just learn | sein (gewesen), bleiben (geblieben), passieren (passiert)
+n: Test: does the person end up somewhere else or in another state? Yes → **sein**. If there is an object, it is almost always **haben**.
+h: Dates
+p: **im** Januar, **im** Winter, **am** Wochenende, **an** Weihnachten or **zu** Weihnachten.
+g: Ich ___ nach Italien geflogen. | bin / habe / ist | I flew to Italy. | Movement A→B → sein.
+g: Wann ___ du aufgestanden? | bist / hast / ist | When did you get up? | Change of state → sein.
+g: Wir ___ zu Hause geblieben. | sind / haben / seid | We stayed at home. | bleiben → sein.
+g: Sie ___ ein Geschenk gekauft. | hat / ist / sind | She bought a present. | There is an object → haben.
+g: Er ist mit dem Zug ___. | gefahren / gefahrt / fahren | He went by train. | Irregular: gefahren.
+g: ___ Dezember feiern wir Weihnachten. | Im / Am / Um | In December we celebrate Christmas. | Month → im.
+g: Was ist ___? | passiert / gepassiert / passieren | What happened? | -ieren: no ge-.
+g: Wir ___ viel getanzt. | haben / sind / hat | We danced a lot. | No A→B, just an activity → haben.
+s: Wir sind nach Hamburg gefahren. | We went to Hamburg. | We drove to Hamburg.
+s: Ich bin früh aufgestanden. | I got up early.
+s: Wann bist du nach Hause gekommen? | When did you come home? | When did you get home?
+s: Im Sommer sind wir ans Meer gefahren. | In summer we went to the sea.
+s: Er ist zu Hause geblieben. | He stayed at home.
+s: Was ist passiert? | What happened?
+s: Alles Gute zum Geburtstag! | Happy birthday! | All the best for your birthday!
+s: Ich bin noch nie in Wien gewesen. | I have never been to Vienna. | I've never been to Vienna.
+s: Wir haben bis zwei Uhr gefeiert. | We celebrated until two o'clock. | We partied until two.
+s: Frohe Weihnachten und ein gutes neues Jahr! | Merry Christmas and a happy new year!
+e: Ein gutes neues Jahr! | Guten Rutsch! ; Frohes Neues! | "Guten Rutsch" only before midnight, "Frohes Neues" only after.
+e: Herzlichen Glückwunsch zum Geburtstag! | Alles Gute! ; Alles Gute zum Geburtstag! | Never say it before the day: Germans think it brings bad luck.
+k: It's 30 December and you leave the office. | Guten Rutsch! / Frohes Neues! / Alles Gute zum Geburtstag! | Before New Year: Guten Rutsch.
+r: Freund aus dem Kurs | You tell each other about your last trip | Say where, how, what you did and what happened
+
+== L13 | Wege in der Stadt | weg | Asking for directions
+card: Where? Places with the dative
+h: wo? → dative
+t: | der | das | die | plural
+t: dative | dem Bahnhof | dem Hotel | der Bank | den Häusern
+t: short form | im, am, beim, zum | im, am, beim, zum | in der, zur |
+p: Prepositions of place: in, an, auf, neben, zwischen, vor, hinter, über, unter.
+n: Dative melody: de**m** · de**m** · de**r** · de**n** + n.
+h: Directions
+p: Gehen Sie **geradeaus**, dann die zweite Straße **links**. An der Ampel **rechts**.
+g: Das Hotel ist neben ___ Bank. | der / die / dem | The hotel is next to the bank. | wo? die Bank → der Bank.
+g: Die Post ist hinter ___ Bahnhof. | dem / den / der | The post office is behind the station. | der Bahnhof → dem.
+g: Ich stehe ___ der Ampel. | an / in / unter | I'm standing at the traffic light. | at a point → an.
+g: Das Café ist zwischen ___ Park und der Kirche. | dem / den / das | The café is between the park and the church. | der Park → dem Park.
+g: Gehen Sie immer ___. | geradeaus / rechte / linke | Keep going straight on. | straight ahead = geradeaus.
+g: Wie komme ich ___ Bahnhof? | zum / zur / in | How do I get to the station? | zu + dem = zum.
+g: Wie komme ich ___ Apotheke? | zur / zum / nach | How do I get to the pharmacy? | zu + der = zur.
+g: Das Auto steht vor ___ Haus. | dem / das / den | The car is in front of the house. | das Haus → dem Haus.
+s: Entschuldigung, wo ist der Bahnhof? | Excuse me, where is the station?
+s: Wie komme ich zum Hauptbahnhof? | How do I get to the main station?
+s: Gehen Sie hier geradeaus. | Go straight ahead here.
+s: Biegen Sie an der Ampel links ab. | Turn left at the traffic lights.
+s: Das Hotel ist neben der Bank. | The hotel is next to the bank.
+s: Die Apotheke ist gegenüber vom Supermarkt. | The pharmacy is opposite the supermarket.
+s: Ist das weit von hier? | Is it far from here? | Is that far from here?
+s: Zu Fuß sind es fünf Minuten. | It is five minutes on foot. | It's five minutes on foot.
+s: Ich bin leider nicht von hier. | I'm not from here, unfortunately. | Unfortunately I'm not from here.
+s: Der Eingang ist hinter dem Haus. | The entrance is behind the house.
+e: Entschuldigung, können Sie mir helfen? | Sorry, kurze Frage: ... ; Tschuldigung! | "Kurze Frage" is the friendly way to stop someone.
+e: Ich weiß den Weg nicht. | Keine Ahnung, bin auch nicht von hier. | You will hear this a lot in Berlin.
+k: You stop a stranger in the street. | Entschuldigung, kurze Frage! / Hey du! / Achtung! | "Achtung" means danger.
+r: Passant auf der Straße | You're lost and need the pharmacy | Ask the way, repeat it back, say thanks
+
+== L14 | Mein Haus | haus | Flat and family possessions
+card: mein, dein, sein, ihr
+h: Whose is it?
+t: ich | mein | wir | unser
+t: du | dein | ihr | euer
+t: er / es | sein | sie | ihr
+t: sie (she) | ihr | Sie | Ihr
+p: They take the same endings as **ein**: mein Tisch, mein**e** Lampe, mein**en** Tisch (object).
+n: **sein** = his, **ihr** = her. Look at the owner first, then at the noun for the ending.
+h: Names
+p: Annas Wohnung, Toms Auto. No apostrophe! In speech: die Wohnung **von** Anna.
+g: Das ist Paul und das ist ___ Haus. | sein / ihr / dein | That's Paul and that's his house. | Paul = er → sein.
+g: Lena sucht ___ Schlüssel. | ihren / ihrem / ihr | Lena is looking for her key. | sie → ihr, der Schlüssel object → -en.
+g: Wir lieben ___ Wohnung. | unsere / unser / unseren | We love our flat. | die Wohnung → unsere.
+g: Wo ist ___ Küche? (du) | deine / dein / ihre | Where is your kitchen? | die Küche → deine.
+g: Das ist ___ Auto. (Anna) | Annas / Anna's / Annas' | That's Anna's car. | No apostrophe in German.
+g: Herr Meyer, ist das ___ Tasche? | Ihre / ihre / deine | Mr Meyer, is that your bag? | Formal you → capital I.
+g: Kinder, wo sind ___ Schuhe? | eure / euer / ihre | Children, where are your shoes? | ihr → euer → eure.
+g: Er vermietet ___ Zimmer. | sein / seinen / seiner | He's renting out his room. | das Zimmer stays sein.
+s: Unsere Wohnung hat drei Zimmer. | Our flat has three rooms. | Our apartment has three rooms.
+s: Das Bad ist klein, aber hell. | The bathroom is small but bright.
+s: Wie hoch ist die Miete? | How much is the rent? | How high is the rent?
+s: Mein Zimmer ist im zweiten Stock. | My room is on the second floor.
+s: Seine Eltern haben einen Garten. | His parents have a garden.
+s: Ihr Balkon ist sehr groß. | Her balcony is very big.
+s: Die Nebenkosten sind inklusive. | Additional costs are included. | Utilities are included.
+s: Ich suche eine Wohnung in Berlin. | I'm looking for a flat in Berlin. | I am looking for an apartment in Berlin.
+s: Unsere Nachbarn sind sehr nett. | Our neighbours are very nice. | Our neighbors are very nice.
+s: Wann kann ich die Wohnung sehen? | When can I see the flat? | When can I view the apartment?
+e: Die Wohnung kostet warm 900 Euro. | 900 warm. ; Kalt oder warm? | "warm" = with heating costs, "kalt" = without.
+e: Das ist die Wohnung von Anna. | Das ist Anna ihre Wohnung. ; Annas Wohnung. | "Anna ihre" is heard everywhere but wrong in writing.
+k: You're viewing a flat. You want to know the full price. | Ist das warm oder kalt? / Ist die Wohnung warm? / Ist es kalt hier? | It's about the rent, not the temperature.
+r: Vermieterin | You view a flat in Neukölln | Ask about rent, size, neighbours and when you can move in
+
+== L15 | Mein Viertel | weg | Neighbourhood, verbs with the dative
+card: mir, dir, ihm, ihr
+h: Dative pronouns
+t: ich | mir | wir | uns
+t: du | dir | ihr | euch
+t: er / es | ihm | sie | ihnen
+t: sie (she) | ihr | Sie | Ihnen
+h: Verbs that always take the dative
+p: gefallen, helfen, gehören, danken, schmecken, passen, gratulieren, antworten.
+n: Think "to me": Das gefällt **mir** = it is pleasing to me.
+h: es gibt
+p: "There is" = **es gibt** + accusative: Es gibt **einen** Park.
+g: Das Viertel gefällt ___. | mir / mich / ich | I like the neighbourhood. | gefallen + dative.
+g: Kannst du ___ helfen? (er) | ihm / ihn / er | Can you help him? | helfen + dative: ihm.
+g: Das Fahrrad gehört ___. (sie, she) | ihr / sie / ihm | The bike belongs to her. | gehören + dative: ihr.
+g: Hier gibt es ___ Park. | einen / ein / einem | There is a park here. | es gibt + accusative.
+g: Wie gefällt ___ Berlin? (du) | dir / dich / du | How do you like Berlin? | gefallen + dative.
+g: Wir danken ___. (Sie) | Ihnen / Sie / Ihr | We thank you. | danken + dative.
+g: Schmeckt ___ die Suppe? (ihr) | euch / ihr / euer | Do you like the soup? | ihr → euch.
+g: Die Schuhe passen ___ nicht. (ich) | mir / mich / mein | The shoes don't fit me. | passen + dative.
+s: Berlin gefällt mir sehr. | I like Berlin very much. | I really like Berlin.
+s: Gibt es hier einen Supermarkt? | Is there a supermarket here?
+s: Können Sie mir bitte helfen? | Can you please help me? | Can you help me, please?
+s: Wem gehört das Fahrrad? | Who does the bike belong to? | Whose bike is this?
+s: In meinem Viertel gibt es viele Cafés. | There are many cafés in my neighbourhood. | In my neighborhood there are a lot of cafés.
+s: Der Park gefällt den Kindern. | The children like the park.
+s: Hier gibt es kein Kino. | There is no cinema here. | There's no cinema here.
+s: Ich danke dir für deine Hilfe. | I thank you for your help. | Thank you for your help.
+s: Wie gefällt euch die Wohnung? | How do you like the flat? | How do you all like the apartment?
+s: Es gibt einen Spielplatz und eine Bäckerei. | There is a playground and a bakery.
+e: Das gefällt mir. | Find ich gut. ; Mag ich. | Dropping the first word is typical spoken German.
+e: Mein Viertel ist schön. | Mein Kiez ist voll schön. | "Kiez" is the Berlin word for your own neighbourhood. | Berlin: Kiez ; Köln: Veedel ; Wien: Grätzl
+k: A Berliner asks where you live. | Mein Kiez ist Wedding. / Ich wohne im Dorf Berlin. / Mein Zentrum ist Wedding. | Kiez makes you sound local at once.
+r: Neuer Nachbar | They just moved in | Tell them what there is in your Kiez and what you like
+
+== L16 | Im Hotel | service | Problems, appointments, time
+card: vor, nach, in, für + time
+h: When exactly?
+t: word | case | example
+t: vor | dative | vor dem Essen, vor einer Stunde (an hour ago)
+t: nach | dative | nach dem Kurs
+t: in | dative | in einer Stunde
+t: für | accusative | für einen Tag
+t: ab | dative | ab nächster Woche
+n: **vor** einer Woche = a week **ago**. It stands in front, not behind like in English.
+g: Ich bin ___ einer Stunde angekommen. | vor / nach / für | I arrived an hour ago. | ago = vor + dative.
+g: ___ dem Frühstück gehe ich joggen. | Nach / Für / Ab | After breakfast I go jogging. | after = nach + dative.
+g: Der Techniker kommt in ___ Stunde. | einer / eine / einen | The technician is coming in an hour. | in + time + dative.
+g: Ich bleibe für ___ Monat. | einen / einem / ein | I'm staying for a month. | für + accusative.
+g: Vor ___ Essen wasche ich die Hände. | dem / das / den | Before the meal I wash my hands. | vor + dative.
+g: Die Heizung ___ nicht. | funktioniert / arbeitet / macht | The heating doesn't work. | Machines: funktionieren.
+g: Können wir den Termin ___? | verschieben / schieben / fahren | Can we move the appointment? | to postpone = verschieben.
+g: Nach ___ Kurs habe ich Zeit. | dem / der / den | After the course I have time. | der Kurs → dem.
+s: Die Dusche funktioniert nicht. | The shower doesn't work. | The shower isn't working.
+s: Können Sie mir bitte ein Handtuch bringen? | Can you bring me a towel, please?
+s: Ich habe ein Zimmer reserviert. | I have reserved a room. | I reserved a room.
+s: Der Techniker kommt in einer Stunde. | The technician is coming in an hour.
+s: Vor dem Kurs trinke ich Kaffee. | Before the course I drink coffee.
+s: Ich muss den Termin leider absagen. | Unfortunately I have to cancel the appointment.
+s: Bis wann gibt es Frühstück? | Until when is breakfast served? | Until when is there breakfast?
+s: Wir sind vor drei Tagen angekommen. | We arrived three days ago.
+s: Ich kümmere mich sofort darum. | I'll take care of it immediately. | I'll take care of it right away.
+s: Es ist sehr laut in meinem Zimmer. | It is very loud in my room. | It's very noisy in my room.
+e: Das Internet funktioniert nicht. | Das WLAN geht nicht. ; Das WLAN spinnt. | "gehen" = work. "spinnen" = to act up, to be crazy.
+e: Ich komme später. | Bin gleich da! ; Komm fünf Minuten später. | "gleich" means anything from one to twenty minutes.
+k: The Wi-Fi in your hotel is down. You go to reception. | Das WLAN geht nicht. / Das WLAN läuft weg. / Das WLAN arbeitet nicht. | "arbeiten" is for people.
+r: Rezeptionist | Two things in your room are broken | Complain politely and get a solution
+
+== L17 | Pläne & Wünsche | service | Dreams, wanting, with and without
+card: wollen, mit and ohne
+h: wollen
+t: ich / er / sie | will
+t: du | willst
+t: wir / sie / Sie | wollen
+t: ihr | wollt
+n: False friend! **Ich will** = I *want*, not "I will".
+h: mit + dative, ohne + accusative
+p: mit **meinem** Freund, mit **meiner** Freundin. ohne **meinen** Freund.
+n: DOGFU always take the accusative: **d**urch, **o**hne, **g**egen, **f**ür, **u**m.
+g: Ich ___ nächstes Jahr heiraten. | will / wille / wollen | I want to get married next year. | ich → will.
+g: ___ du mitkommen? | Willst / Will / Wollt | Do you want to come along? | du → willst.
+g: Ich fahre mit ___ Bruder. | meinem / meinen / mein | I'm going with my brother. | mit + dative.
+g: Er reist ohne ___ Frau. | seine / seiner / sein | He travels without his wife. | ohne + accusative.
+g: Das Geschenk ist für ___ Vater. | meinen / meinem / mein | The present is for my father. | für + accusative.
+g: Sie will Ärztin ___. | werden / wird / sein werden | She wants to become a doctor. | Modal + infinitive at the end.
+g: ___ ihr in Deutschland bleiben? | Wollt / Willst / Wollen | Do you all want to stay in Germany? | ihr → wollt.
+g: Ich möchte mit ___ sprechen. (Sie) | Ihnen / Sie / Ihr | I'd like to speak with you. | mit + dative: Ihnen.
+s: Ich will besser Deutsch sprechen. | I want to speak better German. | I want to speak German better.
+s: Was willst du später machen? | What do you want to do later?
+s: Ich will den Führerschein machen. | I want to get my driving licence. | I want to get my driver's license.
+s: Kommst du mit mir ins Kino? | Are you coming to the cinema with me? | Will you come to the cinema with me?
+s: Ohne Kaffee kann ich nicht arbeiten. | I can't work without coffee. | Without coffee I can't work.
+s: Mein Traum ist ein eigenes Café. | My dream is a café of my own. | My dream is to have my own café.
+s: Sie möchte im Ausland arbeiten. | She would like to work abroad. | She'd like to work abroad.
+s: Wir wollen im Sommer heiraten. | We want to get married in summer. | We want to get married in the summer.
+s: Ich habe große Pläne. | I have big plans.
+s: Er will nicht ohne seinen Hund reisen. | He doesn't want to travel without his dog.
+e: Ich möchte das nicht. | Kein Bock. ; Hab keine Lust. | "Kein Bock" is slang for friends only.
+e: Vielleicht. | Mal gucken. ; Mal schauen. ; Vielleicht, mal sehen. | "Mal gucken" usually means "probably not". | Bayern: Schau ma mal
+k: A friend invites you and you're not sure yet. | Mal gucken! / Ich will es. / Nein danke, tschüs. | It keeps the door open.
+r: Berater in der Sprachschule | You talk about your future in Germany | Say what you want to become and why you need German
+
+== L18 | Gesundheit | koerper | At the doctor's
+card: Imperative with Sie, and sollen
+h: Telling someone what to do (formal)
+o: Trinken | Sie | viel Tee!
+o: Bleiben | Sie | im Bett!
+p: Verb first, then **Sie**. That's all. Add **bitte** to be friendly.
+h: sollen = someone told me to
+t: ich / er / sie | soll
+t: du | sollst
+t: wir / sie / Sie | sollen
+p: Doctor: „Bleiben Sie im Bett!" → Later you say: Ich **soll** im Bett bleiben.
+h: Pain
+p: Ich habe Kopf**schmerzen**. = Mir tut der Kopf **weh**. (plural: Die Beine tun weh.)
+g: ___ Sie viel Wasser! | Trinken / Trinkt / Trink | Drink lots of water! | Formal: infinitive + Sie.
+g: Der Arzt sagt, ich ___ im Bett bleiben. | soll / solle / sollt | The doctor says I should stay in bed. | ich → soll.
+g: Mir ___ der Rücken weh. | tut / tun / macht | My back hurts. | One thing → tut weh.
+g: Meine Beine ___ weh. | tun / tut / haben | My legs hurt. | Plural → tun weh.
+g: Ich ___ Kopfschmerzen. | habe / bin / mache | I have a headache. | Schmerzen haben.
+g: Nehmen Sie die Tabletten dreimal ___ Tag. | am / im / um | Take the tablets three times a day. | am Tag.
+g: Rauchen Sie bitte ___! | nicht / kein / nie nicht | Please don't smoke! | Verb → nicht.
+g: Du ___ mehr schlafen, sagt Mama. | sollst / soll / sollt | You should sleep more, says mum. | du → sollst.
+s: Ich habe seit gestern Fieber. | I have had a fever since yesterday. | I've had a fever since yesterday.
+s: Mir tut der Hals weh. | My throat hurts. | I have a sore throat.
+s: Bleiben Sie drei Tage im Bett! | Stay in bed for three days!
+s: Nehmen Sie diese Tabletten. | Take these tablets. | Take these pills.
+s: Ich brauche einen Termin beim Arzt. | I need a doctor's appointment. | I need an appointment at the doctor's.
+s: Ich soll viel Tee trinken. | I'm supposed to drink a lot of tea. | I should drink a lot of tea.
+s: Seit wann haben Sie Schmerzen? | Since when have you been in pain? | How long have you had pain?
+s: Gute Besserung! | Get well soon!
+s: Ich bin erkältet und habe Husten. | I have a cold and a cough.
+s: Sind Sie gegen etwas allergisch? | Are you allergic to anything?
+e: Ich bin krank. | Mich hat's erwischt. ; Ich bin total erkältet. | "Mich hat's erwischt" = it got me.
+e: Gesundheit! | Gesundheit! ; Danke! | Said when someone sneezes. You always answer "Danke".
+k: Your colleague goes home sick. | Gute Besserung! / Viel Spaß! / Gesundheit! | "Gesundheit" is only for a sneeze.
+r: Ärztin | You have had a cough and headache for three days | Describe it, answer questions, ask for a Krankmeldung
+
+== L19 | Aussehen & Charakter | aussehen | Describing people, war and hatte
+card: war and hatte
+h: Two past forms you need every day
+t: | sein | haben
+t: ich / er / sie | war | hatte
+t: du | warst | hattest
+t: wir / sie / Sie | waren | hatten
+t: ihr | wart | hattet
+p: For sein and haben, Germans use this form even in speech: Ich **war** müde. Ich **hatte** keine Zeit.
+h: Perfect without ge-
+p: be-, ver-, er-, ent-, ge-, zer- never take **ge-**: Ich habe das Wort **vergessen**. Er hat mich **besucht**.
+n: Same prefixes that never separate. One rule, two uses.
+g: Gestern ___ ich krank. | war / bin / hatte | Yesterday I was ill. | sein → war.
+g: Früher ___ er lange Haare. | hatte / war / hat gehabt | He used to have long hair. | haben → hatte.
+g: Wo ___ du am Samstag? | warst / war / wart | Where were you on Saturday? | du → warst.
+g: Wir ___ keinen Hunger. | hatten / waren / hattet | We weren't hungry. | wir → hatten.
+g: Ich habe deinen Namen ___. | vergessen / gevergessen / vergesst | I have forgotten your name. | ver- → no ge-.
+g: Sie hat uns ___. | besucht / gebesucht / besuchen | She visited us. | be- → no ge-.
+g: ___ ihr im Urlaub? | Wart / Waren / Seid ihr | Were you on holiday? | ihr → wart.
+g: Er ___ sehr sympathisch aus. | sieht / seht / ist | He looks very likeable. | aussehen: er sieht aus.
+s: Wie sieht sie aus? | What does she look like?
+s: Er hat braune Augen und einen Bart. | He has brown eyes and a beard.
+s: Früher hatte ich kurze Haare. | I used to have short hair.
+s: Sie war sehr freundlich zu mir. | She was very friendly to me. | She was very kind to me.
+s: Wo warst du gestern Abend? | Where were you yesterday evening? | Where were you last night?
+s: Ich hatte gestern keine Zeit. | I had no time yesterday. | I didn't have time yesterday.
+s: Mein Lehrer ist streng, aber nett. | My teacher is strict but nice.
+s: Du siehst heute müde aus. | You look tired today.
+s: Er hat meinen Geburtstag vergessen. | He forgot my birthday. | He has forgotten my birthday.
+s: Als Kind war ich sehr schüchtern. | As a child I was very shy.
+e: Er ist sehr sympathisch. | Der ist voll nett. ; Ein cooler Typ. | In speech people say "der" and "die" instead of er and sie.
+e: Wirklich? | Echt? ; Echt jetzt? ; Ach komm! | "Echt?" is the most useful one-word answer in German.
+k: Your friend tells you surprising news. | Echt jetzt? / Ist es wahr? / Ich glaube nicht. | "Echt?" keeps the story going.
+r: Freundin | You met someone interesting at a party | Describe looks and character, say where you were
+
+== L20 | Haushalt | haushalt | Housework, telling friends what to do
+card: Imperative with du and ihr, pronouns as objects
+h: du-imperative: cut everything
+t: du machst | Mach!
+t: du kommst | Komm!
+t: du nimmst | Nimm!
+t: du räumst auf | Räum auf!
+t: ihr macht | Macht!
+n: Take the du-form, remove **du** and **-st**. a → ä goes back: du fährst → Fahr! Special: **Sei** leise!
+h: me, you, him
+t: ich | mich | wir | uns
+t: du | dich | ihr | euch
+t: er | ihn | sie | sie
+t: es | es | Sie | Sie
+g: ___ bitte die Küche auf! (du) | Räum / Räumst / Räumen | Tidy up the kitchen, please! | du-form without -st.
+g: ___ leise, das Baby schläft! (du) | Sei / Bist / Seid | Be quiet, the baby is sleeping! | sein → Sei!
+g: Kinder, ___ eure Zimmer auf! | räumt / räum / räumen | Children, tidy your rooms! | ihr-form: räumt.
+g: Der Müll stinkt. Bring ___ bitte raus. | ihn / er / es | The rubbish stinks. Please take it out. | der Müll → object ihn.
+g: Ich liebe ___. | dich / dir / du | I love you. | lieben + accusative.
+g: ___ doch noch einen Kaffee! (du) | Nimm / Nehm / Nimmst | Do have another coffee! | du nimmst → Nimm!
+g: Wo ist die Tasse? Ich sehe ___ nicht. | sie / ihr / es | Where is the cup? I can't see it. | die → sie.
+g: Kannst du ___ abholen? (wir) | uns / wir / unser | Can you pick us up? | wir → uns.
+s: Räum bitte dein Zimmer auf! | Please tidy your room! | Please clean up your room!
+s: Bring bitte den Müll raus. | Please take out the rubbish. | Please take out the trash.
+s: Wer spült heute das Geschirr? | Who is washing the dishes today? | Who's doing the dishes today?
+s: Sei bitte nicht so laut! | Please don't be so loud!
+s: Ruf mich später an! | Call me later!
+s: Ich habe schon gestern geputzt. | I already cleaned yesterday.
+s: Hilf mir bitte in der Küche! | Please help me in the kitchen!
+s: Kannst du mich morgen wecken? | Can you wake me up tomorrow?
+s: Vergiss den Schlüssel nicht! | Don't forget the key!
+s: Kommt rein und setzt euch! | Come in and sit down!
+e: Komm bitte. | Komm mal! ; Komm mal her! | "mal" makes an order soft. Without it you sound like a teacher.
+e: Bitte räum auf. | Kannst du mal aufräumen? ; Räumst du bitte mal auf? | A question is friendlier than an order in a WG.
+k: You want your flatmate to help with the shopping bags. | Hilfst du mir mal? / Hilf! / Du sollst helfen! | "mal" plus a question is perfect.
+r: Mitbewohner in der WG | The kitchen is a disaster | Divide the housework without a fight
+
+== L21 | Regeln | haushalt | Allowed, forbidden, necessary
+card: müssen and dürfen
+h: Two verbs, one trap
+t: | müssen | dürfen
+t: ich / er / sie | muss | darf
+t: du | musst | darfst
+t: wir / sie / Sie | müssen | dürfen
+t: ihr | müsst | dürft
+n: Trap! "You must not" = du **darfst nicht**. "du musst nicht" = you **don't have to**.
+h: man
+p: **man** = people, you, one. It takes the er-form: Hier darf **man** nicht parken.
+g: Hier ___ man nicht rauchen. | darf / muss / dürfen | You're not allowed to smoke here. | Forbidden → darf nicht.
+g: Heute ist Sonntag. Ich ___ nicht arbeiten. | muss / darf / musst | It's Sunday. I don't have to work. | Not necessary → muss nicht.
+g: ___ ich hier parken? | Darf / Dürfe / Darfst | May I park here? | ich → darf.
+g: Du ___ einen Helm tragen. | musst / muss / müsst | You have to wear a helmet. | du → musst.
+g: In der Bibliothek muss ___ leise sein. | man / Mann / Menschen | In the library you have to be quiet. | general → man.
+g: Ihr ___ hier nicht grillen. | dürft / darf / dürfen | You're not allowed to barbecue here. | ihr → dürft.
+g: Nach 22 Uhr ___ laute Musik verboten. | ist / darf / muss | After 10 pm loud music is forbidden. | verboten sein.
+g: Wir ___ morgen früh aufstehen. | müssen / muss / müsst | We have to get up early tomorrow. | wir → müssen.
+s: Hier darf man nicht parken. | You are not allowed to park here. | You can't park here.
+s: Du musst nicht mitkommen. | You don't have to come along. | You don't have to come.
+s: Darf ich mich hier hinsetzen? | May I sit down here? | Can I sit here?
+s: Man muss den Müll trennen. | You have to sort the rubbish. | You have to separate the trash.
+s: Hunde sind hier verboten. | Dogs are forbidden here. | Dogs are not allowed here.
+s: Ich muss morgen früh aufstehen. | I have to get up early tomorrow.
+s: In der U-Bahn darf man nicht rauchen. | You are not allowed to smoke in the underground.
+s: Nach 22 Uhr muss es ruhig sein. | It has to be quiet after 10 pm.
+s: Muss ich hier unterschreiben? | Do I have to sign here?
+s: Kinder dürfen kostenlos fahren. | Children may travel for free. | Children can travel for free.
+e: Das ist nicht erlaubt. | Das geht nicht. ; Das geht gar nicht! | "Das geht gar nicht" also means "that's outrageous".
+e: Das ist kein Problem. | Kein Ding. ; Alles gut. ; Kein Stress. | "Alles gut" is used for sorry, thanks and no thanks.
+k: Someone bumps into you and says "Sorry!" | Alles gut! / Es ist verboten. / Bitte schön. | "Alles gut" = no worries.
+r: Nachbar | He complains about your music | Say sorry, ask about the rules, find a solution
+
+== L22 | Kleidung | kleidung | Shopping, comparing
+card: good, better, best
+h: Comparing
+t: | -er | am -sten
+t: schön | schöner | am schönsten
+t: groß | größer | am größten
+t: gut | besser | am besten
+t: gern | lieber | am liebsten
+t: viel | mehr | am meisten
+p: Short words with a, o, u usually get an umlaut: alt → **ä**lter, jung → j**ü**nger.
+h: als or wie?
+p: Different → **als**: größer **als**. Same → **so ... wie**: so groß **wie**.
+n: Never "mehr schön". German only adds -er.
+g: Der Mantel ist ___ als die Jacke. | teurer / teuer / mehr teuer | The coat is more expensive than the jacket. | teuer → teurer.
+g: Berlin ist größer ___ Hamburg. | als / wie / so | Berlin is bigger than Hamburg. | Different → als.
+g: Ich bin so groß ___ mein Bruder. | wie / als / dann | I'm as tall as my brother. | Same → wie.
+g: Das rote Kleid gefällt mir am ___. | besten / gutesten / bester | I like the red dress best. | gut, besser, am besten.
+g: Ich trage ___ Jeans als Röcke. | lieber / gerner / besser | I prefer wearing jeans to skirts. | gern → lieber.
+g: Haben Sie das ___ Größe M? | in / auf / mit | Do you have this in size M? | in Größe M.
+g: Diese Schuhe passen ___ nicht. | mir / mich / ich | These shoes don't fit me. | passen + dative.
+g: Mein Bruder ist ___ als ich. | älter / alter / mehr alt | My brother is older than me. | alt → älter.
+s: Haben Sie das eine Nummer größer? | Do you have that one size bigger? | Do you have this in a bigger size?
+s: Kann ich das anprobieren? | Can I try that on? | Can I try this on?
+s: Die Hose ist mir zu eng. | The trousers are too tight for me. | The pants are too tight for me.
+s: Welche Größe haben Sie? | What size are you? | What size do you have?
+s: Der blaue Pullover gefällt mir besser. | I like the blue sweater better.
+s: Diese Schuhe sind bequemer als die anderen. | These shoes are more comfortable than the others.
+s: Das Kleid steht dir sehr gut. | The dress suits you very well. | The dress looks great on you.
+s: Ich ziehe heute einen Mantel an. | I'm putting on a coat today. | I'm wearing a coat today.
+s: Am liebsten trage ich Jeans. | I like wearing jeans best. | Most of all I like wearing jeans.
+s: Wo ist die Umkleidekabine? | Where is the changing room? | Where is the fitting room?
+e: Ich möchte nur schauen. | Ich guck nur. ; Ich schau mich nur um. | Say this when the shop assistant comes.
+e: Das steht dir gut. | Steht dir! ; Sieht mega aus! | "Steht dir!" is the standard compliment for clothes.
+k: Your friend comes out of the changing room and looks great. | Steht dir voll gut! / Du passt gut. / Das Kleid ist da. | stehen + dative = to suit.
+r: Verkäufer im Kaufhaus | You need shoes for a job interview | Ask for size and colour, compare two pairs, decide
+
+== L23 | Wetter & Gründe | wetter | Weather, giving reasons
+card: denn and word building
+h: Reasons with denn
+o: Ich bleibe zu Hause, denn | es | **regnet**.
+p: **denn** changes nothing in the word order. aber, denn, und, sondern, oder (**ADUSO**) all behave like this.
+h: Build new words
+t: -los = without | arbeitslos, kostenlos, wolkenlos
+t: -ig = having | windig, sonnig, neblig
+t: un- = opposite | unfreundlich, unglücklich, unmöglich
+t: -bar = can be done | essbar, machbar, trinkbar
+n: With four endings you can understand hundreds of words you never learned.
+g: Ich komme nicht, ___ ich bin krank. | denn / weil / deshalb | I'm not coming because I'm ill. | Verb stays in position 2 → denn.
+g: Es ___ seit drei Tagen. | regnet / Regen / regnen | It has been raining for three days. | Verb: es regnet.
+g: Heute ist es sehr ___. | windig / Wind / windlich | It's very windy today. | Wind + ig.
+g: Im Norden ___ die Sonne. | scheint / schein / macht | In the north the sun is shining. | die Sonne scheint.
+g: Der Eintritt ist ___. | kostenlos / unkosten / kostig | Admission is free. | -los = without costs.
+g: Er hat keine Arbeit. Er ist ___. | arbeitslos / unarbeit / arbeitig | He has no job. He's unemployed. | -los = without.
+g: Ich trinke keinen Kaffee, ___ Tee. | sondern / aber / denn | I don't drink coffee but tea. | not A but B → sondern.
+g: Es ist kalt, ___ die Sonne scheint. | aber / sondern / oder | It's cold but the sun is shining. | Contrast → aber.
+s: Wie ist das Wetter heute? | What is the weather like today? | How is the weather today?
+s: Es regnet schon den ganzen Tag. | It has been raining all day. | It's been raining all day.
+s: Morgen scheint die Sonne. | Tomorrow the sun will shine. | The sun will shine tomorrow.
+s: Im Winter ist es in Berlin sehr dunkel. | In winter it is very dark in Berlin.
+s: Ich bleibe zu Hause, denn es ist kalt. | I'm staying at home because it is cold.
+s: Es sind minus fünf Grad. | It is minus five degrees. | It's minus five degrees.
+s: Nimm einen Regenschirm mit! | Take an umbrella with you!
+s: Im Süden ist es wärmer als hier. | In the south it is warmer than here.
+s: Ich mag den Frühling am liebsten. | I like spring best. | I like spring the most.
+s: Es schneit, aber es ist nicht kalt. | It is snowing, but it is not cold. | It's snowing but it's not cold.
+e: Das Wetter ist schlecht. | Was für ein Mistwetter! ; Scheißwetter. | The second one is a swear word, but you will hear it every November.
+e: Es ist sehr kalt. | Schweinekalt! ; Arschkalt. | "Schweinekalt" is harmless, the other one is not for the office.
+k: You step out into the rain with your colleague. | Was für ein Mistwetter! / Das Wetter ist falsch. / Es macht Regen. | Moaning about the weather makes friends.
+r: Kollege | You planned a picnic and it's raining | Give reasons and suggest something else
+
+== L24 | Feste & Wünsche | feste | Polite wishes, dates
+card: würde gern, and ordinal numbers
+h: Dreams and polite wishes
+t: ich / er / sie | würde ... gern
+t: du | würdest ... gern
+t: wir / sie | würden ... gern
+p: Ich **würde gern** in Berlin **leben**. = I would like to live in Berlin. Also: Ich **hätte gern** ..., Ich **wäre gern** ...
+h: Which date?
+t: 1.–19. + -te | der erste, zweite, dritte, siebte Mai
+t: from 20. + -ste | der zwanzigste, einunddreißigste
+p: When? → **am** ersten Mai, **am** zwanzigsten Juni (always -en).
+n: Four odd ones: **erste**, **dritte**, **siebte**, **achte**.
+g: Ich ___ gern mehr reisen. | würde / werde / wurde | I would like to travel more. | Wish → würde.
+g: Heute ist der ___ Mai. | erste / eins / ersten | Today is the first of May. | der → erste.
+g: Mein Geburtstag ist am ___ April. | dritten / dritte / drei | My birthday is on the third of April. | am → -en.
+g: Ich ___ gern ein Stück Kuchen. | hätte / würde / wäre | I'd like a piece of cake. | hätte gern + noun.
+g: Wir ___ gern am Meer. | wären / hätten / würden | We'd like to be by the sea. | to be → wären.
+g: ___ du gern in Berlin leben? | Würdest / Würde / Wirst | Would you like to live in Berlin? | du → würdest.
+g: Der Kurs endet am ___ Juni. | zwanzigsten / zwanzigten / zwanzig | The course ends on 20 June. | From 20: -sten.
+g: Ich gratuliere ___ zur Hochzeit! (ihr) | euch / ihr / eure | Congratulations on your wedding! | gratulieren + dative.
+s: Ich würde gern nach Japan reisen. | I would like to travel to Japan. | I'd like to travel to Japan.
+s: Was würdest du gern machen? | What would you like to do?
+s: Wann hast du Geburtstag? | When is your birthday?
+s: Ich habe am ersten Mai Geburtstag. | My birthday is on the first of May. | My birthday is on May first.
+s: Ich hätte gern mehr Zeit. | I would like to have more time. | I'd like more time.
+s: Herzlichen Glückwunsch zur Hochzeit! | Congratulations on your wedding!
+s: Wir laden euch zu unserer Party ein. | We are inviting you to our party. | We're inviting you to our party.
+s: Vielen Dank für die Einladung! | Thank you very much for the invitation! | Many thanks for the invitation!
+s: Heute ist der dritte Oktober. | Today is the third of October. | Today is October third.
+s: Ich wünsche dir viel Glück! | I wish you good luck! | I wish you lots of luck!
+e: Viel Glück! | Ich drück dir die Daumen! ; Toi, toi, toi! | Germans press thumbs instead of crossing fingers.
+e: Danke für die Einladung. | Danke, dass ich dabei sein darf! ; Soll ich was mitbringen? | Always offer to bring something: a salad, drinks, a cake.
+k: Your friend has an exam tomorrow. | Ich drück dir die Daumen! / Gute Besserung! / Herzlichen Glückwunsch! | Congratulate only after it worked.
+r: Freund | You are planning a birthday party together | Date, place, guests, food and who brings what

@@ -1,7 +1,8 @@
 /* Game rules as pure functions over Progress: XP, daily goal, streak,
    hearts, mistakes. All dates are LOCAL dates (YYYY-MM-DD), never UTC. */
 import type { Exercise } from "../engine/exercises";
-import type { Progress } from "./store";
+import { canMark, commit, dayNumber, markKnown, unmarkKnown, type Round } from "../engine/words";
+import type { Progress, Task } from "./store";
 
 export const MAX_HEARTS = 5;
 export const HEART_MS = 30 * 60 * 1000;
@@ -86,7 +87,7 @@ export function clearMistake(p: Progress, key: string): Progress {
 
 /* ---------- finishing ---------- */
 
-export type FinishKind = "station" | "test" | "practice" | "drill";
+export type FinishKind = "station" | "test" | "practice" | "drill" | "words";
 
 export function xpFor(kind: FinishKind, perfect: boolean): number {
   if (kind === "test") return XP.test;
@@ -98,7 +99,7 @@ export function xpFor(kind: FinishKind, perfect: boolean): number {
 /** Award XP, bump the daily total and the streak, mark a station as done. */
 export function finish(
   p: Progress,
-  opts: { kind: FinishKind; perfect: boolean; accuracy: number; stationId?: string },
+  opts: { kind: FinishKind; perfect: boolean; accuracy: number; stationId?: string; task?: Task },
   now = Date.now()
 ): { p: Progress; xp: number } {
   const xp = xpFor(opts.kind, opts.perfect);
@@ -108,10 +109,11 @@ export function finish(
     xp: p.xp + xp,
     daily: { date: today, xp: todayXp(p, now) + xp }
   };
-  // Streak = days with at least one finished station (or Fehler üben).
+  if (opts.task) next = { ...next, plan: { date: today, done: { ...planDone(p, now), [opts.task]: (planDone(p, now)[opts.task] ?? 0) + 1 } } };
+  // Streak = days with at least one finished station, word session or Fehler üben.
   if (opts.kind !== "drill" && next.streak.last !== today) {
     const cont = next.streak.last && dayDiff(next.streak.last, today) === 1;
-    next = { ...next, streak: { count: cont ? next.streak.count + 1 : 1, last: today } };
+    next = { ...next, streak: { count: cont ? next.streak.count + 1 : 1, last: today }, days: [...next.days.filter((d) => d !== today), today].slice(-60) };
   }
   if (opts.kind === "practice") next = addHeart(next, now);
   if (opts.stationId) {
@@ -129,4 +131,30 @@ export function finish(
     };
   }
   return { p: next, xp };
+}
+
+/* ---------- daily plan ---------- */
+
+export const planDone = (p: Progress, now = Date.now()) => (p.plan.date === localDay(now) ? p.plan.done : {});
+
+/** Count a plan part that isn't a lesson (hands-free listening). */
+export function tickTask(p: Progress, task: Task, xp: number, now = Date.now()): Progress {
+  const today = localDay(now);
+  const done = planDone(p, now);
+  return { ...p, xp: p.xp + xp, daily: { date: today, xp: todayXp(p, now) + xp }, plan: { date: today, done: { ...done, [task]: (done[task] ?? 0) + 1 } } };
+}
+
+/* ---------- words ---------- */
+
+export function commitWord(p: Progress, id: string, ok: boolean, round: Round | null, last: number, now = Date.now()): Progress {
+  return { ...p, words: { ...p.words, [id]: commit(p.words[id], ok, round, dayNumber(now), last) } };
+}
+
+export function memorize(p: Progress, id: string, now = Date.now()): Progress {
+  return canMark(p.words[id]) ? { ...p, words: { ...p.words, [id]: markKnown(p.words[id], dayNumber(now)) } } : p;
+}
+
+export function forget(p: Progress, id: string, now = Date.now()): Progress {
+  const s = p.words[id];
+  return s ? { ...p, words: { ...p.words, [id]: unmarkKnown(s, dayNumber(now)) } } : p;
 }

@@ -1,4 +1,4 @@
-import { describe, expect, it } from "vitest";
+import { beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { lektionen } from "../src/content";
 import { ALL_KINDS, type Exercise } from "../src/engine/exercises";
@@ -6,6 +6,9 @@ import { buildEchtDrill, buildSpeakDrill, buildStation, STATIONS } from "../src/
 import { ExerciseView } from "../src/ui/lesson/Exercises";
 import { LessonScreen } from "../src/ui/lesson/LessonScreen";
 import App from "../src/ui/App";
+import { loadBank, type Bank } from "../src/content/bank";
+import { buildReview, buildRound, type WordStates } from "../src/engine/words";
+import { getProgress, resetProgress, setProgress } from "../src/state/store";
 
 function everyExercise(): Exercise[] {
   return lektionen.flatMap((l) => [
@@ -14,32 +17,28 @@ function everyExercise(): Exercise[] {
   ]).concat(buildEchtDrill(lektionen, 2));
 }
 
+let bank: Bank;
+beforeAll(async () => {
+  bank = await loadBank();
+});
+const draw = (ex: Exercise) => render(<ExerciseView ex={ex} value="" setValue={() => {}} result={null} onAuto={() => {}} onWrongTap={() => {}} />);
+
 describe("every exercise type renders", () => {
-  const all = everyExercise();
-  const byKind = new Map<string, Exercise>();
-  for (const e of all) if (!byKind.has(e.kind)) byKind.set(e.kind, e);
-
-  it("the built sessions contain all 11 kinds", () => {
+  it("all kinds are built and have something to tap or type", () => {
+    const byKind = new Map<string, Exercise>();
+    const words = bank.level.a1.slice(100, 170);
+    for (const e of [...everyExercise(), ...([1, 2, 3] as const).flatMap((r) => buildRound(bank, words, r, {}, 4).exercises)]) if (!byKind.has(e.kind)) byKind.set(e.kind, e);
     expect([...byKind.keys()].sort()).toEqual([...ALL_KINDS].sort());
-  });
-
-  for (const kind of ALL_KINDS) {
-    it(`renders ${kind}`, () => {
-      const ex = byKind.get(kind)!;
-      const { container } = render(
-        <ExerciseView ex={ex} value="" setValue={() => {}} result={null} onAuto={() => {}} onWrongTap={() => {}} />
-      );
-      // something to interact with: a button, a field, or both
-      expect(container.querySelector("button, input, textarea")).not.toBeNull();
-    });
-  }
-
-  it("renders every built exercise without crashing", () => {
-    for (const ex of all) {
-      const { unmount } = render(
-        <ExerciseView ex={ex} value="" setValue={() => {}} result={null} onAuto={() => {}} onWrongTap={() => {}} />
-      );
+    for (const ex of byKind.values()) {
+      const { container, unmount } = draw(ex);
+      expect(container.querySelector("button, input, textarea"), ex.kind).not.toBeNull();
       unmount();
+    }
+  });
+  it("the first and last unit of each level render completely", () => {
+    for (const id of ["L1", "L4", "L24", "A2.1", "A2.14", "B1.1", "B1.14", "B2.1", "B2.10"]) {
+      const l = lektionen.find((x) => x.id === id)!;
+      for (const s of STATIONS) for (const ex of buildStation(l, s.kind, 11)) draw(ex).unmount();
     }
   });
 });
@@ -80,21 +79,45 @@ describe("lesson flow", () => {
   });
 });
 
-describe("app shell", () => {
-  it("renders the map and all tabs", () => {
-    render(<App />);
-    expect(screen.getByText(/Lektion 1 · Hallo! Wer bist du\?/)).toBeTruthy();
-    expect(screen.getAllByText(/Coming soon/).length).toBe(9);
-    expect(screen.getByText("B2")).toBeTruthy();
+describe("word session", () => {
+  beforeEach(() => resetProgress());
+
+  it("meets words, commits them, and offers 'I memorized this' only from the second time on", () => {
+    const w = bank.byId.get("Tisch")!;
+    const states: WordStates = {};
+    const s1 = buildRound(bank, [w], 1, states, 3);
+    const { unmount } = render(<LessonScreen spec={{ title: "R1", kind: "words", exercises: s1.exercises, words: s1 }} onClose={() => {}} onFinish={() => ({ xp: 10, streak: 1 })} />);
+    expect(screen.getByText("New word")).toBeTruthy();
+    expect(screen.queryByText(/I memorized this/)).toBeNull();
+    unmount();
+
+    setProgress((p) => ({ ...p, words: { Tisch: [1, 1, 0, 0, 0, 0] } }));
+    const s2 = buildReview(bank, ["Tisch"], getProgress().words, [], 3);
+    render(<LessonScreen spec={{ title: "Review", kind: "words", exercises: s2.exercises, words: s2 }} onClose={() => {}} onFinish={() => ({ xp: 10, streak: 1 })} />);
+    fireEvent.click(screen.getByText(/I memorized this/));
+    expect(getProgress().words.Tisch[4]).toBe(1);
+    expect(screen.getByText("Perfekt!")).toBeTruthy();
   });
-  it("switches tabs", () => {
+});
+
+describe("app shell", () => {
+  beforeEach(() => resetProgress());
+
+  it("asks where you are, then shows the plan and all tabs", async () => {
     render(<App />);
-    const nav = screen.getByRole("navigation");
-    fireEvent.click(nav.querySelectorAll("button")[1]);
+    fireEvent.click(screen.getByText("I finished A1.1"));
+    expect(await screen.findByText("Wiederholen")).toBeTruthy();
+    expect(getProgress().settings.startAt).toBe("L13");
+    expect(Object.keys(getProgress().words).length).toBeGreaterThan(500);
+    const tabs = screen.getByRole("navigation").querySelectorAll("button");
+    expect(tabs.length).toBe(5);
+    fireEvent.click(tabs[1]);
+    expect(screen.getByText("Wege in der Stadt")).toBeTruthy();
+    fireEvent.click(tabs[2]);
+    expect(screen.getByRole("heading", { name: "Wörter" })).toBeTruthy();
+    fireEvent.click(tabs[3]);
     expect(screen.getByRole("heading", { name: "Sprechen" })).toBeTruthy();
-    fireEvent.click(nav.querySelectorAll("button")[2]);
-    expect(screen.getByRole("heading", { name: "Echt Deutsch" })).toBeTruthy();
-    fireEvent.click(nav.querySelectorAll("button")[3]);
+    fireEvent.click(tabs[4]);
     expect(screen.getByRole("heading", { name: "Grammatik" })).toBeTruthy();
     fireEvent.click(screen.getByLabelText("Settings"));
     expect(screen.getByRole("heading", { name: "Settings" })).toBeTruthy();

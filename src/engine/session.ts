@@ -136,15 +136,16 @@ export function echtPick(l: Lektion, i: number, rand: () => number): EchtPickEx 
 
 const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
-export function buildStation(l: Lektion, kind: StationKind, seed = Date.now()): Exercise[] {
+/** `prev`: earlier units, mixed in so old grammar keeps coming back. */
+export function buildStation(l: Lektion, kind: StationKind, seed = Date.now(), prev: Lektion[] = []): Exercise[] {
   const rand = rng(seed);
   const V = range(l.vocab.length);
   const S = range(l.sentences.length);
   switch (kind) {
     case "grammar": {
       const gaps = sample(range(l.gaps.length), 7, rand).map((i) => gap(l, i, rand));
-      const ord = l.order.slice(0, 3).map((i) => order(l, i, rand));
-      return [...gaps, ...ord];
+      const ord = sample(l.order, 3, rand).map((i) => order(l, i, rand));
+      return [...gaps, ...ord, ...oldGaps(prev, 2, rand)];
     }
     case "words": {
       const v = shuffle(V, rand);
@@ -182,10 +183,14 @@ export function buildStation(l: Lektion, kind: StationKind, seed = Date.now()): 
     case "echt": {
       const out: Exercise[] = [];
       for (let i = 0; i < Math.max(l.echt.length, l.picks.length); i++) {
-        if (i < l.echt.length) out.push(echtCard(l, i));
+        if (i < l.echt.length) {
+          out.push(echtCard(l, i));
+          if (l.echt.length < 4) out.push(sayReal(l, i));
+        }
         if (i < l.picks.length) out.push(echtPick(l, i, rand));
       }
-      return out;
+      const old = prev.flatMap((x) => x.picks.map((_, i) => echtPick(x, i, rand)));
+      return [...out, ...sample(old, Math.max(0, 4 - l.picks.length), rand)];
     }
     case "test": {
       const v = shuffle(V, rand);
@@ -205,6 +210,17 @@ export function buildStation(l: Lektion, kind: StationKind, seed = Date.now()): 
       return shuffle(out, rand);
     }
   }
+}
+
+/** Say what people really say. */
+function sayReal(l: Lektion, i: number): SpeakEx {
+  const c = l.echt[i];
+  return { kind: "speak", key: `real:${l.id}:${i}`, lektion: l.id, de: c.real[0].replace(/ ?\.\.\./g, "").replace(/\(.*?\)/g, "").trim(), en: `Everyday German for “${c.book}”` };
+}
+
+/** Grammar gaps from earlier units. */
+export function oldGaps(ls: Lektion[], n: number, rand: () => number): Exercise[] {
+  return sample(ls.flatMap((x) => x.gaps.map((_, i) => ({ x, i }))), n, rand).map(({ x, i }) => gap(x, i, rand));
 }
 
 /** Speaking drill for the Sprechen tab: every sentence of a Lektion. */
@@ -239,6 +255,11 @@ export function startSession(exercises: Exercise[]): SessionState {
     answered: 0,
     mistakes: 0
   };
+}
+
+/** Drop everything that is left for one word ("I memorized this"). */
+export function dropWord(st: SessionState, id: string): SessionState {
+  return { ...st, queue: st.queue.filter((e) => e.word !== id), answered: st.answered + 1 };
 }
 
 /** Record the result for queue[0]. Wrong answers go to the end of the queue.

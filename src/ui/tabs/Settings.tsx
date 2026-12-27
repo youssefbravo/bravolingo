@@ -1,9 +1,10 @@
 import { useRef, useState } from "react";
 import { say, voiceName } from "../../audio/tts";
 import { exportJson, importJson, resetProgress, setProgress, useProgress, type Settings as S } from "../../state/store";
+import { STARTS } from "../../engine/course";
 import { IconBack } from "../common/Icons";
 
-export function Settings({ onBack }: { onBack: () => void }) {
+export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id: string) => void }) {
   const p = useProgress();
   const file = useRef<HTMLInputElement>(null);
   const [msg, setMsg] = useState("");
@@ -38,15 +39,36 @@ export function Settings({ onBack }: { onBack: () => void }) {
       <section className="set-group">
         <h2>Daily goal</h2>
         <div className="seg">
-          {([10, 20, 30, 50] as const).map((g) => (
+          {([20, 30, 50, 100] as const).map((g) => (
             <button key={g} className={p.settings.goal === g ? "on" : ""} onClick={() => set({ goal: g })}>{g} XP</button>
           ))}
         </div>
       </section>
 
       <section className="set-group">
+        <h2>Where you are in the course</h2>
+        <select className="select" value={p.settings.startAt ?? "L1"} onChange={(e) => onPlace(e.target.value)} aria-label="Starting point">
+          {STARTS.map((s) => <option key={s.id} value={s.id}>{s.title}: {s.desc}</option>)}
+        </select>
+        <p className="small">Moving ahead marks earlier words as met. They come back for review, a few each day.</p>
+      </section>
+
+      <section className="set-group">
+        <h2>New words per session</h2>
+        <div className="seg">
+          {([5, 8, 12] as const).map((n) => (
+            <button key={n} className={p.settings.perSession === n ? "on" : ""} onClick={() => set({ perSession: n })}>{n}</button>
+          ))}
+        </div>
+      </section>
+
+      <section className="set-group">
         <label className="switch-row">
-          <span><b>Hearts</b><small>Lose one per mistake, +1 every 30 min</small></span>
+          <span><b>Sounds</b><small>Short tones for right and wrong</small></span>
+          <input type="checkbox" role="switch" checked={p.settings.sounds} onChange={(e) => set({ sounds: e.target.checked })} />
+        </label>
+        <label className="switch-row">
+          <span><b>Hearts</b><small>Course stations only. Lose one per mistake, +1 every 30 min</small></span>
           <input type="checkbox" role="switch" checked={p.settings.heartsOn} onChange={(e) => set({ heartsOn: e.target.checked })} />
         </label>
         <label className="switch-row">
@@ -98,7 +120,11 @@ export function Settings({ onBack }: { onBack: () => void }) {
         </button>
       </section>
 
-      <p className="small center muted">Bravolingo · content aligned to Menschen A1.1 · all sentences original</p>
+      <section className="set-group credits">
+        <h2>Credits</h2>
+        <p className="small">A1 follows the topic order of <i>Menschen</i>. Lessons are original and not from the book or its publisher.</p>
+        <p className="small">Most word examples: <a href="https://tatoeba.org" target="_blank" rel="noreferrer">Tatoeba</a> contributors via <a href="https://www.manythings.org/anki/" target="_blank" rel="noreferrer">manythings.org</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noreferrer">CC BY 2.0</a>). Word order by frequency: <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noreferrer">FrequencyWords</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>).</p>
+      </section>
     </div>
   );
 }

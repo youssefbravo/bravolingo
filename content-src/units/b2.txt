@@ -1,0 +1,344 @@
+== B2.1 | Überzeugen | diskutieren4 | Noun style
+card: Nominalisation: from verbs to nouns
+h: Written German loves nouns
+t: spoken (verb) | written (noun)
+t: weil es **regnet** | wegen des **Regens**
+t: nachdem er **angekommen** ist | nach seiner **Ankunft**
+t: obwohl es Kritik **gibt** | trotz der **Kritik**
+t: wenn man **raucht** | beim **Rauchen**
+t: um besser zu **verstehen** | zum besseren **Verständnis**
+n: Every infinitive can become a noun: capital letter + **das**. lesen → **das Lesen**. **beim** Lesen = while reading.
+g: ___ des schlechten Wetters blieben wir hier. | Wegen / Weil / Obwohl | Because of the bad weather we stayed here. | Noun follows → wegen.
+g: ___ der Ankunft rufe ich an. | Nach / Nachdem / Danach | After arriving I'll call. | Noun → nach.
+g: ___ der Kritik blieb er ruhig. | Trotz / Obwohl / Trotzdem | Despite the criticism he stayed calm. | Noun → trotz.
+g: Beim ___ höre ich Musik. | Kochen / kochen / Gekocht | While cooking I listen to music. | beim + noun with capital.
+g: Zur ___ des Problems brauchen wir Zeit. | Lösung / Lösen / lösen | To solve the problem we need time. | zur + feminine noun.
+g: ___ es Zweifel gibt, machen wir weiter. | Obwohl / Trotz / Wegen | Although there are doubts we continue. | Whole clause → obwohl.
+g: Vor der ___ des Vertrags las er alles. | Unterschrift / unterschreiben / Unterschreiber | Before signing the contract he read everything. | Noun after vor der.
+g: Das ___ fällt mir leicht. | Schreiben / schreiben / Geschriebene | Writing comes easily to me. | das + infinitive as noun.
+s: Trotz aller Kritik hielt sie an ihrem Plan fest. | Despite all criticism she stuck to her plan.
+s: Beim Lesen dieses Artikels wurde mir einiges klar. | While reading this article some things became clear to me.
+s: Dieses Argument überzeugt mich nicht. | This argument doesn't convince me.
+s: Aufgrund der hohen Kosten wurde das Projekt gestoppt. | Due to the high costs the project was stopped.
+s: Ich kann Ihre Haltung nachvollziehen. | I can understand your position. | I can understand your attitude.
+s: Man muss beide Seiten berücksichtigen. | You have to consider both sides. | One must consider both sides.
+s: Das eine schließt das andere nicht aus. | One doesn't rule out the other.
+s: Darüber gehen die Meinungen auseinander. | Opinions differ on that. | Opinions are divided on that.
+s: Letztendlich ist es eine Frage des Geldes. | Ultimately it is a question of money.
+s: Ich möchte auf einen anderen Aspekt hinweisen. | I would like to point out another aspect.
+e: Das überzeugt mich nicht. | Das haut mich nicht vom Hocker. | Literally: that doesn't knock me off my stool.
+e: Kommen wir zum Thema. | Lange Rede, kurzer Sinn: ... ; Butter bei die Fische! | The second one is northern: get to the point. | Norden: Butter bei die Fische!
+k: You want to sum up your long explanation. | Lange Rede, kurzer Sinn ... / Kurze Rede, lang. / Ich bin Ende. | Then comes your main point.
+r: Diskussionspartner im Radio | Topic: Is remote work good for society? | Argue formally, use noun style
+
+== B2.2 | Charakter & Verhalten | charakter4 | Adjectives from verbs
+card: Participles as adjectives
+h: Running or done?
+t: | form | example
+t: active, still going | infinitive + **-d** | das **schlafende** Kind
+t: passive, finished | participle | das **gekochte** Ei
+p: Then add the normal adjective ending.
+h: The long German sandwich
+p: der **von allen geliebte** Lehrer = der Lehrer, der von allen geliebt wird. Read it from the noun backwards.
+n: Between article and noun there can be a whole sentence. Jump to the noun first, then read the rest.
+g: Das ___ Kind liegt im Bett. | schlafende / geschlafene / schlafen | The sleeping child is in bed. | Still going → -d.
+g: Ich esse gern ___ Eier. | gekochte / kochende / kochte | I like eating boiled eggs. | Finished → participle.
+g: Die ___ Preise machen Sorgen. | steigenden / gestiegenden / steigen | The rising prices cause worry. | Still rising → steigend.
+g: Der ___ Brief lag auf dem Tisch. | geöffnete / öffnende / öffnete | The opened letter was on the table. | Finished → geöffnet.
+g: ein von allen ___ Kollege | respektierter / respektierender / respektierte | a colleague respected by everyone | Passive + ein → -er.
+g: Das ist eine ___ Geschichte. | spannende / gespannte / spannend | That's an exciting story. | die → spannende.
+g: Die ___ Frau half mir. | lächelnde / gelächelte / lächeln | The smiling woman helped me. | Active → lächelnd.
+g: das kürzlich ___ Buch | erschienene / erscheinende / erschien | the recently published book | Finished → erschienen + e.
+s: Er ist ein von allen geschätzter Kollege. | He is a colleague valued by everyone.
+s: Hinter seiner ruhigen Art steckt viel Ehrgeiz. | There is a lot of ambition behind his calm manner.
+s: Sie lässt sich nicht so leicht einschüchtern. | She isn't so easily intimidated.
+s: Man sollte niemanden nach dem Äußeren beurteilen. | You shouldn't judge anyone by their appearance.
+s: Er neigt dazu, alles zu übertreiben. | He tends to exaggerate everything.
+s: Ihre zurückhaltende Art wird oft missverstanden. | Her reserved manner is often misunderstood.
+s: Ich kann mich gut in andere hineinversetzen. | I'm good at putting myself in other people's shoes.
+s: Mit seiner Sturheit macht er sich keine Freunde. | He makes no friends with his stubbornness.
+s: Sie steht zu ihren Fehlern. | She owns up to her mistakes. | She stands by her mistakes.
+s: Er gibt nie zu, dass er unrecht hat. | He never admits that he is wrong.
+e: Er denkt, er ist der Beste. | Der hält sich für was Besseres. ; So ein Angeber! | "Angeber" = show-off.
+e: Sie sagt, was sie denkt. | Die nimmt kein Blatt vor den Mund. | Literally: she takes no leaf in front of her mouth.
+k: Your colleague always speaks their mind and you admire it. | Du nimmst echt kein Blatt vor den Mund! / Du hast kein Blatt! / Dein Mund ist offen. | A compliment, mostly.
+r: Kollegin beim Kaffee | You talk about a difficult person in the team | Describe behaviour fairly and suggest a solution
+
+== B2.3 | Gefühle & Vermutungen | gefuehl4 | Guessing like a native
+card: Modal verbs for guesses
+h: How sure are you?
+t: verb | certainty | example
+t: muss | 95 % | Er **muss** zu Hause sein.
+t: dürfte | 75 % | Er **dürfte** zu Hause sein.
+t: könnte / kann | 50 % | Er **könnte** zu Hause sein.
+t: soll | people say | Er **soll** sehr reich sein.
+t: will | he claims | Er **will** nichts gewusst haben.
+h: About the past
+p: modal + participle + haben / sein: Er **muss** es **vergessen haben**.
+n: **soll** = rumour, **will** = his own (doubtful) claim. News headlines are full of them.
+g: Das Licht ist an. Er ___ zu Hause sein. | muss / darf / will | The light is on. He must be at home. | Almost certain → muss.
+g: Der Schauspieler ___ sehr krank sein. (rumour) | soll / will / darf | The actor is said to be very ill. | Rumour → soll.
+g: Er ___ nichts gesehen haben. (his claim) | will / soll / muss | He claims to have seen nothing. | Own claim → will.
+g: Sie muss den Termin ___. | vergessen haben / haben vergessen / vergessen sein | She must have forgotten the appointment. | Participle + haben.
+g: Das ___ stimmen, ich bin nicht sicher. | könnte / muss / will | That could be right, I'm not sure. | 50 % → könnte.
+g: Um diese Zeit ___ er schon schlafen. | dürfte / durfte / darfte | At this time he's probably already asleep. | Probable → dürfte.
+g: Er kann nicht weit ___ sein. | gekommen / kommen / haben | He can't have got far. | Participle + sein.
+g: Du musst dich ___ haben. | geirrt / irren / geirren | You must have been mistaken. | Participle + haben.
+s: Sie muss sich in der Zeit geirrt haben. | She must have got the time wrong.
+s: Er soll früher Boxer gewesen sein. | He is said to have been a boxer.
+s: Das dürfte kein Problem sein. | That shouldn't be a problem.
+s: Er will von nichts gewusst haben. | He claims to have known nothing.
+s: Mir fiel ein Stein vom Herzen. | It was a weight off my mind.
+s: Ich war völlig überwältigt von der Nachricht. | I was completely overwhelmed by the news.
+s: Lass deinen Ärger nicht an mir aus! | Don't take your anger out on me!
+s: Es könnte sein, dass er sich schämt. | It could be that he is ashamed.
+s: Ich habe ein mulmiges Gefühl dabei. | I have an uneasy feeling about it.
+s: Sie ließ sich nichts anmerken. | She didn't let anything show.
+e: Ich bin sehr wütend. | Ich könnte platzen! ; Mir platzt der Kragen! | Literally: my collar is bursting.
+e: Er ist beleidigt. | Er spielt die beleidigte Leberwurst. | An offended liver sausage. Enough said.
+k: Your friend has been sulking for an hour over nothing. | Sei keine beleidigte Leberwurst! / Du bist eine Wurst! / Iss eine Leberwurst! | Teasing, not mean.
+r: Freund | A mutual friend didn't come to your party | Speculate about what happened
+
+== B2.4 | Gesellschaft | gesellschaft4 | Passive alternatives
+card: Three elegant ways around the passive
+h: Can be / must be done
+t: form | example | means
+t: sich lassen + infinitive | Das **lässt sich** machen. | can be done
+t: sein + zu + infinitive | Das **ist** bis Montag **zu** machen. | must / can be done
+t: -bar | Das ist mach**bar**. | can be done
+t: man | **Man** kann das machen. | one can
+n: "Das lässt sich machen" is a lovely thing to say when someone asks for a favour.
+g: Das Problem lässt ___ lösen. | sich / es / ihn | The problem can be solved. | sich lassen.
+g: Die Rechnung ist bis Freitag ___. | zu bezahlen / bezahlen / zu bezahlt | The bill is to be paid by Friday. | sein + zu + infinitive.
+g: Das Wasser ist nicht ___. | trinkbar / trinklich / trinkend | The water is not drinkable. | can be drunk → -bar.
+g: Die Tür lässt sich nicht ___. | öffnen / geöffnet / zu öffnen | The door can't be opened. | Infinitive without zu.
+g: Das ist kaum ___ glauben. | zu / um / für | That's hard to believe. | sein + zu.
+g: Seine Schrift ist nicht ___. | lesbar / leslich / lesend | His handwriting is illegible. | can be read → lesbar.
+g: Die Hausordnung ist ___. | einzuhalten / zu einhalten / einhalten | The house rules are to be followed. | Separable: ein-zu-halten.
+g: Dagegen ___ sich etwas tun. | lässt / lassen / wird | Something can be done about it. | es → lässt.
+s: Das lässt sich bestimmt einrichten. | I'm sure that can be arranged. | That can surely be arranged.
+s: Vorurteile lassen sich nur durch Kontakt abbauen. | Prejudices can only be broken down through contact.
+s: Diese Entwicklung ist nicht mehr aufzuhalten. | This development can no longer be stopped.
+s: Die Schere zwischen Arm und Reich geht auseinander. | The gap between rich and poor is widening.
+s: Jeder kann einen Beitrag leisten. | Everyone can make a contribution.
+s: Viele fühlen sich nicht zugehörig. | Many don't feel they belong.
+s: Der Zusammenhalt in der Gesellschaft ist wichtig. | Cohesion in society is important.
+s: Alleinerziehende werden oft benachteiligt. | Single parents are often disadvantaged.
+s: Das ist leichter gesagt als getan. | That's easier said than done.
+s: Man sollte mehr aufeinander zugehen. | People should approach each other more.
+e: Das kann man machen. | Lässt sich machen! ; Kriegen wir hin! | "Kriegen wir hin" = we'll manage it.
+e: Das verstehe ich nicht. | Das will mir nicht in den Kopf. | Literally: it doesn't want to go into my head.
+k: A friend asks if you can help with moving on Sunday. | Klar, kriegen wir hin! / Ich lasse dich machen. / Das ist zu tun müssen. | Friendly and sure.
+r: Sozialarbeiterin | You want to start a neighbourhood project | Present the idea, the goal, what is needed
+
+== B2.5 | Politik & Recht | politik4 | Verbs in a suit
+card: Fixed noun-verb phrases
+h: One verb becomes noun + verb
+t: phrase | simple verb
+t: eine Entscheidung **treffen** | entscheiden
+t: Kritik **üben** an | kritisieren
+t: in Frage **stellen** | bezweifeln
+t: zur Verfügung **stellen** | geben
+t: Rücksicht **nehmen** auf | berücksichtigen
+t: in Kraft **treten** | gültig werden
+t: zum Ausdruck **bringen** | ausdrücken
+n: The noun carries the meaning, the verb is just a coat hanger. Learn both together.
+g: Wir müssen eine Entscheidung ___. | treffen / machen / nehmen | We have to make a decision. | eine Entscheidung treffen.
+g: Das Gesetz tritt im Januar in ___. | Kraft / Macht / Stärke | The law comes into force in January. | in Kraft treten.
+g: Er stellt alles in ___. | Frage / Zweifel / Antwort | He questions everything. | in Frage stellen.
+g: Die Opposition übt ___ an dem Plan. | Kritik / Meinung / Frage | The opposition criticises the plan. | Kritik üben an.
+g: Das Geld ___ zur Verfügung. | steht / stellt / liegt | The money is available. | zur Verfügung stehen = be available.
+g: Bitte nehmen Sie ___ auf ältere Menschen. | Rücksicht / Vorsicht / Aussicht | Please be considerate of older people. | Rücksicht nehmen auf.
+g: Die Regierung ___ Maßnahmen. | ergreift / macht an / fasst | The government is taking measures. | Maßnahmen ergreifen.
+g: Das kommt nicht in ___. | Frage / Antwort / Problem | That's out of the question. | in Frage kommen.
+s: Das kommt überhaupt nicht in Frage! | That's completely out of the question! | That is absolutely out of the question!
+s: Das neue Gesetz tritt im Januar in Kraft. | The new law comes into force in January.
+s: Wir müssen bald eine Entscheidung treffen. | We have to make a decision soon.
+s: Die Partei verlor viele Stimmen. | The party lost many votes.
+s: Sie setzt sich für Menschenrechte ein. | She campaigns for human rights. | She stands up for human rights.
+s: Dazu möchte ich Stellung nehmen. | I would like to comment on that.
+s: Vor dem Gesetz sind alle gleich. | Everyone is equal before the law. | All are equal before the law.
+s: Der Zeuge verweigerte die Aussage. | The witness refused to testify.
+s: Die Verhandlungen sind gescheitert. | The negotiations have failed. | Negotiations failed.
+s: Er wurde zu einer Geldstrafe verurteilt. | He was sentenced to a fine.
+e: Das machen wir auf keinen Fall. | Auf gar keinen Fall! ; Vergiss es! ; Nie im Leben! | Three steps of a strong no.
+e: Politiker reden viel. | Alles nur heiße Luft. | Hot air, same as in English.
+k: A friend asks if you'd ever go bungee jumping. No way. | Nie im Leben! / Kein Leben! / Das kommt in Frage. | The last one would mean "that's an option".
+r: Lokalpolitikerin | Your street needs a cycle path | Present the problem, demand action, react to objections
+
+== B2.6 | Wirtschaft & Arbeit | wirtschaft4 | Precise connections
+card: indem, dadurch dass, sodass, ohne dass
+h: Showing how and with what result
+t: connector | meaning | example
+t: indem | by doing | Man lernt, **indem** man spricht.
+t: dadurch, dass | through the fact that | **Dadurch, dass** er übte ...
+t: sodass | so that (result) | ..., **sodass** alle lachten.
+t: ohne dass / ohne zu | without | ..., **ohne** etwas **zu** sagen
+t: anstatt dass / zu | instead of | ..., **anstatt** zu arbeiten
+n: Same person → **zu** + infinitive. Different person → **dass** + verb at the end.
+g: Man spart Geld, ___ man selbst kocht. | indem / ohne / sodass | You save money by cooking yourself. | by doing → indem.
+g: Er ging, ohne sich ___ verabschieden. | zu / dass / um | He left without saying goodbye. | Same person → ohne ... zu.
+g: Es war laut, ___ ich nichts verstand. | sodass / indem / damit | It was so loud that I understood nothing. | Result → sodass.
+g: ___ zu helfen, schaute er nur zu. | Anstatt / Ohne dass / Indem | Instead of helping he just watched. | instead of → anstatt zu.
+g: Sie ging, ohne ___ ich es merkte. | dass / zu / um | She left without my noticing. | Different person → ohne dass.
+g: Dadurch, ___ die Preise steigen, kaufen wir weniger. | dass / weil / indem | Because prices are rising we buy less. | dadurch, dass.
+g: Die Firma wächst, ___ sie neue Märkte sucht. | indem / ohne / statt | The company grows by looking for new markets. | Method → indem.
+g: Er redet, anstatt ___ arbeiten. | zu / dass / um | He talks instead of working. | anstatt ... zu.
+s: Man lernt eine Sprache, indem man sie spricht. | You learn a language by speaking it.
+s: Er verließ den Raum, ohne ein Wort zu sagen. | He left the room without saying a word.
+s: Die Nachfrage ist in diesem Jahr stark gestiegen. | Demand has risen sharply this year.
+s: Das Unternehmen macht seit Jahren Verluste. | The company has been making losses for years.
+s: Anstatt zu jammern, sollten wir handeln. | Instead of whining we should act.
+s: Der Umsatz ist um zehn Prozent gesunken. | Turnover has fallen by ten per cent. | Sales have dropped by ten percent.
+s: Ich möchte mich beruflich verändern. | I would like to make a career change. | I'd like a career change.
+s: Könnten wir über mein Gehalt sprechen? | Could we talk about my salary?
+s: Der Bus kam zu spät, sodass ich den Zug verpasste. | The bus was late, so I missed the train.
+s: Langfristig zahlt sich das aus. | That pays off in the long run. | In the long term that pays off.
+e: Das Geschäft läuft gut. | Der Laden brummt! | "brummen" = to hum: business is booming.
+e: Ich arbeite sehr viel. | Ich schufte wie ein Pferd. ; Ich rackere mich ab. | Horse in German too.
+k: A friend asks about her new café: it's always full. You say: | Der Laden brummt ja! / Der Laden ist Brummer. / Dein Laden läuft weg. | With "ja" for surprise.
+r: Chef | You want a pay rise | Name achievements, a number, and react to his objections
+
+== B2.7 | Wissenschaft & Technik | wissenschaft4 | Reading difficult texts
+card: Reading strategies for monster words and sentences
+h: Cut long words from the right
+p: Geschwindigkeits|begrenzung → Begrenzung (limit) of Geschwindigkeit (speed).
+t: signal | function
+t: -s- or -n- in the middle | glue: Arbeit**s**markt
+t: last part | the real noun, gives the article
+h: Endings tell you the word class
+t: ending | word class
+t: -ung, -heit, -keit, -schaft, -tion | noun, die
+t: -lich, -ig, -isch, -bar, -sam | adjective
+t: -weise, -erweise | adverb: glücklicher**weise**
+n: Three-step reading: 1. find all verbs, 2. find who does it, 3. only then look up words.
+g: Die Lösung ist die Geschwindigkeits___. | begrenzung / begrenzen / begrenzt | The solution is the speed limit. | Noun ending -ung.
+g: ___ war niemand verletzt. | Glücklicherweise / Glücklich / Glücksweise | Fortunately nobody was injured. | Adverb → -erweise.
+g: Die ___ dauerte drei Jahre. | Untersuchung / untersucht / untersuchen | The investigation took three years. | die → -ung.
+g: Das Experiment ist wissenschaft___ belegt. | lich / ig / bar | The experiment is scientifically proven. | wissenschaftlich.
+g: ___ Arbeitsmarkt verändert sich. | Der / Die / Das | The labour market is changing. | Last part: der Markt.
+g: Die Mach___ des Plans ist fraglich. | barkeit / bar / barung | The feasibility of the plan is questionable. | -bar + -keit → noun.
+g: Die Studie ___, dass Schlaf wichtig ist. | belegt / beliegt / belügt | The study proves that sleep is important. | to prove = belegen.
+g: Die Ergebnisse wurden schritt___ veröffentlicht. | weise / lich / bar | The results were published step by step. | -weise = by.
+s: Die Studie belegt einen klaren Zusammenhang. | The study proves a clear connection.
+s: Wissenschaftler haben eine neue Methode entwickelt. | Scientists have developed a new method.
+s: Künstliche Intelligenz verändert unseren Alltag. | Artificial intelligence is changing our everyday life.
+s: Die Ergebnisse müssen noch ausgewertet werden. | The results still have to be evaluated.
+s: Meine Daten sollten besser geschützt werden. | My data should be better protected.
+s: Glücklicherweise gab es eine Sicherungskopie. | Fortunately there was a backup copy.
+s: Das Gerät lässt sich leicht bedienen. | The device is easy to operate.
+s: Es handelt sich um ein technisches Problem. | It is a technical problem. | It's a matter of a technical problem.
+s: Die Technik entwickelt sich rasend schnell. | Technology is developing at a rapid pace.
+s: Diese Theorie wurde inzwischen widerlegt. | This theory has since been refuted.
+e: Mein Computer funktioniert nicht. | Die Kiste spinnt schon wieder. ; Das Ding hat sich aufgehängt. | "sich aufhängen" = to freeze (for computers).
+e: Das ist sehr einfach. | Das ist ein Kinderspiel! ; Kinderleicht! | A child's game.
+k: Your laptop froze in the middle of a meeting. | Mein Laptop hat sich aufgehängt. / Mein Laptop hängt an der Wand. / Mein Laptop ist kalt. | Computers don't "gefrieren" in German.
+r: IT-Mitarbeiter | Your laptop crashed before a presentation | Describe exactly what happened and what you tried
+
+== B2.8 | Umwelt & Energie | umwelt4 | Conditions and concessions
+card: Advanced conditions: falls, sofern, es sei denn
+h: More than wenn
+t: connector | meaning
+t: falls | in case
+t: sofern | provided that
+t: vorausgesetzt, (dass) | provided
+t: es sei denn, | unless
+t: egal ob / was / wie | no matter whether / what / how
+t: selbst wenn | even if
+n: After **es sei denn,** comes a normal main clause: ..., es sei denn, es **regnet**.
+h: Without a connector
+p: Verb first = if: **Steigen** die Temperaturen weiter, schmilzt das Eis.
+g: Wir grillen, es sei ___, es regnet. | denn / dann / wenn | We'll barbecue unless it rains. | es sei denn.
+g: ___ du Hilfe brauchst, ruf an. | Falls / Ob / Sodass | In case you need help, call. | in case → falls.
+g: Selbst ___ es teuer ist, lohnt es sich. | wenn / ob / dass | Even if it's expensive it's worth it. | selbst wenn.
+g: ___ die Temperaturen, schmilzt das Eis. | Steigen / Wenn steigen / Gestiegen | If temperatures rise the ice melts. | Verb first = if.
+g: Egal ___ du sagst, ich glaube dir. | was / dass / wenn | No matter what you say, I believe you. | egal was.
+g: Ich komme mit, ___ ich Zeit habe. | sofern / es sei denn / sodass | I'll come provided I have time. | provided → sofern.
+g: ___, dass alle helfen, schaffen wir es. | Vorausgesetzt / Voraussetzen / Vorausgesagt | Provided that everyone helps we'll make it. | vorausgesetzt, dass.
+g: Wir müssen handeln, ___ ist es zu spät. | sonst / falls / sofern | We have to act, otherwise it's too late. | otherwise → sonst.
+s: Falls es Probleme gibt, melden Sie sich bitte. | In case there are problems, please get in touch. | If there are any problems, please contact me.
+s: Wir gehen wandern, es sei denn, es regnet. | We're going hiking unless it rains.
+s: Selbst wenn alle mitmachen, wird es schwierig. | Even if everyone joins in it will be difficult.
+s: Der Meeresspiegel steigt schneller als erwartet. | The sea level is rising faster than expected.
+s: Erneuerbare Energien müssen ausgebaut werden. | Renewable energies must be expanded.
+s: Wir haben nur diese eine Erde. | We only have this one Earth.
+s: Egal wie, wir müssen den Verbrauch senken. | No matter how, we have to reduce consumption.
+s: Viele Arten sind vom Aussterben bedroht. | Many species are threatened with extinction.
+s: Der Anbau von Avocados verbraucht viel Wasser. | Growing avocados uses a lot of water.
+s: Es liegt an uns, etwas zu ändern. | It's up to us to change something.
+e: Das ist nur wenig Hilfe. | Das ist nur ein Tropfen auf den heißen Stein. | A drop on the hot stone: too little to matter.
+e: Es ist sehr heiß. | Was für eine Affenhitze! | Monkey heat.
+k: 38 degrees in the U-Bahn. | Was für eine Affenhitze! / Der Affe ist heiß. / Ich bin heiß. | Careful: "Ich bin heiß" means something else.
+r: Skeptischer Onkel | He says "Ein Einzelner kann nichts ändern" | Convince him with examples
+
+== B2.9 | Kunst, Literatur & Geschichte | kunst4 | Style and register
+card: Same meaning, three registers
+h: Choose the right level
+t: slang | neutral | formal
+t: kriegen | bekommen | erhalten
+t: gucken | sehen | betrachten
+t: kapieren | verstehen | nachvollziehen
+t: klappen | funktionieren | gelingen
+t: Kohle | Geld | finanzielle Mittel
+h: Position 1 for style
+p: Put what matters at the front: **Dieses Buch** habe ich geliebt. **Nie** hätte ich das gedacht.
+n: Germans judge your level by register. Same idea, right room.
+g: Sie werden in Kürze eine Antwort ___. | erhalten / kriegen / holen | You will receive an answer shortly. | Formal letter → erhalten.
+g: Hey, hast du das ___? | kapiert / nachvollzogen / erhalten | Hey, did you get that? | Slang → kapiert.
+g: Nie ___ ich das gedacht. | hätte / ich hätte / hatte es | I would never have thought that. | Position 1 filled → verb next.
+g: Es ist ihm ___, alle zu überzeugen. | gelungen / geklappt / gekriegt | He succeeded in convincing everyone. | es gelingt + dative.
+g: ___ Roman habe ich verschlungen. | Diesen / Dieser / Diesem | I devoured this novel. | Object in position 1 stays accusative.
+g: Der Maler, ___ Werke hier hängen, starb jung. | dessen / deren / der | The painter whose works hang here died young. | der Maler → dessen.
+g: Das Werk ___ aus dem 18. Jahrhundert. | stammt / kommt her / ist geboren | The work dates from the 18th century. | stammen aus.
+g: Im Mittelpunkt des Romans ___ eine Familie. | steht / liegt da / sitzt | At the centre of the novel is a family. | im Mittelpunkt stehen.
+s: Diesen Roman habe ich in zwei Tagen gelesen. | I read this novel in two days.
+s: Das Gemälde stammt aus dem 18. Jahrhundert. | The painting dates from the 18th century. | The painting is from the 18th century.
+s: Die Geschichte spielt im Berlin der zwanziger Jahre. | The story is set in the Berlin of the twenties.
+s: Nie hätte ich gedacht, dass es so spannend ist. | I would never have thought that it is so exciting.
+s: Was will uns der Autor damit sagen? | What is the author trying to tell us with that?
+s: Aus der Geschichte sollte man lernen. | One should learn from history. | You should learn from history.
+s: Der Film hat mich tief bewegt. | The film moved me deeply.
+s: Über Geschmack lässt sich nicht streiten. | There's no accounting for taste. | There is no arguing about taste.
+s: Die Ausstellung ist einen Besuch wert. | The exhibition is worth a visit.
+s: Das Buch ist besser als die Verfilmung. | The book is better than the film adaptation. | The book is better than the movie.
+e: Das ist nicht mein Geschmack. | Nicht so mein Ding. ; Ist nicht meins. | Polite, honest and very common.
+e: Das ist unwichtig. | Das ist doch Schnee von gestern. | Snow from yesterday = old news.
+k: A friend shows you a painting you don't like. | Ist nicht so meins. / Das Bild ist Müll. / Ich mag dich nicht. | Honest without hurting.
+r: Museumsführerin | You stand in front of a strange modern painting | Describe, interpret, disagree politely
+
+== B2.10 | Alltag auf hohem Niveau | alltag4 | Idioms and fast speech
+card: How Germans really sound
+h: What disappears in speech
+t: written | spoken
+t: ich habe | ich hab
+t: haben wir | hamwa (Berlin)
+t: hast du | haste
+t: ist es | isses
+t: einen / eine | 'nen / 'ne
+t: nicht | nich, nee: net (south)
+t: etwas | was
+h: Sentence savers
+p: **Na ja** ... (well), **Genau.** (exactly), **Ach so!** (oh I see), **Sag bloß!** (you don't say), **Keine Ahnung.**
+n: When you listen, stop looking for every word. Catch the stressed ones, they carry the message.
+g: "Haste mal 'nen Stift?" = ___ | Hast du mal einen Stift? / Hasst du einen Stift? / Hatte er einen Stift? | Got a pen? | hast du → haste.
+g: Jetzt verstehe ich es: "___!" | Ach so / Na ja / Von wegen | Oh, I see! | Sudden understanding → Ach so!
+g: Ich drücke dir die ___. | Daumen / Hand / Finger | I'll keep my fingers crossed. | die Daumen drücken.
+g: Er hat zwei linke ___. | Hände / Füße / Augen | He's all thumbs. | zwei linke Hände haben.
+g: Das ist nicht mein ___. | Bier / Wein / Wasser | That's none of my business. | nicht mein Bier.
+g: Ich habe die ___ voll! | Nase / Ohren / Hand | I'm fed up! | die Nase voll haben.
+g: Da liegt der Hund ___. | begraben / geschlafen / gebellt | That's the crux of the matter. | da liegt der Hund begraben.
+g: Tomaten auf den ___ haben | Augen / Ohren / Händen | to be oblivious to the obvious | Tomatoes on the eyes.
+s: Ich habe die Nase voll davon. | I'm fed up with it. | I've had enough of it.
+s: Das ist nicht mein Bier. | That's none of my business. | That's not my problem.
+s: Er hat zwei linke Hände. | He is all thumbs. | He has two left hands.
+s: Ich komme gerade so über die Runden. | I'm just about making ends meet.
+s: Du nimmst mich auf den Arm! | You're pulling my leg!
+s: Wir sitzen alle im selben Boot. | We're all in the same boat.
+s: Das geht mir auf die Nerven. | That gets on my nerves.
+s: Alles hat ein Ende, nur die Wurst hat zwei. | Everything has an end, only the sausage has two.
+s: Ich habe heute alle Hände voll zu tun. | I have my hands full today.
+s: Morgen ist auch noch ein Tag. | Tomorrow is another day.
+e: Das ist mir gleichgültig. | Das juckt mich nicht. ; Das geht mir am Arsch vorbei. | The last one is vulgar. Understand it, don't use it at work.
+e: Machst du einen Witz? | Willst du mich veräppeln? ; Nimmst du mich auf den Arm? | "veräppeln" is the harmless version.
+k: Your friend claims he met the Chancellor at Lidl. | Du nimmst mich auf den Arm! / Du hast einen Arm! / Gib mir deinen Arm! | You're pulling my leg, but with an arm.
+r: Berliner Kneipenwirt | He speaks fast and jokes a lot | Order, joke back, use three idioms

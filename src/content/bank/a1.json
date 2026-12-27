@@ -210,7 +210,7 @@
 {"de":"aktuell","pos":"x","en":"current; topical","theme":"wohnen","id":"aktuell","ex":[["Das ist meine aktuelle Adresse.","This is my current address."],["Ist dieses Photo aktuell?","Is this a current photograph?"]],"r":10752},
 {"de":"Sonderangebot","pos":"n","g":"s","pl":"Sonderangebote","en":"special offer","theme":"wohnen","id":"Sonderangebot","ex":[["Pelzmäntel sind im Sonderangebot.","Fur coats are on sale."],["Waren mit rotem Preisschild sind im Sonderangebot.","Items with a red price tag are on sale."]],"r":22932},
 {"de":"Möbelhaus","pos":"n","g":"s","pl":"Möbelhäuser","en":"furniture shop","theme":"wohnen","id":"Möbelhaus","ex":[["Das Möbelhaus hat bis acht Uhr offen.","The furniture shop is open until eight."]],"r":60000},
-{"de":"zu","pos":"x","en":"to, too; Hause at home","theme":"wohnen","id":"zu","ex":[["Ich habe auch zu tun.","I'm busy, too."],["Ich habe zu viel gegessen.","I ate too much."]],"r":13},
+{"de":"zu","pos":"x","en":"to, too","theme":"wohnen","id":"zu","ex":[["Ich habe auch zu tun.","I'm busy, too."],["Ich habe zu viel gegessen.","I ate too much."]],"r":13},
 {"de":"Meter","pos":"n","g":"r","pl":"Meter","en":"metre","theme":"wohnen","id":"Meter","ex":[["Wir gingen weitere hundert Meter.","We walked another hundred yards."],["Tausend Meter sind ein Kilometer.","A thousand meters is one kilometer."]],"r":1635},
 {"de":"Ding","pos":"n","g":"s","pl":"Dinge","en":"thing","theme":"dinge","id":"Ding","ex":[["Das ist nicht mein Ding.","That's not my thing."],["Was ist dieses Ding dort?","What's that thing there?"]],"r":390},
 {"de":"Sache","pos":"n","g":"e","pl":"Sachen","en":"thing, matter","theme":"dinge","id":"Sache","ex":[["Das tut was zur Sache.","It matters."],["Es ist keine große Sache.","It's no big thing."]],"r":322},

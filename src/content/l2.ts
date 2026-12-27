@@ -1,7 +1,7 @@
 /* L2 · Beruf & Zahlen — aligned to Menschen A1.1. Original content. */
 import type { Lektion } from "./types";
 
-const l2: Lektion = {
+const l2: Omit<Lektion, "level" | "label"> = {
   "id": "L2",
   "line": "U2",
   "color": "#e0442b",

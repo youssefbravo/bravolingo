@@ -51,6 +51,27 @@ export const IconBack = ({ size, ...p }: P) => (
   <svg {...base(size)} {...p}><path d="M15 5l-7 7 7 7" /></svg>
 );
 /* Tab icons */
+export const IconDay = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><rect x="3" y="5" width="18" height="13" rx="2.5" /><path d="M7 9.5h6M7 13.5h9M8 21h8" /></svg>
+);
+export const IconCards = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><rect x="3" y="7" width="13" height="14" rx="2.5" /><path d="M8 3.5h10.5A2.5 2.5 0 0121 6v11" /><path d="M7 16l2.5-5 2.5 5M8 14.3h3" /></svg>
+);
+export const IconEar = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><path d="M4 14v-2a8 8 0 0116 0v2" /><rect x="3" y="14" width="4.5" height="6.5" rx="2" fill="currentColor" /><rect x="16.5" y="14" width="4.5" height="6.5" rx="2" fill="currentColor" /></svg>
+);
+export const IconPlay = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><path d="M7 4.5v15l12-7.5-12-7.5z" fill="currentColor" /></svg>
+);
+export const IconPause = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><path d="M8 5v14M16 5v14" strokeWidth="4" /></svg>
+);
+export const IconSkip = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><path d="M5 5v14l10-7L5 5z" fill="currentColor" /><path d="M19 5v14" /></svg>
+);
+export const IconSearch = ({ size, ...p }: P) => (
+  <svg {...base(size)} {...p}><circle cx="11" cy="11" r="6.5" /><path d="M16 16l5 5" /></svg>
+);
 export const IconTrack = ({ size, ...p }: P) => (
   <svg {...base(size)} {...p}><circle cx="6" cy="6" r="2.5" /><circle cx="18" cy="18" r="2.5" /><path d="M6 8.5V12a3 3 0 003 3h6a3 3 0 013 3v-2.5" /></svg>
 );

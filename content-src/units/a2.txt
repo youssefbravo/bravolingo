@@ -1,0 +1,466 @@
+== A2.1 | Familie & Erinnerungen | berufe2 | Telling stories from the past
+card: The perfect tense, complete
+h: One picture for all types
+t: type | example | participle
+t: regular | lernen | hat gelernt
+t: irregular | helfen | hat geholfen
+t: separable | anrufen | hat angerufen
+t: be-, ver-, er- | verstehen | hat verstanden
+t: -ieren | studieren | hat studiert
+t: mixed (vowel + t) | bringen, denken, wissen | gebracht, gedacht, gewusst
+n: Rhyme groups save time: ei-ie-ie (schreiben, schrieb, geschrieben · bleiben, blieb, geblieben), i-a-u (trinken, trank, getrunken · singen, sang, gesungen).
+g: Ich habe das nicht ___. | gewusst / gewissen / gewisst | I didn't know that. | Mixed verb: gewusst.
+g: Wer hat das Geschenk ___? | gebracht / gebringt / gebrungen | Who brought the present? | bringen → gebracht.
+g: Mein Opa ist auf dem Land ___. | aufgewachsen / aufgewachst / geaufwachsen | My grandpa grew up in the country. | auf-ge-wachsen with sein.
+g: Er hat mir sehr ___. | geholfen / gehelft / geholft | He helped me a lot. | helfen → geholfen.
+g: Hast du das Buch ___? | bekommen / gebekommen / bekommt | Did you get the book? | be- → no ge-.
+g: Wir ___ uns in Berlin kennengelernt. | haben / sind / hatte | We met in Berlin. | kennenlernen → haben.
+g: Was ist gestern ___? | passiert / gepassiert / passieren | What happened yesterday? | -ieren → no ge-.
+g: Ich habe lange darüber ___. | nachgedacht / nachgedenkt / genachdacht | I thought about it for a long time. | denken → gedacht.
+s: Wo bist du aufgewachsen? | Where did you grow up?
+s: Meine Großeltern haben auf einem Bauernhof gelebt. | My grandparents lived on a farm.
+s: Als Kind habe ich viel draußen gespielt. | As a child I played outside a lot.
+s: Wie habt ihr euch kennengelernt? | How did you meet? | How did you two meet?
+s: Das habe ich nicht gewusst. | I didn't know that. | I did not know that.
+s: Meine Tante hat mir oft geholfen. | My aunt often helped me.
+s: Wir haben uns lange nicht gesehen. | We haven't seen each other for a long time.
+s: Er ist mit achtzehn ausgezogen. | He moved out at eighteen.
+s: Sie hat ihren Beruf geliebt. | She loved her job.
+s: Damals hatten wir keinen Computer. | Back then we had no computer. | Back then we didn't have a computer.
+e: Damals war alles anders. | Früher war alles besser! | Said half as a joke, usually by older people.
+e: Wir haben uns lange nicht gesehen. | Lange nicht gesehen! ; Ewig nicht gesehen! | The classic greeting after a long time.
+k: You meet an old friend by chance. | Mensch, ewig nicht gesehen! / Ich sehe dich. / Du bist alt. | "Mensch!" shows happy surprise.
+r: Oma am Küchentisch | She asks about your childhood | Tell a funny story from the past
+
+== A2.2 | Einrichten | einrichten | Where is it? Where does it go?
+card: Two-way prepositions
+h: Wo? dative. Wohin? accusative.
+t: | wo? (is) | wohin? (goes)
+t: der | auf **dem** Tisch | auf **den** Tisch
+t: das | in **dem** (im) Regal | in **das** (ins) Regal
+t: die | an **der** Wand | an **die** Wand
+p: The nine: an, auf, hinter, in, neben, über, unter, vor, zwischen.
+n: Picture it: is there an **arrow** (something crosses into a place)? Accusative. Just a **dot** on the map? Dative.
+h: Verb pairs
+t: put (arrow, regular) | be (dot, irregular)
+t: stellen | stehen
+t: legen | liegen
+t: setzen | sitzen
+t: hängen (hat gehängt) | hängen (hat gehangen)
+g: Ich stelle die Lampe auf ___ Tisch. | den / dem / der | I put the lamp on the table. | Movement → accusative.
+g: Die Lampe steht auf ___ Tisch. | dem / den / das | The lamp is on the table. | Position → dative.
+g: Das Bild hängt an ___ Wand. | der / die / den | The picture is hanging on the wall. | wo? → der Wand.
+g: Häng das Bild an ___ Wand! | die / der / dem | Hang the picture on the wall! | wohin? → die Wand.
+g: Das Buch ___ auf dem Boden. | liegt / legt / stellt | The book is lying on the floor. | Position → liegen.
+g: ___ die Flasche in den Kühlschrank! | Stell / Steh / Lieg | Put the bottle in the fridge! | Action → stellen.
+g: Wir gehen ___ Kino. | ins / im / am | We're going to the cinema. | wohin? in + das.
+g: Wir sind ___ Kino. | im / ins / zum | We are at the cinema. | wo? in + dem.
+s: Wohin soll ich das Regal stellen? | Where should I put the shelf?
+s: Das Sofa steht unter dem Fenster. | The sofa is under the window.
+s: Ich hänge das Bild über das Bett. | I'm hanging the picture above the bed. | I hang the picture over the bed.
+s: Leg bitte den Schlüssel auf den Tisch. | Please put the key on the table.
+s: Mein Handy liegt neben dem Laptop. | My phone is next to the laptop.
+s: Die Katze sitzt auf dem Stuhl. | The cat is sitting on the chair.
+s: Wir ziehen nächsten Monat um. | We are moving next month. | We're moving house next month.
+s: Kannst du mir beim Umzug helfen? | Can you help me with the move? | Can you help me move?
+s: Stell die Blumen auf den Balkon. | Put the flowers on the balcony.
+s: Zwischen den Fenstern steht ein Schrank. | There is a cupboard between the windows.
+e: Kannst du mir helfen? | Kannst du kurz mit anpacken? ; Hilfst du mir mal? | "mit anpacken" = to lend a hand, literally grab with me.
+e: Wo soll das hin? | Wo soll'n das hin? ; Wohin damit? | You'll hear this fifty times when you help someone move.
+k: Moving day. You hold a heavy box and don't know where it goes. | Wohin damit? / Wo ist das? / Was mache ich mit? | "Wohin damit?" is short and exactly right.
+r: Mitbewohner beim Einzug | You furnish the living room together | Say where things should go
+
+== A2.3 | Urlaub & Landschaft | landschaft | Describing things
+card: Adjective endings after ein
+h: The adjective does the article's job
+t: | der | das | die | plural
+t: subject | ein klein**er** Ort | ein klein**es** Dorf | eine klein**e** Stadt | klein**e** Orte
+t: object | einen klein**en** Ort | ein klein**es** Dorf | eine klein**e** Stadt | klein**e** Orte
+t: dative | einem klein**en** Ort | einem klein**en** Dorf | einer klein**en** Stadt | klein**en** Orten
+n: **ein** hides the gender, so the adjective shows it: de**r** → -e**r**, da**s** → -e**s**, di**e** → -**e**. Dative: always **-en**.
+g: Das ist ein ___ Strand. | schöner / schönes / schöne | That's a beautiful beach. | der Strand → -er.
+g: Wir haben ein ___ Hotel gefunden. | kleines / kleiner / kleinen | We found a small hotel. | das Hotel → -es.
+g: Sie hat eine ___ Reise gemacht. | lange / langer / langes | She went on a long journey. | die Reise → -e.
+g: Ich suche einen ___ Koffer. | großen / großer / großes | I'm looking for a big suitcase. | Masculine object → -en.
+g: Wir wohnen in einem ___ Zelt. | alten / altes / alter | We're staying in an old tent. | Dative → always -en.
+g: Hier gibt es ___ Berge. (plural) | hohe / hohen / hoher | There are high mountains here. | Plural without article → -e.
+g: Kein ___ Mensch fährt im August nach Rom! | normaler / normale / normalen | No normal person goes to Rome in August! | kein = ein: der Mensch → -er.
+g: Das ist eine ___ Idee! | gute / guter / gutes | That's a good idea! | die Idee → -e.
+s: Wir haben eine kleine Ferienwohnung gemietet. | We rented a small holiday flat. | We rented a small vacation apartment.
+s: Das war ein toller Urlaub! | That was a great holiday! | That was a great vacation!
+s: Gibt es hier einen schönen Strand? | Is there a nice beach here? | Is there a beautiful beach here?
+s: Ich möchte ein ruhiges Zimmer. | I would like a quiet room. | I'd like a quiet room.
+s: Von hier hat man eine wunderbare Aussicht. | You have a wonderful view from here.
+s: Wir haben auf einem kleinen Campingplatz übernachtet. | We stayed overnight at a small campsite.
+s: Hast du schon ein günstiges Ticket gefunden? | Have you found a cheap ticket yet?
+s: Am liebsten mache ich lange Wanderungen. | Most of all I like going on long hikes.
+s: Wir hatten schlechtes Wetter. | We had bad weather.
+s: Vergiss deinen Reisepass nicht! | Don't forget your passport!
+e: Der Urlaub war sehr schön. | War mega schön! ; War richtig entspannt. | Dropping "es" at the start is normal.
+e: Ich brauche Urlaub. | Ich bin so was von urlaubsreif! | "urlaubsreif" = ripe for a holiday.
+k: Back at work, colleagues ask about your trip. | War richtig schön! / Der Urlaub ist fertig. / Ich habe Urlaub gemacht gestern. | Short, no subject, sounds native.
+r: Mitarbeiterin im Reisebüro | You want one week by the sea in September | Describe your perfect trip and your budget
+
+== A2.4 | Einkaufen & Kochen | einkaufen2 | Which one? This one.
+card: Adjective endings after der, and welcher
+h: After der, das, die: only -e or -en
+t: | der | das | die | plural
+t: subject | der neu**e** | das neu**e** | die neu**e** | die neu**en**
+t: object | den neu**en** | das neu**e** | die neu**e** | die neu**en**
+t: dative | dem neu**en** | dem neu**en** | der neu**en** | den neu**en**
+n: The frying pan: five boxes with **-e** (all subjects in singular + das and die as object). Everything outside the pan is **-en**.
+h: Which one?
+p: **Welcher** Käse? – **Dieser** hier. Same endings as der, das, die.
+g: Der ___ Käse schmeckt am besten. | alte / alter / alten | The old cheese tastes best. | der + subject → -e.
+g: Ich nehme den ___ Käse. | jungen / junge / junger | I'll take the young cheese. | den → -en.
+g: Die ___ Äpfel sind süß. | roten / rote / roter | The red apples are sweet. | Plural after die → -en.
+g: ___ Brot möchten Sie? | Welches / Welcher / Welche | Which bread would you like? | das Brot → welches.
+g: Ich mag ___ Wein lieber. | diesen / dieser / dieses | I prefer this wine. | der Wein, object → diesen.
+g: In der ___ Bäckerei gibt es Kuchen. | kleinen / kleine / kleiner | There is cake in the small bakery. | Dative → -en.
+g: Das ___ Fleisch ist teuer. | frische / frisches / frischen | The fresh meat is expensive. | das + subject → -e.
+g: ___ Schokolade ist die beste. | Diese / Dieser / Dieses | This chocolate is the best. | die → diese.
+s: Welchen Käse können Sie empfehlen? | Which cheese can you recommend?
+s: Ich nehme die kleine Packung. | I'll take the small packet. | I'll take the small pack.
+s: Haben Sie noch das dunkle Brot? | Do you still have the dark bread?
+s: Darf es sonst noch etwas sein? | Would you like anything else? | Anything else?
+s: Das ist alles, danke. | That's all, thanks. | That is all, thank you.
+s: Schneiden Sie den Käse bitte in Scheiben. | Please cut the cheese into slices. | Please slice the cheese.
+s: Die roten Tomaten sind heute im Angebot. | The red tomatoes are on offer today. | The red tomatoes are on sale today.
+s: Für den Teig brauchen wir drei Eier. | We need three eggs for the dough.
+s: Kann ich mit Karte bezahlen? | Can I pay by card? | Can I pay with card?
+s: Der frische Salat sieht lecker aus. | The fresh salad looks tasty.
+e: Kann ich mit Karte bezahlen? | Mit Karte, bitte. ; Geht Karte? | "Geht Karte?" is short, friendly and always understood.
+e: Das ist alles. | Das wär's. ; Das war's, danke. | "Das wär's" closes every purchase at a counter.
+k: At the cheese counter you have everything. | Das wär's, danke. / Ich bin fertig mit dir. / Kein Käse mehr. | A polite, complete ending.
+r: Verkäufer auf dem Wochenmarkt | You're cooking for four friends | Buy ingredients, ask which ones are best
+
+== A2.5 | Stadt & Kultur | stadt2 | Because and if
+card: weil and dass: verb to the end
+h: The verb gets kicked to the end
+o: Ich komme nicht, | weil | ich krank **bin**.
+o: Ich glaube, | dass | er morgen **kommt**.
+t: normal | in the weil-clause
+t: Ich **habe** keine Zeit. | weil ich keine Zeit **habe**
+t: Ich **muss** arbeiten. | weil ich arbeiten **muss**
+t: Ich **bin** gelaufen. | weil ich gelaufen **bin**
+t: Der Zug **fährt** ab. | weil der Zug **abfährt**
+n: Song line to remember it: *Weil, dass, wenn, ob – das Verb kommt am Schluss, hopp!*
+g: Ich lerne Deutsch, weil ich in Berlin ___. | wohne / wohnen / ich wohne | I'm learning German because I live in Berlin. | Verb at the end.
+g: Er sagt, ___ das Konzert toll war. | dass / das / weil | He says that the concert was great. | "that" after say → dass.
+g: Wir bleiben hier, weil es ___. | regnet / regnen / ist regnet | We're staying here because it's raining. | Verb at the end.
+g: Ich gehe ins Museum, ___ ich Kunst mag. | weil / denn / deshalb | I'm going to the museum because I like art. | Verb is at the end → weil.
+g: Es ist schön, dass du ___. | gekommen bist / bist gekommen / kommen bist | It's nice that you came. | bin/bist/ist goes last.
+g: Sie kommt nicht, weil sie arbeiten ___. | muss / müssen / musst | She isn't coming because she has to work. | Modal goes last.
+g: Ich hoffe, dass wir noch Karten ___. | bekommen / bekommt / kommen | I hope that we still get tickets. | wir → bekommen, at the end.
+g: Weil ich müde bin, ___ ich nach Hause. | gehe / ich gehe / gehen | Because I'm tired I'm going home. | Clause first → verb directly after the comma.
+s: Ich komme nicht, weil ich arbeiten muss. | I'm not coming because I have to work.
+s: Ich glaube, dass das Museum heute zu ist. | I think that the museum is closed today. | I think the museum is closed today.
+s: Weil es regnet, gehen wir ins Kino. | Because it is raining we are going to the cinema.
+s: Es freut mich, dass es dir gefällt. | I'm glad that you like it. | I'm happy that you like it.
+s: Hast du Lust, ins Theater zu gehen? | Do you feel like going to the theatre? | Do you want to go to the theater?
+s: Wann fängt die Vorstellung an? | When does the performance start?
+s: Zwei Karten für heute Abend, bitte. | Two tickets for this evening, please. | Two tickets for tonight, please.
+s: Das Stück war spannend, aber zu lang. | The play was exciting but too long.
+s: Er sagt, dass er keine Zeit hat. | He says that he has no time. | He says he doesn't have time.
+s: Ich kann dir den Film empfehlen. | I can recommend the film to you.
+e: Ich komme nicht, weil ich müde bin. | Ich komm nicht, weil ... ich bin echt müde. | In speech many Germans put the verb in second place after a pause. Understand it, but don't write it.
+e: Das ist mir egal. | Mir wurscht. ; Ist mir egal. ; Mir doch egal. | "Mir wurscht" (sausage!) is funny, not rude. | Bayern: Des is ma wurscht
+k: A friend asks: comedy or crime film? You don't mind. | Mir egal, entscheid du! / Ich bin egal. / Es gibt egal. | Watch out: "Ich bin egal" means "I don't matter".
+r: Freundin | You plan a Saturday in the city | Suggest something, give reasons, agree on a plan
+
+== A2.6 | Sport & Gesundheit | sport2 | Myself, yourself
+card: Reflexive verbs
+h: sich
+t: ich | mich | wir | uns
+t: du | dich | ihr | euch
+t: er / sie / es | **sich** | sie / Sie | **sich**
+o: Ich | freue | mich auf das Wochenende.
+p: Only the third person is new: **sich**. The rest you already know from the accusative.
+h: Verbs you need
+p: sich freuen, sich treffen, sich fühlen, sich ausruhen, sich beeilen, sich ärgern, sich anmelden, sich bewegen, sich setzen.
+h: With body parts → dative
+p: Ich wasche **mich**. But: Ich wasche **mir** die Hände.
+g: Ich fühle ___ heute nicht gut. | mich / mir / sich | I don't feel well today. | ich → mich.
+g: Er ruht ___ aus. | sich / ihn / ihm | He is resting. | er → sich.
+g: Beeil ___! | dich / dir / sich | Hurry up! | du → dich.
+g: Wir treffen ___ um acht. | uns / sich / wir | We're meeting at eight. | wir → uns.
+g: Ich putze ___ die Zähne. | mir / mich / sich | I brush my teeth. | Extra object (die Zähne) → dative.
+g: Habt ihr ___ schon angemeldet? | euch / sich / ihr | Have you registered yet? | ihr → euch.
+g: Man soll ___ mehr bewegen. | sich / ihn / man | One should move more. | man → sich.
+g: Sie freut sich ___ den Urlaub. | auf / für / an | She's looking forward to the holiday. | Future joy: sich freuen auf.
+s: Ich fühle mich heute viel besser. | I feel much better today.
+s: Wir müssen uns beeilen! | We have to hurry! | We need to hurry!
+s: Ich möchte mich für den Kurs anmelden. | I would like to register for the course. | I'd like to sign up for the course.
+s: Wo treffen wir uns? | Where shall we meet? | Where are we meeting?
+s: Du musst dich mehr bewegen. | You have to move more. | You need to exercise more.
+s: Er hat sich beim Training verletzt. | He got injured during training. | He hurt himself during training.
+s: Ruh dich ein bisschen aus! | Rest a little! | Get some rest!
+s: Ich freue mich auf das Wochenende. | I'm looking forward to the weekend.
+s: Wie oft trainierst du pro Woche? | How often do you train per week?
+s: Unsere Mannschaft hat leider verloren. | Unfortunately our team lost.
+e: Beeil dich! | Mach hinne! ; Los, komm! ; Zack, zack! | "Mach hinne" is northern and friendly. "Zack, zack" sounds like a sergeant.
+e: Ich freue mich. | Freu mich! ; Freu mich voll! | At the end of a message: "Freu mich!" = looking forward to it.
+k: You've arranged to meet and end the chat. | Freu mich, bis morgen! / Ich bin Freude. / Viel Freude, tschüs! | The most typical German sign-off.
+r: Trainerin im Fitnessstudio | You want to get fit | Say how you feel, what you do now, choose a course
+
+== A2.7 | Arbeit & Bewerbung | arbeit2 | When and if
+card: wenn, and deshalb / trotzdem
+h: wenn = if / whenever
+o: Wenn | ich Zeit | **habe**, **komme** ich.
+p: Verb at the end of the wenn-part. Then a comma, then **the next verb immediately**. Verb, comma, verb!
+h: deshalb and trotzdem
+o: Ich bin krank. Deshalb | bleibe | ich zu Hause.
+o: Ich bin krank. Trotzdem | arbeite | ich.
+p: They count as position 1, so the verb follows at once.
+g: Wenn du Fragen ___, ruf mich an. | hast / habst / haben | If you have questions, call me. | Verb at the end.
+g: Wenn ich fertig bin, ___ ich dir. | schreibe / ich schreibe / schreiben | When I'm finished I'll write to you. | Verb, comma, verb.
+g: Er ist krank. ___ geht er zur Arbeit. | Trotzdem / Deshalb / Weil | He is ill. Nevertheless he goes to work. | Against expectation → trotzdem.
+g: Der Bus kam nicht. ___ bin ich zu spät. | Deshalb / Trotzdem / Denn | The bus didn't come. That's why I'm late. | Result → deshalb.
+g: ___ das Telefon klingelt, geh bitte ran. | Wenn / Dass / Deshalb | If the phone rings, please answer it. | if → wenn.
+g: Ich habe viel Arbeit. Deshalb ___ keine Zeit. | habe ich / ich habe / haben ich | I have a lot of work. So I have no time. | deshalb + verb + subject.
+g: Bitte ___ Sie das Formular aus. | füllen / ausfüllen / füllt | Please fill in the form. | ausfüllen: füllen Sie ... aus.
+g: Ich bewerbe mich ___ eine Stelle. | um / für auf / nach | I'm applying for a job. | sich bewerben um + accusative.
+s: Wenn ich Feierabend habe, rufe ich dich an. | When I finish work I'll call you.
+s: Ich habe mich um die Stelle beworben. | I applied for the job.
+s: Haben Sie Erfahrung in diesem Beruf? | Do you have experience in this job?
+s: Wenn Sie Fragen haben, melden Sie sich. | If you have questions, get in touch.
+s: Der Kollege ist krank, deshalb arbeite ich länger. | My colleague is ill, so I'm working longer.
+s: Ich mache heute Überstunden. | I'm doing overtime today. | I'm working overtime today.
+s: Können wir den Termin verschieben? | Can we postpone the appointment? | Can we move the appointment?
+s: Ich muss das bis Freitag erledigen. | I have to get this done by Friday.
+s: Sie verdient mehr als ihr Mann. | She earns more than her husband.
+s: Wann kann ich anfangen? | When can I start?
+e: Ich habe jetzt Feierabend. | Feierabend! ; Ich mach jetzt Schluss. | "Schönen Feierabend!" is what you say to everyone when you leave.
+e: Ich habe viel Arbeit. | Ich hab voll Stress. ; Ich ertrinke in Arbeit. | "Stress haben" also means trouble with someone.
+k: You leave the office before your colleagues. | Schönen Feierabend! / Gute Nacht! / Schönes Ende! | It wishes them a nice evening after work.
+r: Personalchefin | Job interview for a job in a café | Talk about experience, times, pay
+
+== A2.8 | Essen gehen | restaurant2 | Polite German
+card: Konjunktiv II: könnte, würde, hätte, sollte
+h: The politeness switch
+t: direct | polite
+t: Kannst du ...? | Könntest du ...?
+t: Können Sie ...? | Könnten Sie ...?
+t: Ich will ... | Ich hätte gern ... / Ich würde gern ...
+t: Haben Sie ...? | Hätten Sie ...?
+t: Du sollst ... | Du solltest ... (advice)
+n: Recipe: past form + **umlaut**: konnte → k**ö**nnte, hatte → h**ä**tte, war → w**ä**re. sollte never gets one.
+g: ___ Sie mir bitte helfen? | Könnten / Konnten / Kann | Could you please help me? | Polite → könnten.
+g: Ich ___ gern die Speisekarte. | hätte / hatte / habe | I'd like the menu. | hätte gern.
+g: Du ___ weniger Zucker essen. | solltest / sollst du / würdest | You should eat less sugar. | Advice → solltest.
+g: ___ du bitte das Fenster zumachen? | Könntest / Könnte / Konntest | Could you close the window, please? | du → könntest.
+g: An deiner Stelle ___ ich zum Arzt gehen. | würde / wurde / werde | In your place I would go to the doctor. | would → würde.
+g: Das ___ toll! | wäre / war / hätte | That would be great! | would be → wäre.
+g: ___ Sie einen Moment Zeit? | Hätten / Hatten / Hättet | Would you have a moment? | Sie → hätten.
+g: Wir ___ gern zahlen. | würden / wurden / werden | We'd like to pay. | wir → würden.
+s: Könnten Sie uns bitte die Karte bringen? | Could you bring us the menu, please?
+s: Ich hätte gern das Schnitzel mit Salat. | I would like the schnitzel with salad. | I'd like the schnitzel with salad.
+s: Wir würden gern draußen sitzen. | We would like to sit outside. | We'd like to sit outside.
+s: Entschuldigung, die Suppe ist kalt. | Excuse me, the soup is cold.
+s: Du solltest das Curry probieren. | You should try the curry.
+s: Zusammen oder getrennt? | Together or separate?
+s: Stimmt so, danke. | Keep the change, thanks.
+s: Könnten wir noch etwas Brot haben? | Could we have some more bread?
+s: Das ist nicht das, was ich bestellt habe. | That is not what I ordered. | This isn't what I ordered.
+s: Ist dieser Platz noch frei? | Is this seat still free? | Is this seat taken?
+e: Haben Sie noch einen Wunsch? | Darf's noch was sein? | The answer is "Nein danke, das wär's" or "Ja, gern noch ein Bier".
+e: Stimmt so. | Mach 20. ; 20, stimmt so. | Bill 18.40: you say the total you want to pay including tip.
+k: The bill is 27.50. You want to give 30. | 30, bitte. / Behalten Sie es alles. / Hier Trinkgeld. | Just say the full amount, the waiter understands.
+r: Kellner | Your food is wrong and cold | Complain politely, get a solution, pay with a tip
+
+== A2.9 | Lernen & Schule | lernen2 | Past modals and als
+card: konnte, musste, durfte, wollte, sollte
+h: Modals in the past
+t: | können | müssen | wollen | dürfen
+t: ich / er | konnte | musste | wollte | durfte
+t: du | konntest | musstest | wolltest | durftest
+t: wir / sie | konnten | mussten | wollten | durften
+n: Take the infinitive, **kill the umlaut**, add -te. In speech nobody says "ich habe gekonnt".
+h: als or wenn?
+p: Once in the past → **als**: Als ich sechs war, ... Again and again, or now/future → **wenn**.
+g: Als Kind ___ ich nicht schwimmen. | konnte / könnte / kann | As a child I couldn't swim. | Past, no umlaut: konnte.
+g: Gestern ___ ich lange arbeiten. | musste / müsste / muss | Yesterday I had to work for a long time. | Past → musste.
+g: ___ ich zehn war, sind wir umgezogen. | Als / Wenn / Wann | When I was ten we moved. | Once in the past → als.
+g: Jedes Mal, ___ er anruft, freue ich mich. | wenn / als / wann | Every time he calls I'm happy. | Repeated → wenn.
+g: Wir ___ abends nicht fernsehen. | durften / dürften / darften | We weren't allowed to watch TV in the evening. | allowed, past → durften.
+g: Sie ___ eigentlich Ärztin werden. | wollte / will / wöllte | She actually wanted to become a doctor. | wollen → wollte.
+g: ___ kommst du? | Wann / Wenn / Als | When are you coming? | Question → wann.
+g: Du ___ doch einkaufen! | solltest / sollst gestern / solltet | You were supposed to go shopping! | du → solltest.
+s: Als ich klein war, wollte ich Pilot werden. | When I was little I wanted to become a pilot.
+s: Ich konnte gestern nicht kommen. | I couldn't come yesterday. | I could not come yesterday.
+s: Wir mussten viele Vokabeln lernen. | We had to learn a lot of vocabulary.
+s: Durftest du als Kind lange aufbleiben? | Were you allowed to stay up late as a child?
+s: Kannst du mir das noch einmal erklären? | Can you explain that to me again? | Can you explain that to me one more time?
+s: Ich habe die Prüfung bestanden! | I passed the exam! | I have passed the exam!
+s: Er musste die Klasse wiederholen. | He had to repeat the year.
+s: Welches Fach hat dir am besten gefallen? | Which subject did you like best?
+s: Ich übe jeden Tag die Aussprache. | I practise pronunciation every day.
+s: Man lernt aus Fehlern. | You learn from mistakes. | One learns from mistakes.
+e: Ich habe es nicht verstanden. | Hä? ; Hab ich nicht gecheckt. ; Versteh ich nicht. | "Hä?" is everywhere among friends, but never to your boss.
+e: Ich habe die Prüfung nicht bestanden. | Ich bin durchgefallen. ; Ich hab's verkackt. | The last one is vulgar but very common.
+k: The teacher explained something and you're lost. | Können Sie das noch mal erklären? / Hä? / Sie erklären schlecht. | Always polite with Sie.
+r: Lehrerin im Sprachkurs | You talk about your school days | Say what you could, had to and wanted to do
+
+== A2.10 | Amt, Bank & Post | amt | Asking indirectly
+card: Indirect questions with ob and W-words
+h: Pack your question
+t: direct | indirect (polite)
+t: Wo **ist** Zimmer 5? | Können Sie mir sagen, wo Zimmer 5 **ist**?
+t: **Haben** Sie Zeit? | Ich möchte wissen, **ob** Sie Zeit **haben**.
+p: W-word or **ob** (= whether), and the verb goes to the end.
+n: At a German office this sentence opens every door: **Können Sie mir sagen, ...?**
+g: Wissen Sie, wo das Bürgeramt ___? | ist / sind / ist es | Do you know where the citizens' office is? | Verb at the end.
+g: Ich weiß nicht, ___ er kommt. | ob / wenn / dass ob | I don't know whether he is coming. | whether → ob.
+g: Können Sie mir sagen, ___ das kostet? | was / dass / ob was | Can you tell me what that costs? | W-word stays.
+g: Ich möchte fragen, ob Sie morgen offen ___. | haben / hat / sind haben | I'd like to ask whether you're open tomorrow. | Sie → haben, at the end.
+g: Sagen Sie mir bitte, wann ich kommen ___. | soll / sollen / sollt | Please tell me when I should come. | ich soll, at the end.
+g: Ich möchte ein Konto ___. | eröffnen / aufmachen zu / öffnen an | I'd like to open an account. | ein Konto eröffnen.
+g: Weißt du, ob das Formular richtig ___? | ist / sein / ob ist | Do you know whether the form is right? | Verb at the end.
+g: Mein Pass ist nicht mehr ___. | gültig / gülten / geltend | My passport is no longer valid. | valid = gültig.
+s: Können Sie mir sagen, wo Zimmer 12 ist? | Can you tell me where room 12 is?
+s: Ich weiß nicht, ob das stimmt. | I don't know whether that's right. | I don't know if that's true.
+s: Welche Unterlagen brauche ich? | Which documents do I need? | What documents do I need?
+s: Ich möchte mich in Berlin anmelden. | I would like to register in Berlin. | I'd like to register my address in Berlin.
+s: Wo muss ich unterschreiben? | Where do I have to sign?
+s: Ich habe online einen Termin gebucht. | I booked an appointment online.
+s: Wie lange dauert das ungefähr? | How long does that take approximately? | About how long does it take?
+s: Könnten Sie bitte langsamer sprechen? | Could you speak more slowly, please?
+s: Ich möchte dieses Paket nach Ägypten schicken. | I would like to send this parcel to Egypt.
+s: Mein Ausweis läuft nächsten Monat ab. | My ID card expires next month. | My ID expires next month.
+e: Ich verstehe das Formular nicht. | Ich check das Formular nicht. ; Da steig ich nicht durch. | At the office say: "Das verstehe ich leider nicht."
+e: Da kann man nichts machen. | Tja. ; Ist halt so. | "Tja" is the most German word of all: that's life.
+k: The clerk speaks too fast. | Könnten Sie bitte langsamer sprechen? / Langsam! / Tja. | Learn this sentence by heart, it saves lives at the Amt.
+r: Beamter im Bürgeramt | You just moved and need the Anmeldung | Explain, answer questions, ask what is missing
+
+== A2.11 | Unterwegs mit Auto & Bahn | verkehr2 | Verbs and their prepositions
+card: warten auf, denken an: verbs with prepositions
+h: Learn them as one word
+t: with accusative | with dative
+t: warten **auf** | sprechen **mit**
+t: denken **an** | träumen **von**
+t: sich freuen **auf** / **über** | Angst haben **vor**
+t: sich interessieren **für** | teilnehmen **an**
+t: sich ärgern **über** | zufrieden sein **mit**
+h: Asking
+p: Thing → **wo(r)** + preposition: **Worauf** wartest du? – **Darauf**. Person → **Auf wen** wartest du? – Auf **ihn**.
+n: Put an r in when two vowels meet: wo-**r**-auf, da-**r**-an.
+g: Ich warte ___ den Bus. | auf / für / an | I'm waiting for the bus. | warten auf + accusative.
+g: Interessierst du dich ___ Autos? | für / in / an | Are you interested in cars? | sich interessieren für.
+g: ___ denkst du? – An den Urlaub. | Woran / Worauf / Wovon | What are you thinking about? | denken an → woran.
+g: ___ wartest du? – Auf meinen Bruder. | Auf wen / Worauf / Auf was | Who are you waiting for? | Person → auf wen.
+g: Er ärgert sich ___ den Stau. | über / auf / von | He's annoyed about the traffic jam. | sich ärgern über.
+g: Ich träume ___ einem Motorrad. | von / über / an | I dream of a motorbike. | träumen von + dative.
+g: Der Zug fällt aus. Hast du ___ gehört? | davon / darauf / dafür | The train is cancelled. Have you heard about it? | hören von → davon.
+g: Sie hat Angst ___ dem Fliegen. | vor / von / für | She's afraid of flying. | Angst haben vor + dative.
+s: Ich warte seit zwanzig Minuten auf den Bus. | I have been waiting for the bus for twenty minutes. | I've been waiting for the bus for twenty minutes.
+s: Worüber sprecht ihr? | What are you talking about?
+s: Interessierst du dich für Politik? | Are you interested in politics?
+s: Der Zug fällt heute leider aus. | Unfortunately the train is cancelled today.
+s: Wir stehen seit einer Stunde im Stau. | We have been stuck in traffic for an hour. | We've been in a traffic jam for an hour.
+s: Ich denke oft an meine Familie. | I often think about my family. | I often think of my family.
+s: Haben Sie mit Herrn Weber gesprochen? | Did you speak with Mr Weber? | Have you spoken to Mr Weber?
+s: Darauf freue ich mich schon! | I'm already looking forward to it! | I'm looking forward to that!
+s: Wo kann ich hier parken? | Where can I park here?
+s: Ich habe meinen Anschluss verpasst. | I missed my connection.
+e: Worauf wartest du? | Auf was wartest du? | "Auf was" is normal in speech, "worauf" is correct in writing.
+e: Der Bus ist weg. | Bus verpasst, na toll. ; Na super! | "Na toll" is ironic: great, just great.
+k: Your train is cancelled again. React like a Berliner. | Na toll. / Ich bin froh. / Prima Zug! | Dry irony is the local dialect.
+r: Freund am Telefon | You are stuck and will be late | Explain why, say what you're waiting for, new plan
+
+== A2.12 | Medien & Technik | medien2 | Things are being done
+card: Passive present, and lassen
+h: werden + participle
+o: Das Handy | wird | repariert.
+o: Hier | wird | Deutsch gesprochen.
+p: Who does it isn't important. You'll see it on every sign: Hier **wird gebaut**.
+t: ich | werde | wir | werden
+t: du | wirst | ihr | werdet
+t: er / es / sie | wird | sie | werden
+h: lassen = have it done
+p: Ich **lasse** mein Handy **reparieren**. = Someone else does it for me.
+g: Das Auto ___ gerade repariert. | wird / ist / wirt | The car is being repaired right now. | Passive → wird.
+g: Die Pakete ___ morgen geliefert. | werden / wird / sind | The parcels will be delivered tomorrow. | Plural → werden.
+g: Ich ___ mir die Haare schneiden. | lasse / mache / lässt | I'm getting my hair cut. | lassen + infinitive.
+g: In Österreich wird Deutsch ___. | gesprochen / sprechen / gesprecht | German is spoken in Austria. | werden + participle.
+g: Er lässt sein Fahrrad ___. | reparieren / repariert / zu reparieren | He's having his bike repaired. | lassen + infinitive without zu.
+g: Wo ___ dieses Handy hergestellt? | wird / werden / hat | Where is this phone made? | One thing → wird.
+g: Bitte ___ Sie das Gerät aus. | schalten / ausschalten / schaltet | Please switch off the device. | ausschalten: schalten ... aus.
+g: Das Video wurde oft ___. | geteilt / geteilen / teilen | The video was shared often. | Participle: geteilt.
+s: Mein Akku ist gleich leer. | My battery is almost empty. | My battery is about to die.
+s: Hier wird nicht geraucht. | No smoking here. | There is no smoking here.
+s: Ich muss mein Handy reparieren lassen. | I have to get my phone repaired. | I need to have my phone repaired.
+s: Die App wird gerade aktualisiert. | The app is being updated right now.
+s: Hast du mein Ladegerät gesehen? | Have you seen my charger?
+s: Wie macht man das an? | How do you switch this on? | How do you turn this on?
+s: Ich lade die Datei gerade herunter. | I'm downloading the file right now.
+s: Die Nachrichten werden um acht gesendet. | The news is broadcast at eight.
+s: Hast du das Passwort vergessen? | Did you forget the password? | Have you forgotten the password?
+s: Das Gerät funktioniert ohne Batterie. | The device works without a battery.
+e: Schicke mir eine Nachricht. | Schreib mir einfach! ; Schick mal rüber! | "schreiben" is enough, everyone understands WhatsApp.
+e: Mein Akku ist leer. | Akku leer! ; Mein Handy ist tot. | Works as an excuse for everything.
+k: You want a friend to send you the photos. | Schick mal rüber! / Gib die Fotos! / Fotos kommen! | Casual and friendly.
+r: Mitarbeiter im Handyladen | Your phone is broken | Describe the problem, ask about price and time
+
+== A2.13 | Charakter & Stil | eigenschaften | The man who ...
+card: Relative clauses
+h: der, die, das = who, which, that
+t: | der | das | die | plural
+t: subject | der | das | die | die
+t: object | den | das | die | die
+t: dative | dem | dem | der | **denen**
+p: Das ist der Mann, **der** nebenan **wohnt**. Das ist der Mann, **den** ich **kenne**.
+n: Two questions: 1. Which gender is the noun before the comma? 2. Is it subject, object or dative **inside** the clause?
+g: Das ist die Frau, ___ im Café arbeitet. | die / der / den | That's the woman who works in the café. | Frau + subject → die.
+g: Der Mann, ___ dort steht, ist mein Chef. | der / den / dem | The man standing there is my boss. | Mann + subject → der.
+g: Das ist der Film, ___ ich gesehen habe. | den / der / dem | That's the film I saw. | Film + object → den.
+g: Wo ist das Buch, ___ ich gekauft habe? | das / dass / den | Where is the book I bought? | Buch → das (one s!).
+g: Die Leute, ___ hier wohnen, sind nett. | die / denen / der | The people who live here are nice. | Plural subject → die.
+g: Der Freund, mit ___ ich reise, heißt Ali. | dem / den / der | The friend I travel with is called Ali. | mit + dative → dem.
+g: Das sind Kinder, ___ alles Spaß macht. | denen / die / den | These are children who enjoy everything. | Dative plural → denen.
+g: Ich suche eine Jacke, die mir ___. | passt / passen / passt es | I'm looking for a jacket that fits me. | Verb at the end.
+s: Das ist die Frau, die nebenan wohnt. | That is the woman who lives next door. | That's the woman who lives next door.
+s: Kennst du jemanden, der Arabisch spricht? | Do you know someone who speaks Arabic?
+s: Das ist der Mantel, den ich gesucht habe. | That is the coat I was looking for. | That's the coat I was looking for.
+s: Ich mag Menschen, die ehrlich sind. | I like people who are honest.
+s: Er ist zuverlässig und sehr geduldig. | He is reliable and very patient.
+s: Die Schuhe, die du trägst, sind schön. | The shoes you are wearing are nice.
+s: Sie ist nicht arrogant, sondern schüchtern. | She is not arrogant but shy. | She's not arrogant, just shy.
+s: Das Hemd, das ich anhabe, ist neu. | The shirt I'm wearing is new.
+s: Mein bester Freund ist ein bisschen verrückt. | My best friend is a little crazy. | My best friend is a bit crazy.
+s: Was für ein Typ ist er? | What kind of guy is he? | What sort of person is he?
+e: Er ist verrückt. | Der hat sie nicht mehr alle! ; Der spinnt. | Full version: nicht alle Tassen im Schrank haben, not all cups in the cupboard.
+e: Sie ist sehr klug. | Die hat's drauf. ; Die ist echt fit. | "es draufhaben" = to be really good at something.
+k: Your friend made a crazy suggestion. | Du spinnst! / Du bist Spinne. / Verrückt bist. | Said with a smile it's friendly.
+r: Freund | You talk about your perfect flatmate | Describe the person with relative clauses
+
+== A2.14 | Umwelt & Zukunft | umwelt2 | Plans, promises, the weather
+card: Future with werden, and um ... zu
+h: werden + infinitive
+o: Morgen | wird | es regnen.
+p: Germans usually just use the present: Morgen **fahre** ich nach Köln. **werden** is for forecasts, promises and guesses.
+h: um ... zu = in order to
+p: Ich lerne Deutsch, **um** in Berlin **zu** arbeiten. Same person in both parts. Different person → **damit**.
+h: zu + infinitive
+p: Es ist wichtig, Strom **zu sparen**. Separable: auf**zu**räumen, mit**zu**kommen.
+g: Morgen ___ es schneien. | wird / wirt / werden | Tomorrow it will snow. | es → wird.
+g: Ich fahre Rad, ___ die Umwelt zu schützen. | um / für / damit | I cycle to protect the environment. | Same person + zu → um.
+g: Es ist wichtig, Wasser ___ sparen. | zu / um / für | It's important to save water. | zu + infinitive.
+g: Ich habe keine Lust ___. | aufzuräumen / zu aufräumen / aufräumen zu | I don't feel like tidying up. | Separable: zu goes inside.
+g: Ich erkläre es, ___ du es verstehst. | damit / um / dass so | I'm explaining it so that you understand it. | Different person → damit.
+g: Wir ___ dir helfen, versprochen! | werden / wird / werdet | We will help you, promise! | wir → werden.
+g: Vergiss nicht, das Licht ___. | auszumachen / zu ausmachen / ausmachen | Don't forget to turn off the light. | aus-zu-machen.
+g: Du ___ das schaffen! | wirst / wird / werdest | You will manage it! | du → wirst.
+s: Morgen wird es wärmer. | Tomorrow it will get warmer. | It will be warmer tomorrow.
+s: Ich lerne Deutsch, um hier zu arbeiten. | I'm learning German in order to work here. | I'm learning German to work here.
+s: Es ist wichtig, die Umwelt zu schützen. | It is important to protect the environment. | It's important to protect the environment.
+s: Ich hoffe, dich bald zu sehen. | I hope to see you soon.
+s: Wir sollten weniger Plastik benutzen. | We should use less plastic.
+s: Vergiss nicht, das Licht auszumachen. | Don't forget to turn off the light. | Don't forget to switch off the light.
+s: In Zukunft möchte ich mehr reisen. | In future I'd like to travel more. | In the future I would like to travel more.
+s: Du wirst das schaffen! | You will manage it! | You'll make it!
+s: Hast du Zeit, mir zu helfen? | Do you have time to help me?
+s: Bald ist endlich wieder Sommer. | Soon it will finally be summer again.
+e: Das wird schon. | Wird schon! ; Wird schon schiefgehen! | The second one literally says "it'll surely go wrong" and means good luck.
+e: Du schaffst das. | Das packst du! ; Du rockst das! | "etwas packen" = to manage something.
+k: Your friend is nervous before a job interview. | Wird schon schiefgehen! / Es geht schief. / Du bist nervös. | Ironic good luck, typically German.
+r: Freundin | You talk about where you'll be in five years | Make plans, promises and give reasons with um ... zu

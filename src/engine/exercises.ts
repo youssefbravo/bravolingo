@@ -8,6 +8,8 @@ interface Base {
   /** stable key: same exercise from the same content → same key */
   key: string;
   lektion: string;
+  /** word-bank id: the answer counts for this word's memory */
+  word?: string;
 }
 
 /** Tap German ↔ English pairs. */
@@ -29,6 +31,8 @@ export interface ChoiceEx extends Base {
 export interface ListenPickEx extends Base {
   kind: "listenPick";
   audio: string;
+  /** meaning, shown with the result */
+  en?: string;
   options: string[];
   answer: string;
 }
@@ -60,6 +64,7 @@ export interface TilesEx extends Base {
 export interface TypeEx extends Base {
   kind: "type";
   prompt: string;
+  hint?: string;
   answer: string;
   accepted: string[];
 }
@@ -105,7 +110,45 @@ export interface EchtPickEx extends Base {
   note: string;
 }
 
+/** First meeting with a word. Not scored. The view looks it up in the bank. */
+export interface WordCardEx extends Base {
+  kind: "wordCard";
+  word: string;
+}
+
+/** der, die or das? */
+export interface ArticleEx extends Base {
+  kind: "article";
+  noun: string;
+  en: string;
+  answer: "der" | "die" | "das";
+  why: string;
+}
+
+/** Hear German, write it down. */
+export interface DictationEx extends Base {
+  kind: "dictation";
+  answer: string;
+  en: string;
+}
+
+/** Type the missing word. */
+export interface ClozeEx extends Base {
+  kind: "cloze";
+  text: string;
+  answer: string;
+  en: string;
+  hint: string;
+  /** first letter(s), shown in the box */
+  first: string;
+  full: string;
+}
+
 export type Exercise =
+  | WordCardEx
+  | ArticleEx
+  | DictationEx
+  | ClozeEx
   | MatchEx
   | ChoiceEx
   | ListenPickEx
@@ -122,8 +165,9 @@ export type Kind = Exercise["kind"];
 
 export const ALL_KINDS: Kind[] = [
   "match", "choice", "listenPick", "listenNumber", "tiles", "type",
-  "gap", "order", "speak", "echtCard", "echtPick"
+  "gap", "order", "speak", "echtCard", "echtPick",
+  "wordCard", "article", "dictation", "cloze"
 ];
 
 /** Exercises that are just shown, never wrong. */
-export const UNSCORED: Kind[] = ["echtCard"];
+export const UNSCORED: Kind[] = ["echtCard", "wordCard"];
