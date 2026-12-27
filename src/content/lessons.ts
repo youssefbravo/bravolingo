@@ -10,4 +10,4 @@ export const guides = raw as unknown as Record<string, Guide>;
 /** The recorded explanation of a step. */
 export const narrationKey = (unit: string, step: number) => `lesson ${unit} ${step}`;
 /** Example text without marks, arrows or notes, ready to be spoken. */
-export const spoken = (de: string) => de.replace(/\*/g, "").replace(/\s*[→+=]\s*/g, ", ").replace(/\.\.\./g, "").replace(/\s+/g, " ").trim();
+export const spoken = (de: string) => de.replace(/\*/g, "").replace(/\s*\(.*?\)/g, "").replace(/\s*[→+=]\s*/g, ", ").replace(/\.\.\./g, "").replace(/\s+/g, " ").trim();

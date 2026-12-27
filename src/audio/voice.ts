@@ -5,9 +5,12 @@
 const BASE = `${import.meta.env.BASE_URL}audio/`;
 const STORE = "bravolingo-audio";
 
+/** What is spoken: without hints like "(du)" and "= 2:30 Uhr" after the sentence. */
+export const speakable = (text: string) => text.replace(/\s=\s.*$/, "").replace(/\s\([^)]*\)(?=\s|$)/g, "").trim();
+
 /** 48-bit key of a text (two FNV-1a passes), same as scripts/voice/pack.mjs. */
 export function clipKey(text: string): string {
-  const s = text.normalize("NFC").replace(/\s+/g, " ").trim();
+  const s = speakable(text).normalize("NFC").replace(/\s+/g, " ").trim();
   let a = 2166136261, b = 5381;
   for (let i = 0; i < s.length; i++) {
     a = Math.imul(a ^ s.charCodeAt(i), 16777619);

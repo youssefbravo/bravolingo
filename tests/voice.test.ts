@@ -30,6 +30,8 @@ describe("recorded voice", () => {
       u.endsWith("index.json") ? new Response(JSON.stringify({ "u-l13.new00000": `${a} ${b}` })) : new Response(bundle({ [a]: "WEG", [b]: "KIRCHE" }))));
     await loadVoice();
     expect(hasClip(" der  Weg ")).toBe(true);
+    expect(clipKey("Das gehört ihr. (sie, she)")).toBe(clipKey("Das gehört ihr."));
+    expect(clipKey("Es ist halb drei. = 2:30 Uhr")).toBe(clipKey("Es ist halb drei."));
     expect(hasClip("das Schiff")).toBe(false);
     expect(await clip("das Schiff")).toBeNull();
     expect((await clip("die Kirche"))!.size).toBe(6);

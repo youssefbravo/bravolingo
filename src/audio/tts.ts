@@ -2,7 +2,7 @@
    (and English) falls back to the phone's own voice. */
 import { getKeys } from "../ai/keys";
 import { tryLive } from "../ai/liveVoice";
-import { clip } from "./voice";
+import { clip, speakable } from "./voice";
 
 export type SayLang = "de" | "en";
 const voices: Record<SayLang, SpeechSynthesisVoice | null> = { de: null, en: null };
@@ -117,6 +117,7 @@ export async function sayAsync(text: string, { lang = "de", slow = false, live =
   stopSpeech();
   const mine = turn;
   if (lang === "de") {
+    text = speakable(text);
     // Azure's free amount is big enough for everything, ElevenLabs' only for talks.
     const b = (await clip(text)) ?? (live || getKeys().voice === "azure" ? await tryLive(text) : null);
     if (mine !== turn) return;

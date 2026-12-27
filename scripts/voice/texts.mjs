@@ -6,7 +6,7 @@ import { createServer } from "vite";
 const vite = await createServer({ server: { middlewareMode: true, hmr: false, watch: null }, appType: "custom", logLevel: "error" });
 const { lektionen } = await vite.ssrLoadModule("/src/content/index.ts");
 const { guides, spoken } = await vite.ssrLoadModule("/src/content/lessons.ts");
-const { clipKey } = await vite.ssrLoadModule("/src/audio/voice.ts");
+const { clipKey, speakable } = await vite.ssrLoadModule("/src/audio/voice.ts");
 const { label } = await vite.ssrLoadModule("/src/engine/gender.ts");
 const bank = (l) => JSON.parse(readFileSync(`src/content/bank/${l}.json`, "utf8"));
 const themes = bank("themes");
@@ -15,7 +15,7 @@ const seen = new Map();
 const out = [];
 const add = (bundle, texts) => {
   for (const raw of texts) {
-    const text = raw.normalize("NFC").replace(/\s+/g, " ").trim();
+    const text = speakable(raw).normalize("NFC").replace(/\s+/g, " ").trim();
     if (!/\p{L}|\d/u.test(text) || text.includes("___")) continue;
     const key = clipKey(text);
     if (seen.has(key)) {
