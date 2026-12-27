@@ -16,8 +16,8 @@ export default defineConfig({
       manifest: {
         name: "Bravolingo",
         short_name: "Bravolingo",
-        description: "German A1 → B2, following Menschen. Grammar, speaking and real German.",
-        lang: "de",
+        description: "German A1 → B2, explained in English, with a talk partner.",
+        lang: "en",
         start_url: base,
         scope: base,
         display: "standalone",

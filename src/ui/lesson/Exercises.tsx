@@ -37,7 +37,7 @@ export const TITLES: Record<Exercise["kind"], string> = {
   gap: "Fill the gap",
   order: "Put the words in order",
   speak: "Say this sentence",
-  echtCard: "Echt Deutsch",
+  echtCard: "What Germans really say",
   echtPick: "Which fits best?",
   wordCard: "New word",
   article: "der, die or das?",
@@ -182,7 +182,7 @@ function Choice({ ex, value, setValue, result }: ExProps<ChoiceEx>) {
 /* ---------- listen → pick ---------- */
 
 function ListenPick({ ex, value, setValue, result }: ExProps<ListenPickEx>) {
-  useEffect(() => say(ex.audio), [ex]);
+  useEffect(() => { say(ex.audio); }, [ex]);
   return (
     <>
       <div className="prompt center"><Audio text={ex.audio} big /></div>
@@ -194,7 +194,7 @@ function ListenPick({ ex, value, setValue, result }: ExProps<ListenPickEx>) {
 /* ---------- listen → number ---------- */
 
 function ListenNumber({ ex, value, setValue, result }: ExProps<ListenNumberEx>) {
-  useEffect(() => say(String(ex.n)), [ex]);
+  useEffect(() => { say(String(ex.n)); }, [ex]);
   return (
     <>
       <div className="prompt center"><Audio text={String(ex.n)} big /></div>
@@ -330,7 +330,7 @@ function TypeDe({ ex, value, setValue, result }: ExProps<TypeEx>) {
   return (
     <>
       <div className="prompt column"><span className="prompt-sentence">{ex.prompt}</span>{ex.hint && <span className="hint">{ex.hint}</span>}</div>
-      <GermanInput value={value} setValue={setValue} result={result} placeholder="Auf Deutsch …" />
+      <GermanInput value={value} setValue={setValue} result={result} placeholder="Write it in German" />
     </>
   );
 }
@@ -447,11 +447,11 @@ function ArticlePick({ ex, value, result, onAuto, setValue }: ExProps<ArticleEx>
 }
 
 function Dictation({ ex, value, setValue, result }: ExProps<DictationEx>) {
-  useEffect(() => say(ex.answer), [ex]);
+  useEffect(() => { say(ex.answer); }, [ex]);
   return (
     <>
       <div className="prompt center"><Audio text={ex.answer} big /></div>
-      <GermanInput value={value} setValue={setValue} result={result} placeholder="Was hörst du?" />
+      <GermanInput value={value} setValue={setValue} result={result} placeholder="What do you hear?" />
     </>
   );
 }
@@ -482,12 +482,12 @@ export function EchtCardBox({ c }: { c: EchtCard }) {
   return (
     <div className="echt-card">
       <div className="echt-row book">
-        <span className="echt-label">Im Buch</span>
+        <span className="echt-label">In class</span>
         <Tap className="echt-phrase" text={c.book} />
         <Audio text={c.book} slow={false} />
       </div>
       <div className="echt-row real">
-        <span className="echt-label">Echt</span>
+        <span className="echt-label">For real</span>
         <div className="echt-list">
           {c.real.map((r) => (
             <div key={r} className="echt-item">

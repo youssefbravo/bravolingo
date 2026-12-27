@@ -41,11 +41,11 @@ export const unitDone = (p: Progress, l: Lektion) => STATIONS.filter((s) => p.do
 
 /** Choices for "where are you?" and the words that come before each. */
 export const STARTS: { id: string; title: string; desc: string }[] = [
-  { id: "L1", title: "From the start", desc: "Lektion 1, no German yet" },
-  { id: "L13", title: "I finished A1.1", desc: "Continue with Lektion 13" },
-  { id: "A2.1", title: "I finished A1", desc: "Continue with A2" },
-  { id: "B1.1", title: "I finished A2", desc: "Continue with B1" },
-  { id: "B2.1", title: "I finished B1", desc: "Continue with B2" }
+  { id: "L1", title: "Nothing yet", desc: "We start with hello" },
+  { id: "L13", title: "I finished A1.1", desc: "Half of the beginner level. You continue with lesson 13" },
+  { id: "A2.1", title: "I finished A1", desc: "You can manage simple everyday talks" },
+  { id: "B1.1", title: "I finished A2", desc: "You can talk about your life and your past" },
+  { id: "B2.1", title: "I finished B1", desc: "You can explain opinions and plans" }
 ];
 
 /** Words the learner has already met before this starting point. */

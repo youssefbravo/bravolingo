@@ -14,12 +14,12 @@ import { normalize, rng, sample, shuffle, tilesOf } from "./text";
 export type StationKind = "grammar" | "words" | "sentences" | "speak" | "echt" | "test";
 
 export const STATIONS: { kind: StationKind; name: string; desc: string }[] = [
-  { kind: "grammar", name: "Grammatik", desc: "Grammar card, gap-fills and word order" },
-  { kind: "words", name: "Wörter", desc: "New words: match, choose, listen" },
-  { kind: "sentences", name: "Sätze", desc: "Build, hear and type sentences" },
-  { kind: "speak", name: "Sprechen", desc: "Say the sentences out loud" },
-  { kind: "echt", name: "Echt Deutsch", desc: "What Germans really say" },
-  { kind: "test", name: "Lektionstest", desc: "12 mixed questions" }
+  { kind: "grammar", name: "The rule", desc: "Bravo explains it, then you try" },
+  { kind: "words", name: "New words", desc: "Hear, match and choose" },
+  { kind: "sentences", name: "Sentences", desc: "Build them and write them" },
+  { kind: "speak", name: "Say it", desc: "Speak the sentences out loud" },
+  { kind: "echt", name: "Real German", desc: "What people say on the street" },
+  { kind: "test", name: "Test", desc: "12 mixed questions" }
 ];
 
 export const stationId = (lektion: string, kind: StationKind) => `${lektion}-${kind}`;

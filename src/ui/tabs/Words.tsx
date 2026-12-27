@@ -1,6 +1,7 @@
 /* The word bank: rounds per level, themes, gender trainer, search. */
 import { useMemo, useState } from "react";
 import { levelSize, themesOf, TOTAL_WORDS, useBank, type BankLevel, type Word } from "../../content/bank";
+import { themeName } from "../../content/names";
 import { currentUnit } from "../../engine/course";
 import { label } from "../../engine/gender";
 import { currentRound, roundCounts, ROUNDS, wordStats, type Round } from "../../engine/words";
@@ -9,9 +10,9 @@ import { useProgress } from "../../state/store";
 import { De } from "../common/Bits";
 import { IconCheck, IconEar, IconSearch } from "../common/Icons";
 import { openWord } from "../common/Word";
-import { Pips } from "./Kurs";
+import { Pips } from "./Course";
 
-export interface WoerterProps {
+export interface WordsProps {
   onRound: (words: Word[], round: Round, title: string) => void;
   onGender: (words: Word[]) => void;
   onListen: (words: Word[], title: string) => void;
@@ -19,7 +20,7 @@ export interface WoerterProps {
 
 const LEVEL_IDS: BankLevel[] = ["a1", "a2", "b1", "b2"];
 
-export function Woerter({ onRound, onGender, onListen }: WoerterProps) {
+export function Words({ onRound, onGender, onListen }: WordsProps) {
   const p = useProgress();
   const { bank, error, retry } = useBank();
   const [level, setLevel] = useState<BankLevel>(() => currentUnit(p).level.slice(0, 2).toLowerCase() as BankLevel);
@@ -46,10 +47,10 @@ export function Woerter({ onRound, onGender, onListen }: WoerterProps) {
   }, [q, bank]);
 
   return (
-    <div className="tab-page woerter">
-      <h1>Wörter</h1>
+    <div className="tab-page">
+      <h1>Words</h1>
       <div className="big-stats">
-        <div><b>{stats.met}</b><span>met</span></div>
+        <div><b>{stats.met}</b><span>seen</span></div>
         <div><b>{stats.strong}</b><span>strong</span></div>
         <div><b>{stats.known}</b><span>memorized</span></div>
         <div className="of"><b>{TOTAL_WORDS.toLocaleString("en")}</b><span>in total</span></div>
@@ -72,6 +73,7 @@ export function Woerter({ onRound, onGender, onListen }: WoerterProps) {
             ))}
           </div>
 
+          <h2 className="section-title">Learn all {level.toUpperCase()} words in three rounds</h2>
           <section className="round-cards">
             {ROUNDS.map((r) => {
               const open = round === r.n;
@@ -79,7 +81,7 @@ export function Woerter({ onRound, onGender, onListen }: WoerterProps) {
               return (
                 <button
                   key={r.n} className={`round-card ${open ? "open" : ""} ${done ? "done" : ""}`} disabled={!open}
-                  onClick={() => onRound(words, r.n, `${level.toUpperCase()}, Runde ${r.n}`)}
+                  onClick={() => onRound(words, r.n, `${level.toUpperCase()} words: ${r.name.toLowerCase()}`)}
                 >
                   <span className="round-n">{done ? <IconCheck size={18} /> : r.n}</span>
                   <span className="round-text"><b>{r.name}</b><small>{r.desc}</small></span>
@@ -88,33 +90,35 @@ export function Woerter({ onRound, onGender, onListen }: WoerterProps) {
                 </button>
               );
             })}
-            <p className="small muted">Round 2 of a level opens when every word has been met. From then on you can tap “I memorized this” to take a word out.</p>
+            <p className="small muted">Every word comes three times. The next round opens when you have seen all words of this level. From round 2 you can tap “I memorized this” to skip a word.</p>
           </section>
 
           <div className="two">
-            <button className="btn btn-secondary" disabled={!bank} onClick={() => onGender(words)}>der / die / das</button>
-            <button className="btn btn-secondary with-icon" disabled={!bank} onClick={() => onListen(words.filter((w) => p.words[w.id]).concat(words.filter((w) => !p.words[w.id])).slice(0, 40), `${level.toUpperCase()} words`)}><IconEar size={20} /> Hands-free</button>
+            <button className="btn btn-secondary" disabled={!bank} onClick={() => onGender(words)}>Guess der, die, das</button>
+            <button className="btn btn-secondary with-icon" disabled={!bank} onClick={() => onListen(words.filter((w) => p.words[w.id]).concat(words.filter((w) => !p.words[w.id])).slice(0, 40), `${level.toUpperCase()} words`)}><IconEar size={20} /> Just listen</button>
           </div>
 
-          <h2 className="section-title">Themes</h2>
+          <h2 className="section-title">Or pick a topic</h2>
           <ul className="themes">
             {themesOf(level).map((t) => {
               const tw = words.filter((w) => w.theme === t.id);
               const c = roundCounts(tw, p.words);
               const r = bank ? currentRound(tw, p.words) : null;
               const isOpen = theme === t.id;
+              const name = themeName(t);
               return (
                 <li key={t.id} className={isOpen ? "open" : ""}>
                   <button className="theme-head" aria-expanded={isOpen} onClick={() => setTheme(isOpen ? null : t.id)}>
-                    <b>{t.title}</b>
-                    <Pips n={r === null && bank ? 3 : (r ?? 1) - 1} label={t.title} />
+                    <span className="topic-pic" aria-hidden="true">{name.pic}</span>
+                    <b>{name.en}</b>
+                    <Pips n={r === null && bank ? 3 : (r ?? 1) - 1} label={name.en} />
                     <small>{c[(r ?? 3) - 1]}/{t.n}</small>
                   </button>
                   {isOpen && bank && (
                     <div className="theme-body">
                       <div className="two">
-                        <button className="btn btn-primary" disabled={!r} onClick={() => r && onRound(tw, r, `${t.title}, Runde ${r}`)}>{r ? `Runde ${r} üben` : "All rounds done"}</button>
-                        <button className="btn btn-secondary with-icon" onClick={() => onListen(tw, t.title)}><IconEar size={20} /> Hands-free</button>
+                        <button className="btn btn-primary" disabled={!r} onClick={() => r && onRound(tw, r, `${name.en}: round ${r}`)}>{r ? `Start round ${r}` : "All rounds done"}</button>
+                        <button className="btn btn-secondary with-icon" onClick={() => onListen(tw, name.en)}><IconEar size={20} /> Just listen</button>
                       </div>
                       <WordList words={tw} />
                     </div>

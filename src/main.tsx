@@ -4,11 +4,14 @@ import { registerSW } from "virtual:pwa-register";
 import "@fontsource-variable/figtree";
 import "./styles/app.css";
 import App from "./ui/App";
+import { Oops } from "./ui/Oops";
 
 registerSW({ immediate: true });
 
 createRoot(document.getElementById("root")!).render(
   <StrictMode>
-    <App />
+    <Oops>
+      <App />
+    </Oops>
   </StrictMode>
 );

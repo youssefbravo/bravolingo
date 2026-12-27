@@ -2,21 +2,24 @@
    a big check button at the bottom, then the feedback bar. */
 import { useEffect, useRef, useState, type ReactNode } from "react";
 import { chime } from "../../audio/chime";
-import { say } from "../../audio/tts";
+import { say, stopSpeech } from "../../audio/tts";
 import { getBank } from "../../content/bank";
 import { grade, type Result } from "../../engine/check";
 import { UNSCORED, type Exercise } from "../../engine/exercises";
 import { label } from "../../engine/gender";
 import { canMark, type Round } from "../../engine/words";
 import { accuracy, answer, dropWord, isDone, progress, startSession, type SessionState } from "../../engine/session";
-import type { GrammarCard } from "../../content/types";
+import type { Guide } from "../../content/lessons";
+import { prefetch } from "../../audio/voice";
 import { clearMistake, commitWord, heartsNow, loseHeart, memorize, nextHeartIn, recordMistake, type FinishKind } from "../../state/game";
 import { getProgress, setProgress, useProgress, type Task } from "../../state/store";
-import { Bear, De, GrammarCardView } from "../common/Bits";
+import { Bear, De } from "../common/Bits";
 import { toast } from "../common/Toast";
 import { openWord, Tap } from "../common/Word";
 import { IconBolt, IconCheck, IconHeart, IconStreak, IconX } from "../common/Icons";
+import { AskButton } from "../talk/Ask";
 import { ExerciseView, titleFor } from "./Exercises";
+import { GuideView } from "./GuideView";
 
 export interface LessonSpec {
   title: string;
@@ -24,8 +27,8 @@ export interface LessonSpec {
   kind: FinishKind;
   stationId?: string;
   exercises: Exercise[];
-  /** grammar card shown before the first exercise */
-  intro?: GrammarCard;
+  /** guided grammar lesson shown before the first exercise */
+  guide?: { unit: string; guide: Guide; known: boolean };
   /** which part of the daily plan this counts for */
   task?: Task;
   /** word session: how results are written to memory */
@@ -52,7 +55,8 @@ export function LessonScreen({
   const [st, setSt] = useState<SessionState>(() => startSession(spec.exercises));
   const [value, setValue] = useState("");
   const [result, setResult] = useState<Result | null>(null);
-  const [intro, setIntro] = useState(!!spec.intro);
+  const [intro, setIntro] = useState(!!spec.guide);
+  const [guideAt, setGuideAt] = useState(0);
   const [end, setEnd] = useState<null | { xp: number; streak: number; acc: number; ms: number }>(null);
   const [combo, setCombo] = useState(0);
   const [report, setReport] = useState<{ id: string; ok: boolean }[]>([]);
@@ -66,6 +70,8 @@ export function LessonScreen({
   const heartsOn = p.settings.heartsOn && (spec.kind === "station" || spec.kind === "test");
   const hearts = heartsNow(p);
   const [outOfHearts, setOutOfHearts] = useState(() => heartsOn && hearts <= 0);
+
+  useEffect(() => void prefetch(spec.exercises.map((e) => pairOf(e)?.[0] ?? "").filter(Boolean)), [spec]);
 
   function wrongTap() {
     extraMistakes.current++;
@@ -159,14 +165,11 @@ export function LessonScreen({
     setOutOfHearts(false);
   }} />;
 
-  if (intro && spec.intro) {
+  if (intro && spec.guide) {
     return (
       <div className="lesson">
-        <LessonTop onClose={onClose} value={0} hearts={heartsOn ? hearts : null} />
-        <main className="lesson-body"><GrammarCardView card={spec.intro} color={spec.color} /></main>
-        <footer className="lesson-foot">
-          <button className="btn btn-primary btn-big" onClick={() => setIntro(false)}>Los geht's</button>
-        </footer>
+        <LessonTop onClose={onClose} value={guideAt} hearts={null} />
+        <GuideView {...spec.guide} onProgress={setGuideAt} onDone={() => { stopSpeech(); setIntro(false); }} />
       </div>
     );
   }
@@ -190,7 +193,7 @@ export function LessonScreen({
         />
       </main>
       {result && !isCard ? (
-        <Feedback ex={ex} result={result} combo={combo} mark={mark} onNext={() => next()} />
+        <Feedback ex={ex} given={value} result={result} combo={combo} mark={mark} onNext={() => next()} />
       ) : (
         <footer className="lesson-foot">
           {mark}
@@ -198,13 +201,13 @@ export function LessonScreen({
             <button className="btn btn-ghost" onClick={() => next(true)}>Can't speak now</button>
           )}
           {isCard ? (
-            <button className="btn btn-primary btn-big" onClick={() => next()}>{ex.kind === "wordCard" ? "Weiter" : "Verstanden"}</button>
+            <button className="btn btn-primary btn-big" onClick={() => next()}>{ex.kind === "wordCard" ? "Next" : "Got it"}</button>
           ) : isMatch ? (
             <p className="hint center">Match all five pairs</p>
           ) : ex.kind === "article" ? (
             <p className="hint center">Tap the right article</p>
           ) : (
-            <button className="btn btn-primary btn-big" disabled={!value.trim()} onClick={() => check()}>Prüfen</button>
+            <button className="btn btn-primary btn-big" disabled={!value.trim()} onClick={() => check()}>Check</button>
           )}
         </footer>
       )}
@@ -247,16 +250,16 @@ export function pairOf(ex: Exercise): [de: string, en: string] | null {
   }
 }
 
-const PRAISE = ["Richtig!", "Richtig!", "Genau!", "Super!", "Klasse!", "Stark!", "Sehr gut!"];
+const PRAISE = ["Correct!", "Correct!", "Exactly!", "Super!", "Great!", "Strong!", "Amazing!"];
 
-function Feedback({ ex, result, combo, mark, onNext }: { ex: Exercise; result: Result; combo: number; mark: ReactNode; onNext: () => void }) {
+function Feedback({ ex, given, result, combo, mark, onNext }: { ex: Exercise; given: string; result: Result; combo: number; mark: ReactNode; onNext: () => void }) {
   const ok = result.ok;
   const pair = pairOf(ex);
-  let headline = ok ? PRAISE[Math.min(combo, PRAISE.length - 1)] : "Nicht ganz.";
-  if (ok && result.verdict === "umlaut") headline = "Richtig, but watch the umlauts!";
-  if (ok && result.verdict === "typo") headline = "Richtig, but you have a typo.";
+  let headline = ok ? PRAISE[Math.min(combo, PRAISE.length - 1)] : "Not quite.";
+  if (ok && result.verdict === "umlaut") headline = "Correct, but watch the dots (ä ö ü)!";
+  if (ok && result.verdict === "typo") headline = "Correct, but you have a typo.";
   if (ex.kind === "speak" && result.score !== undefined) {
-    headline = ok ? `Sehr gut! ${Math.round(result.score * 100)} % of the words` : `${Math.round(result.score * 100)} % of the words. Try it again later.`;
+    headline = ok ? `Very good! ${Math.round(result.score * 100)} % of the words` : `${Math.round(result.score * 100)} % of the words. Try it again later.`;
   }
   const other = ok && ex.kind === "type" && result.correct !== ex.answer;
   const showWhy = result.why && ex.kind !== "dictation" && (!ok || ["echtPick", "article", "cloze", "gap"].includes(ex.kind));
@@ -278,7 +281,8 @@ function Feedback({ ex, result, combo, mark, onNext }: { ex: Exercise; result: R
         {showWhy && <p className="feedback-why">{result.why}</p>}
       </div>
       {mark}
-      <button className={`btn btn-big ${ok ? "btn-ok" : "btn-bad"}`} onClick={onNext} autoFocus>Weiter</button>
+      {!ok && pair && <AskButton label="Why?" about={`An exercise ("${titleFor(ex)}"). Correct German: "${pair[0]}" (${pair[1]}). The learner answered: "${given}".${result.why ? ` Hint shown: ${result.why}` : ""}`} />}
+      <button className={`btn btn-big ${ok ? "btn-ok" : "btn-bad"}`} onClick={onNext} autoFocus>Continue</button>
     </footer>
   );
 }
@@ -298,7 +302,7 @@ function EndScreen({ title, xp, streak, acc, ms, perfect, report, again, onDone 
       {perfect && <div className="confetti" aria-hidden="true">{Array.from({ length: 24 }, (_, i) => <i key={i} style={{ ["--i" as string]: i }} />)}</div>}
       <main className="end-body">
         <Bear size={120} mood="wow" />
-        <h1>{perfect ? "Perfekt!" : "Geschafft!"}</h1>
+        <h1>{perfect ? "Perfect!" : "Done!"}</h1>
         <p className="end-sub">{title}</p>
         <div className="stats">
           <div className="stat xp"><IconBolt size={20} /><b>+{xp}</b><span>XP</span></div>
@@ -323,7 +327,7 @@ function EndScreen({ title, xp, streak, acc, ms, perfect, report, again, onDone 
       </main>
       <footer className="lesson-foot">
         {again && <button className="btn btn-ghost" onClick={again.go}>{again.label}</button>}
-        <button className="btn btn-primary btn-big" onClick={onDone} autoFocus>Weiter</button>
+        <button className="btn btn-primary btn-big" onClick={onDone} autoFocus>Continue</button>
       </footer>
     </div>
   );
@@ -336,8 +340,8 @@ function NoHearts({ onClose, onGoOn }: { onClose: () => void; onGoOn: () => void
     <div className="lesson end">
       <main className="end-body">
         <Bear size={110} mood="sad" />
-        <h1>Keine Herzen mehr</h1>
-        <p className="end-sub">Next heart in {Math.ceil(ms / 60000)} min. Finish a "Fehler üben" round to earn one now, or switch hearts off and keep learning. You can switch them back on in Settings.</p>
+        <h1>No hearts left</h1>
+        <p className="end-sub">Next heart in {Math.ceil(ms / 60000)} min. Finish a “Fix mistakes” round to earn one now, or switch hearts off and keep learning. You can switch them back on in Settings.</p>
       </main>
       <footer className="lesson-foot">
         <button className="btn btn-ghost" onClick={onClose}>Stop here</button>

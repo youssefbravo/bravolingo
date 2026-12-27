@@ -1,8 +1,10 @@
 import { useRef, useState } from "react";
-import { say, voiceName } from "../../audio/tts";
+import { say } from "../../audio/tts";
+import { clipCount } from "../../audio/voice";
 import { exportJson, importJson, resetProgress, setProgress, useProgress, type Settings as S } from "../../state/store";
 import { STARTS } from "../../engine/course";
 import { IconBack } from "../common/Icons";
+import { CoachSettings } from "./CoachSettings";
 
 export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id: string) => void }) {
   const p = useProgress();
@@ -36,6 +38,8 @@ export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id
         <h1>Settings</h1>
       </header>
 
+      <CoachSettings />
+
       <section className="set-group">
         <h2>Daily goal</h2>
         <div className="seg">
@@ -48,9 +52,9 @@ export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id
       <section className="set-group">
         <h2>Where you are in the course</h2>
         <select className="select" value={p.settings.startAt ?? "L1"} onChange={(e) => onPlace(e.target.value)} aria-label="Starting point">
-          {STARTS.map((s) => <option key={s.id} value={s.id}>{s.title}: {s.desc}</option>)}
+          {STARTS.map((s) => <option key={s.id} value={s.id}>{s.title}</option>)}
         </select>
-        <p className="small">Moving ahead marks earlier words as met. They come back for review, a few each day.</p>
+        <p className="small">Moving ahead marks earlier words as seen. They come back for review, a few each day.</p>
       </section>
 
       <section className="set-group">
@@ -68,11 +72,11 @@ export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id
           <input type="checkbox" role="switch" checked={p.settings.sounds} onChange={(e) => set({ sounds: e.target.checked })} />
         </label>
         <label className="switch-row">
-          <span><b>Hearts</b><small>Course stations only. Lose one per mistake, +1 every 30 min</small></span>
+          <span><b>Hearts</b><small>Course lessons only. Lose one per mistake, +1 every 30 min</small></span>
           <input type="checkbox" role="switch" checked={p.settings.heartsOn} onChange={(e) => set({ heartsOn: e.target.checked })} />
         </label>
         <label className="switch-row">
-          <span><b>Unlock all stations</b><small>Jump ahead to what your class is doing</small></span>
+          <span><b>Open every lesson</b><small>Jump ahead to what your class is doing</small></span>
           <input type="checkbox" role="switch" checked={p.settings.unlockAll} onChange={(e) => set({ unlockAll: e.target.checked })} />
         </label>
       </section>
@@ -89,15 +93,14 @@ export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id
       </section>
 
       <section className="set-group">
-        <h2>Voice</h2>
-        <p className="small">{voiceName()}</p>
-        <button className="btn btn-secondary" onClick={() => say("Hallo! Ich heiße Bravo. Wie geht's?")}>Test voice</button>
-        <p className="small">Better voices on iPhone: Settings → Accessibility → Spoken Content → Voices → German → download “Anna (Enhanced)”.</p>
+        <h2>German voice in lessons</h2>
+        <p className="small">{clipCount() ? `${clipCount().toLocaleString("en")} natural recordings. Anything not recorded yet is read by your phone.` : "The recordings aren't loaded, so your phone reads for now."}</p>
+        <button className="btn btn-secondary" onClick={() => say("Wie heißt du?")}>Test voice</button>
       </section>
 
       <section className="set-group">
         <h2>Backup</h2>
-        <p className="small">Progress lives only on this phone. Export now and then.</p>
+        <p className="small">Progress lives only on this phone. Export now and then. Your keys are not in the backup.</p>
         <div className="row">
           <button className="btn btn-secondary" onClick={download}>Export</button>
           <button className="btn btn-secondary" onClick={() => file.current?.click()}>Import</button>
@@ -123,7 +126,7 @@ export function Settings({ onBack, onPlace }: { onBack: () => void; onPlace: (id
       <section className="set-group credits">
         <h2>Credits</h2>
         <p className="small">A1 follows the topic order of <i>Menschen</i>. Lessons are original and not from the book or its publisher.</p>
-        <p className="small">Most word examples: <a href="https://tatoeba.org" target="_blank" rel="noreferrer">Tatoeba</a> contributors via <a href="https://www.manythings.org/anki/" target="_blank" rel="noreferrer">manythings.org</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noreferrer">CC BY 2.0</a>). Word order by frequency: <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noreferrer">FrequencyWords</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>).</p>
+        <p className="small">Most word examples: <a href="https://tatoeba.org" target="_blank" rel="noreferrer">Tatoeba</a> contributors via <a href="https://www.manythings.org/anki/" target="_blank" rel="noreferrer">manythings.org</a> (<a href="https://creativecommons.org/licenses/by/2.0/" target="_blank" rel="noreferrer">CC BY 2.0</a>). Word order by frequency: <a href="https://github.com/hermitdave/FrequencyWords" target="_blank" rel="noreferrer">FrequencyWords</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noreferrer">CC BY-SA 4.0</a>). The recorded German voice is AI-generated with Chatterbox.</p>
       </section>
     </div>
   );

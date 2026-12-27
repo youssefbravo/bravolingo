@@ -3,7 +3,7 @@
    Recall: English, pause to say it, German twice.
    Echo: German, pause to repeat, German. */
 import { useEffect, useRef, useState } from "react";
-import { sayAsync, stopSpeech, ttsAvailable } from "../../audio/tts";
+import { sayAsync, stopSpeech } from "../../audio/tts";
 import { Tap } from "../common/Word";
 import { IconPause, IconPlay, IconSkip, IconX } from "../common/Icons";
 
@@ -98,8 +98,7 @@ export function Player({ title, items, start = "learn", onClose, onDone }: { tit
           <span className="player-en">{show && (mode !== "learn" || phase !== "you") ? it.en : it.en.replace(/\S/g, "·")}</span>
           {it.ex && mode === "learn" && <p className="player-ex"><Tap text={it.ex[0]} /><small>{it.ex[1]}</small></p>}
         </div>
-        <p className={`player-you ${on && phase === "you" ? "on" : ""}`}>{on && phase === "you" ? "Jetzt du!" : " "}</p>
-        {!ttsAvailable() && <p className="hint err">This browser has no voice output.</p>}
+        <p className={`player-you ${on && phase === "you" ? "on" : ""}`}>{on && phase === "you" ? "Your turn!" : " "}</p>
       </main>
       <footer className="lesson-foot player-foot">
         <div className="seg">

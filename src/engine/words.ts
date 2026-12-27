@@ -22,10 +22,10 @@ export type WordStates = Record<string, WordState>;
 export const INTERVALS = [0, 1, 3, 7, 14, 30, 60, 120, 240];
 export const KNOWN_CHECK_DAYS = 30;
 
-export const ROUNDS: { n: Round; name: string; en: string; desc: string }[] = [
-  { n: 1, name: "Kennenlernen", en: "Meet", desc: "See it, hear it, recognise it" },
-  { n: 2, name: "Erinnern", en: "Recall", desc: "Write it from memory" },
-  { n: 3, name: "Benutzen", en: "Use", desc: "Say it and put it in a sentence" }
+export const ROUNDS: { n: Round; name: string; desc: string }[] = [
+  { n: 1, name: "Meet them", desc: "See it, hear it, recognise it" },
+  { n: 2, name: "Remember them", desc: "Write it from memory" },
+  { n: 3, name: "Use them", desc: "Say it and put it in a sentence" }
 ];
 
 const pad = (n: number) => String(n).padStart(2, "0");

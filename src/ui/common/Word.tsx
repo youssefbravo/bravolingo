@@ -2,6 +2,7 @@
    word view used by the cards, the sheet and the word list. */
 import { Fragment, useEffect, useState, useSyncExternalStore } from "react";
 import { say } from "../../audio/tts";
+import { hasClip } from "../../audio/voice";
 import { getBank, loadBank, lookup, type Bank, type Hit, type Word } from "../../content/bank";
 import { article, genderTip, label, verbForms } from "../../engine/gender";
 import { canMark, dayNumber } from "../../engine/words";
@@ -22,6 +23,14 @@ export function openWord(o: Open) {
 }
 const useOpen = () => useSyncExternalStore((f) => (subs.add(f), () => subs.delete(f)), () => open, () => open);
 
+/** A tapped word: its own recording, else the recorded dictionary form. */
+function sayToken(token: string, sentence: string) {
+  const t = token.replace(/[^\p{L}-]/gu, "");
+  const bank = getBank();
+  const w = !hasClip(t) && bank ? lookup(bank, token, sentence).words[0] : undefined;
+  say(w && hasClip(label(w)) ? label(w) : t);
+}
+
 /** German text where every word can be tapped. */
 export function Tap({ text, className = "" }: { text: string; className?: string }) {
   return (
@@ -32,7 +41,7 @@ export function Tap({ text, className = "" }: { text: string; className?: string
             key={i} type="button" className="tapw"
             onClick={(e) => {
               e.stopPropagation();
-              say(t.replace(/[^\p{L}-]/gu, ""));
+              sayToken(t, text);
               openWord({ token: t, sentence: text });
             }}
           >

@@ -1,6 +1,9 @@
 import { beforeAll, beforeEach, describe, expect, it } from "vitest";
 import { fireEvent, render, screen } from "@testing-library/react";
 import { lektionen } from "../src/content";
+import { unitName } from "../src/content/names";
+import { guides } from "../src/content/lessons";
+import { GuideView } from "../src/ui/lesson/GuideView";
 import { ALL_KINDS, type Exercise } from "../src/engine/exercises";
 import { buildEchtDrill, buildSpeakDrill, buildStation, STATIONS } from "../src/engine/session";
 import { ExerciseView } from "../src/ui/lesson/Exercises";
@@ -55,10 +58,10 @@ describe("lesson flow", () => {
       />
     );
     fireEvent.click(screen.getByRole("radio", { name: new RegExp(`^\\d${gap.answer}$`) }));
-    fireEvent.click(screen.getByText("Prüfen"));
-    expect(screen.getByText("Richtig!")).toBeTruthy();
-    fireEvent.click(screen.getByText("Weiter"));
-    expect(screen.getByText("Perfekt!")).toBeTruthy();
+    fireEvent.click(screen.getByText("Check"));
+    expect(screen.getByText("Correct!")).toBeTruthy();
+    fireEvent.click(screen.getByText("Continue"));
+    expect(screen.getByText("Perfect!")).toBeTruthy();
     expect(screen.getByText("+15")).toBeTruthy();
   });
 
@@ -70,12 +73,32 @@ describe("lesson flow", () => {
       <LessonScreen spec={{ title: "Test", kind: "practice", exercises: [gap] }} onClose={() => {}} onFinish={() => ({ xp: 10, streak: 1 })} />
     );
     fireEvent.click(screen.getByRole("radio", { name: new RegExp(`^\\d${wrong}$`) }));
-    fireEvent.click(screen.getByText("Prüfen"));
-    expect(screen.getByText("Nicht ganz.")).toBeTruthy();
+    fireEvent.click(screen.getByText("Check"));
+    expect(screen.getByText("Not quite.")).toBeTruthy();
     expect(screen.getByText(gap.why)).toBeTruthy();
-    fireEvent.click(screen.getByText("Weiter"));
+    fireEvent.click(screen.getByText("Continue"));
     // same question again
     expect(screen.getByText("Fill the gap")).toBeTruthy();
+  });
+});
+
+describe("guided grammar", () => {
+  it("every lesson can be walked from the first idea to the rules", () => {
+    for (const [unit, guide] of Object.entries(guides)) {
+      let done = false;
+      const { unmount } = render(<GuideView unit={unit} guide={guide} onProgress={() => {}} onDone={() => (done = true)} />);
+      for (const s of guide.steps) {
+        expect(screen.getByRole("heading").textContent).toBe(s.h);
+        fireEvent.click(screen.getByText("Got it"));
+        fireEvent.click(screen.getAllByRole("radio").find((r) => r.textContent!.slice(1) === s.q.options[0])!);
+        expect(screen.getByText("Right!")).toBeTruthy();
+        fireEvent.click(screen.getByText("Continue"));
+      }
+      for (const b of screen.getAllByRole("listitem")) fireEvent.click(b.querySelector("button")!);
+      fireEvent.click(screen.getByText(/Let's practise/));
+      expect(done, unit).toBe(true);
+      unmount();
+    }
   });
 });
 
@@ -96,7 +119,7 @@ describe("word session", () => {
     render(<LessonScreen spec={{ title: "Review", kind: "words", exercises: s2.exercises, words: s2 }} onClose={() => {}} onFinish={() => ({ xp: 10, streak: 1 })} />);
     fireEvent.click(screen.getByText(/I memorized this/));
     expect(getProgress().words.Tisch[4]).toBe(1);
-    expect(screen.getByText("Perfekt!")).toBeTruthy();
+    expect(screen.getByText("Perfect!")).toBeTruthy();
   });
 });
 
@@ -106,19 +129,19 @@ describe("app shell", () => {
   it("asks where you are, then shows the plan and all tabs", async () => {
     render(<App />);
     fireEvent.click(screen.getByText("I finished A1.1"));
-    expect(await screen.findByText("Wiederholen")).toBeTruthy();
+    expect(await screen.findByText("Your plan today")).toBeTruthy();
     expect(getProgress().settings.startAt).toBe("L13");
     expect(Object.keys(getProgress().words).length).toBeGreaterThan(500);
     const tabs = screen.getByRole("navigation").querySelectorAll("button");
     expect(tabs.length).toBe(5);
     fireEvent.click(tabs[1]);
-    expect(screen.getByText("Wege in der Stadt")).toBeTruthy();
+    expect(screen.getByText(unitName(lektionen[12]).en)).toBeTruthy();
     fireEvent.click(tabs[2]);
-    expect(screen.getByRole("heading", { name: "Wörter" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Words" })).toBeTruthy();
     fireEvent.click(tabs[3]);
-    expect(screen.getByRole("heading", { name: "Sprechen" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Talk" })).toBeTruthy();
     fireEvent.click(tabs[4]);
-    expect(screen.getByRole("heading", { name: "Grammatik" })).toBeTruthy();
+    expect(screen.getByRole("heading", { name: "Grammar" })).toBeTruthy();
     fireEvent.click(screen.getByLabelText("Settings"));
     expect(screen.getByRole("heading", { name: "Settings" })).toBeTruthy();
   });

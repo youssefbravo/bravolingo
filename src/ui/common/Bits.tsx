@@ -1,7 +1,7 @@
 /* Shared little components: mascot, article-colored German, audio buttons,
    progress ring, line badge, grammar card. */
 import { Fragment, type ReactNode } from "react";
-import { say } from "../../audio/tts";
+import { sayAsync } from "../../audio/tts";
 import { genderOf } from "../../engine/articles";
 import type { GrammarCard } from "../../content/types";
 import { IconSlow, IconSpeaker } from "./Icons";
@@ -46,14 +46,14 @@ export function De({ text, en, className = "" }: { text: string; en?: string; cl
   );
 }
 
-export function Audio({ text, big = false, slow = true }: { text: string; big?: boolean; slow?: boolean }) {
+export function Audio({ text, big = false, slow = true, live = false }: { text: string; big?: boolean; slow?: boolean; live?: boolean }) {
   return (
     <span className={`audio ${big ? "audio-big" : ""}`}>
-      <button type="button" className="audio-btn" onClick={() => say(text)} aria-label="Play">
+      <button type="button" className="audio-btn" onClick={() => void sayAsync(text, { live })} aria-label="Play">
         <IconSpeaker size={big ? 34 : 20} />
       </button>
       {slow && (
-        <button type="button" className="audio-btn audio-slow" onClick={() => say(text, true)} aria-label="Play slowly">
+        <button type="button" className="audio-btn audio-slow" onClick={() => void sayAsync(text, { slow: true, live })} aria-label="Play slowly">
           <IconSlow size={big ? 26 : 18} />
         </button>
       )}
@@ -76,14 +76,6 @@ export function Ring({ value, size = 40, stroke = 5, children }: { value: number
         />
       </svg>
       <span className="ring-label">{children}</span>
-    </span>
-  );
-}
-
-export function LineBadge({ line, color, small = false }: { line: string; color: string; small?: boolean }) {
-  return (
-    <span className={`line-badge ${small ? "small" : ""}`} style={{ background: color }}>
-      {line}
     </span>
   );
 }
@@ -116,9 +108,9 @@ function Cell({ text }: { text: string }) {
   return !text.includes("**") && genderOf(text) ? <De text={text} /> : <Rich text={text} />;
 }
 
-export function GrammarCardView({ card, color }: { card: GrammarCard; color?: string }) {
+export function GrammarCardView({ card }: { card: GrammarCard }) {
   return (
-    <div className="gcard" style={color ? { ["--line" as string]: color } : undefined}>
+    <div className="gcard">
       <h2 className="gcard-title">{card.title}</h2>
       {card.parts.map((part, i) => (
         <section key={i} className="gpart">

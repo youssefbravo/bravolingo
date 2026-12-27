@@ -44,6 +44,8 @@ export interface Progress {
   plan: { date: string; done: Partial<Record<Task, number>> };
   /** last active days (YYYY-MM-DD), newest last, for the week strip */
   days: string[];
+  /** best verdict of each talk topic */
+  talks: Record<string, { verdict: "great" | "good" | "again"; times: number; last: string }>;
   /** station id where the train was last drawn (for the move animation) */
   train: string | null;
   settings: Settings;
@@ -61,6 +63,7 @@ export function fresh(now = Date.now()): Progress {
     words: {},
     plan: { date: "", done: {} },
     days: [],
+    talks: {},
     train: null,
     settings: { goal: 20, heartsOn: true, unlockAll: false, theme: "system", startAt: null, perSession: 8, sounds: true }
   };
@@ -86,6 +89,7 @@ export function migrate(raw: unknown): Progress {
     words: r.words && typeof r.words === "object" ? r.words : {},
     plan: { ...base.plan, ...r.plan },
     days: Array.isArray(r.days) ? r.days : r.streak?.last ? [r.streak.last] : [],
+    talks: r.talks && typeof r.talks === "object" ? r.talks : {},
     settings: { ...base.settings, ...r.settings }
   };
 }

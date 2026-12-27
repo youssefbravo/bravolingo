@@ -1,0 +1,81 @@
+/* The recorded German voice. Recordings are grouped in small bundles
+   (public/audio/*.bin: length, index as JSON, then the mp3s). index.json says
+   which bundle holds a text. A bundle is stored on the phone once it's used. */
+const BASE = `${import.meta.env.BASE_URL}audio/`;
+const STORE = "bravolingo-audio";
+
+/** 48-bit key of a text (two FNV-1a passes), same as scripts/voice/pack.mjs. */
+export function clipKey(text: string): string {
+  const s = text.normalize("NFC").replace(/\s+/g, " ").trim();
+  let a = 2166136261, b = 5381;
+  for (let i = 0; i < s.length; i++) {
+    a = Math.imul(a ^ s.charCodeAt(i), 16777619);
+    b = Math.imul(b, 33) ^ s.charCodeAt(i);
+  }
+  return (a >>> 0).toString(36) + "." + ((b >>> 0) & 0xffff).toString(36);
+}
+
+let where: Map<string, string> | null = null;
+let loading: Promise<void> | null = null;
+const bundles = new Map<string, Promise<Map<string, Blob>>>();
+
+export function loadVoice(): Promise<void> {
+  return (loading ??= fetch(`${BASE}index.json`)
+    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+    .then((j: Record<string, string>) => {
+      where = new Map();
+      for (const [name, keys] of Object.entries(j)) for (const k of keys.split(" ")) if (!where.has(k)) where.set(k, name);
+    })
+    .catch(() => {
+      loading = null; // offline or not there yet: the phone's voice takes over
+    }));
+}
+
+async function bytes(name: string): Promise<ArrayBuffer> {
+  const url = `${BASE}${name}.bin`;
+  const cache = "caches" in globalThis ? await caches.open(STORE).catch(() => null) : null;
+  const hit = await cache?.match(url);
+  if (hit) return hit.arrayBuffer();
+  const r = await fetch(url);
+  if (!r.ok) throw new Error(String(r.status));
+  await cache?.put(url, r.clone()).catch(() => {});
+  return r.arrayBuffer();
+}
+
+function bundle(name: string): Promise<Map<string, Blob>> {
+  let b = bundles.get(name);
+  if (!b) {
+    b = bytes(name).then((buf) => {
+      const n = new DataView(buf).getUint32(0, true);
+      const idx = JSON.parse(new TextDecoder().decode(new Uint8Array(buf, 4, n))) as Record<string, [number, number]>;
+      const at = 4 + n;
+      return new Map(Object.entries(idx).map(([k, [o, l]]) => [k, new Blob([buf.slice(at + o, at + o + l)], { type: "audio/mpeg" })]));
+    });
+    bundles.set(name, b);
+    b.catch(() => bundles.delete(name));
+    if (bundles.size > 24) bundles.delete(bundles.keys().next().value!);
+  }
+  return b;
+}
+
+export const hasClip = (text: string) => !!where?.has(clipKey(text));
+export const clipCount = () => where?.size ?? 0;
+
+export async function clip(text: string): Promise<Blob | null> {
+  if (!where) await loadVoice();
+  const k = clipKey(text);
+  const name = where?.get(k);
+  if (!name) return null;
+  try {
+    return (await bundle(name)).get(k) ?? null;
+  } catch {
+    return null;
+  }
+}
+
+/** Fetch what a lesson will need, so the first tap answers at once. */
+export async function prefetch(texts: string[]) {
+  if (!where) await loadVoice();
+  const names = new Set(texts.map((t) => where?.get(clipKey(t))).filter((n): n is string => !!n));
+  await Promise.allSettled([...names].slice(0, 20).map(bundle));
+}

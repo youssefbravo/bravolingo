@@ -87,10 +87,10 @@ export function clearMistake(p: Progress, key: string): Progress {
 
 /* ---------- finishing ---------- */
 
-export type FinishKind = "station" | "test" | "practice" | "drill" | "words";
+export type FinishKind = "station" | "test" | "practice" | "drill" | "words" | "talk";
 
 export function xpFor(kind: FinishKind, perfect: boolean): number {
-  if (kind === "test") return XP.test;
+  if (kind === "test" || kind === "talk") return XP.test;
   if (kind === "practice") return XP.practice;
   if (kind === "drill") return perfect ? XP.station : XP.station / 2;
   return XP.station + (perfect ? XP.perfectBonus : 0);
