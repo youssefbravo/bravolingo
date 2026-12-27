@@ -37,14 +37,15 @@ class Ear:
         n="openai/whisper-large-v3-turbo"
         s.p=WhisperProcessor.from_pretrained(n); s.m=WhisperForConditionalGeneration.from_pretrained(n,dtype=torch.float16).to("cuda").eval()
         g=s.m.generation_config; s.langs=g.lang_to_id
-    def hear(s,wavs,lang="de"):
+    def hear(s,wavs,lang="de",limit=60):
         """[(text, end second of last word, P(German))] for 24 kHz clips"""
         x=[librosa.resample(w,orig_sr=24000,target_sr=16000) for w in wavs]
         f=s.p.feature_extractor(x,sampling_rate=16000,return_tensors="pt").input_features.to("cuda",torch.float16)
         with torch.inference_mode():
-            lo=s.m(f,decoder_input_ids=torch.full((len(x),1),50258,device="cuda")).logits[:,-1]
+            enc=s.m.model.encoder(f)   # used twice: which language, and what was said
+            lo=s.m(encoder_outputs=enc,decoder_input_ids=torch.full((len(x),1),50258,device="cuda")).logits[:,-1]
             ids=list(s.langs.values()); pr=lo[:,ids].float().softmax(-1); pd=pr[:,list(s.langs).index("<|de|>")].tolist()
-            o=s.m.generate(f,language=lang,task="transcribe",return_timestamps=False,max_new_tokens=60)
+            o=s.m.generate(encoder_outputs=enc,language=lang,task="transcribe",return_timestamps=False,max_new_tokens=limit)
         return [(t.strip(),p) for t,p in zip(s.p.batch_decode(o,skip_special_tokens=True),pd)]
 def norm(t):
     t=unicodedata.normalize("NFC",t).lower().replace("ß","ss")

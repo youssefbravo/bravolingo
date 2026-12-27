@@ -17,7 +17,10 @@ def num(n,end=True):
     if n<1000: return E1[n//100]+"hundert"+(num(n%100) if n%100 else "")
     if n<1000000: return num(n//1000,False)+"tausend"+(num(n%1000) if n%1000 else "")
     return str(n)
+def ordinal(n):
+    return {1:"erst",3:"dritt",7:"siebt",8:"acht"}.get(n) or num(n)+("t" if n<20 else "st")
 def words(t):
+    t=re.sub(r"\b(\d{1,2})\. ?(?=[A-ZÄÖÜ][a-zäöü])",lambda m:ordinal(int(m[1]))+"en ",t)   # "am 20. Juni"
     t=re.sub(r"(\d{1,2})[:.](\d\d)(?= Uhr)",lambda m:num(int(m[1]),False)+" Uhr "+(num(int(m[2])) if int(m[2]) else ""),t)
     t=re.sub(r"(\d)\.(\d{3})\b",r"\1\2",t).replace("Uhr  Uhr","Uhr")
     t=re.sub(r" Uhr (\S+) Uhr\b",r" Uhr \1",t).replace("%"," Prozent").replace("€"," Euro")
@@ -64,7 +67,7 @@ def attempt(ts,round):
                     d=seg[j][1]-seg[i][0]; n=len(key(t["text"]))
                     if n/24-0.1<=d<=n/6+0.9: cand.append((t,w[max(0,int((seg[i][0]-0.05)*24000)):int((seg[j][1]+0.13)*24000)],d))
         for cb in batches(cand,24):
-            for (t,w,d),(txt,pde) in zip(cb,ear.hear([c[1] for c in cb])):
+            for (t,w,d),(txt,pde) in zip(cb,ear.hear([c[1] for c in cb],limit=10+max(len(c[0]["text"]) for c in cb)//2)):
                 e=dist(t["text"],txt); L=len(t["text"])
                 if e>(0.0 if L<25 or round<2 else 0.05): continue
                 if L>=20 and pde<0.8: continue
