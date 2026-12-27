@@ -53,10 +53,10 @@ def attempt(ts,round):
     """best checked take per key"""
     ts=sorted(ts,key=lambda t:len(t["text"])); best={}
     for b in batches(ts,24):
-        tk=tokens_batch(m,[say_text(t["text"]) for t in b],cfg=0.2 if round%2==0 else 0.35,temp=0.6 if round<4 else 0.75,seed=1000*round+len(b[0]["text"])+hash(b[0]["key"])%997)
+        tk=tokens_batch(m,[say_text(t["text"]) for t in b],cfg=0.2 if round%2==0 else 0.35,temp=0.6 if round<4 else 0.75,seed=1000*round+len(b[0]["text"])+sum(map(ord,b[0]["key"])))
         cand=[]
-        for t,s in zip(b,tk):
-            w=wave(m,s); seg=segments(w)[:7]
+        for t,w in zip(b,waves(m,tk)):
+            seg=segments(w,gap=0.13 if len(t["text"])<25 else 0.2)[:8]
             if not seg: continue
             st=[0]+([1] if len(seg)>1 and seg[0][1]-seg[0][0]<0.35 else [])
             for i in st:
@@ -71,7 +71,7 @@ def attempt(ts,round):
                 sc=e*10+(1-pde)*(1 if L>=12 else 0.2)+d*0.05   # exact, German, no tail
                 if t["key"] not in best or sc<best[t["key"]][0]: best[t["key"]]=(sc,w)
     return best
-for group in batches(todo,192):
+for group in batches(todo,96):
     left=group
     for r in range(6):
         if not left or time.time()-t0>A.seconds: break

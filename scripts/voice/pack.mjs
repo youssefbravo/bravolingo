@@ -1,6 +1,7 @@
 /* Packs recorded clips into bundles for the app.
    Usage: node scripts/voice/pack.mjs <texts.json> <clips folder>
    Bundle: uint32 LE index length, index JSON {key: [offset, length]}, mp3s. */
+import { createHash } from "node:crypto";
 import { existsSync, mkdirSync, readFileSync, readdirSync, rmSync, writeFileSync } from "node:fs";
 
 const [, , textsFile, clips] = process.argv;
@@ -21,12 +22,13 @@ for (const [name, list] of groups) {
   const len = Buffer.alloc(4);
   len.writeUInt32LE(head.length);
   const file = Buffer.concat([len, head, ...list.map((x) => x[1])]);
-  const path = `${out}/${name}.bin`;
-  if (!existsSync(path) || !readFileSync(path).equals(file)) writeFileSync(path, file);
-  index[name] = list.map((x) => x[0]).join(" ");
+  // The fingerprint makes phones fetch a bundle again when it has changed.
+  const id = `${name}.${createHash("sha256").update(file).digest("hex").slice(0, 8)}`;
+  if (!existsSync(`${out}/${id}.bin`)) writeFileSync(`${out}/${id}.bin`, file);
+  index[id] = list.map((x) => x[0]).join(" ");
   bytes += file.length;
   n += list.length;
 }
-for (const f of readdirSync(out)) if (f.endsWith(".bin") && !groups.has(f.slice(0, -4))) rmSync(`${out}/${f}`);
+for (const f of readdirSync(out)) if (f.endsWith(".bin") && !index[f.slice(0, -4)]) rmSync(`${out}/${f}`);
 writeFileSync(`${out}/index.json`, JSON.stringify(index));
 console.log(`${n} clips in ${groups.size} bundles, ${(bytes / 1e6).toFixed(1)} MB`);

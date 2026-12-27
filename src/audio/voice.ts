@@ -1,6 +1,7 @@
 /* The recorded German voice. Recordings are grouped in small bundles
    (public/audio/*.bin: length, index as JSON, then the mp3s). index.json says
-   which bundle holds a text. A bundle is stored on the phone once it's used. */
+   which bundle holds a text. A bundle is stored on the phone once it's used;
+   its name changes with its content, so an old copy is never mistaken for a new one. */
 const BASE = `${import.meta.env.BASE_URL}audio/`;
 const STORE = "bravolingo-audio";
 
@@ -19,16 +20,38 @@ let where: Map<string, string> | null = null;
 let loading: Promise<void> | null = null;
 const bundles = new Map<string, Promise<Map<string, Blob>>>();
 
+/** The newest index, or the stored one when offline. */
+async function readIndex(): Promise<Record<string, string>> {
+  const url = `${BASE}index.json`;
+  const cache = "caches" in globalThis ? await caches.open(STORE).catch(() => null) : null;
+  try {
+    const r = await fetch(url);
+    if (!r.ok) throw new Error(String(r.status));
+    await cache?.put(url, r.clone()).catch(() => {});
+    return await r.json();
+  } catch (e) {
+    const old = await cache?.match(url);
+    if (!old) throw e;
+    return old.json();
+  }
+}
+
 export function loadVoice(): Promise<void> {
-  return (loading ??= fetch(`${BASE}index.json`)
-    .then((r) => (r.ok ? r.json() : Promise.reject(new Error(String(r.status)))))
+  return (loading ??= readIndex()
     .then((j: Record<string, string>) => {
       where = new Map();
       for (const [name, keys] of Object.entries(j)) for (const k of keys.split(" ")) if (!where.has(k)) where.set(k, name);
+      void dropOld(new Set(["index.json", ...Object.keys(j).map((n) => `${n}.bin`)]));
     })
     .catch(() => {
       loading = null; // offline or not there yet: the phone's voice takes over
     }));
+}
+
+async function dropOld(current: Set<string>) {
+  if (!("caches" in globalThis)) return;
+  const cache = await caches.open(STORE).catch(() => null);
+  for (const r of (await cache?.keys().catch(() => [])) ?? []) if (!current.has(r.url.split("/").pop()!)) await cache!.delete(r);
 }
 
 async function bytes(name: string): Promise<ArrayBuffer> {

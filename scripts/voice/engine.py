@@ -10,13 +10,17 @@ torch.cuda.set_per_process_memory_fraction(0.8)  # never spill into slow shared 
 import torch.nn.functional as F
 from safetensors.torch import load_file
 from chatterbox.mtl_tts import ChatterboxMultilingualTTS as M, punc_norm, drop_invalid_tokens
-from transformers import StaticCache, WhisperForConditionalGeneration, WhisperProcessor
+from transformers import WhisperForConditionalGeneration, WhisperProcessor
 
 snap=Path(glob.glob(str(ROOT/"models/hub/models--ResembleAI--chatterbox/snapshots/*"))[0])
 def load_voice(v="v3"):
     m=M.from_local(snap,"cuda")
     if v=="v3": m.t3.load_state_dict(load_file(snap/"t3_mtl23ls_v3.safetensors")); m.t3.to("cuda").eval()
-    m.t3.tfmr.to(torch.bfloat16); torch.cuda.empty_cache()
+    r=m.t3.tfmr.rotary_emb; keep={k:v.clone() for k,v in r.named_buffers()}
+    m.t3.tfmr.to(torch.bfloat16)
+    for k,v in keep.items(): setattr(r,k,v)   # positions need full precision
+    if hasattr(r,"original_inv_freq"): r.original_inv_freq=r.inv_freq
+    torch.cuda.empty_cache()
     return m
 def speak(m,text,cfg=0.5,temp=0.6,lang="de",seed=1,ex=0.5):
     torch.manual_seed(seed)
@@ -40,7 +44,7 @@ class Ear:
         with torch.inference_mode():
             lo=s.m(f,decoder_input_ids=torch.full((len(x),1),50258,device="cuda")).logits[:,-1]
             ids=list(s.langs.values()); pr=lo[:,ids].float().softmax(-1); pd=pr[:,list(s.langs).index("<|de|>")].tolist()
-            o=s.m.generate(f,language=lang,task="transcribe",return_timestamps=False,max_new_tokens=120)
+            o=s.m.generate(f,language=lang,task="transcribe",return_timestamps=False,max_new_tokens=60)
         return [(t.strip(),p) for t,p in zip(s.p.batch_decode(o,skip_special_tokens=True),pd)]
 def norm(t):
     t=unicodedata.normalize("NFC",t).lower().replace("ß","ss")
@@ -83,10 +87,10 @@ def tokens_batch(m,texts,cfg=0.2,temp=0.6,min_p=0.05,rep=2.0,seed=1,lang="de"):
     pos=(mask.cumsum(-1)-1).clamp(min=0); B=len(texts)
     caps=torch.tensor([min(900,28+int(len(t)*2.4)) for t in texts],device=dev)
     gen=sos.expand(B,1).clone(); done=torch.zeros(B,dtype=torch.bool,device=dev)
-    past=StaticCache(config=t3.tfmr.config,max_cache_len=L+int(caps.max())+2)
+    past=None
     for i in range(int(caps.max())):
         o=t3.tfmr(inputs_embeds=emb.to(torch.bfloat16),attention_mask=mask,position_ids=pos,past_key_values=past,use_cache=True,return_dict=True)
-        lo=t3.speech_head(o.last_hidden_state[:,-1].float())
+        past=o.past_key_values; lo=t3.speech_head(o.last_hidden_state[:,-1].float())
         c,u=lo[0::2],lo[1::2]; lo=c+cfg*(c-u)
         s=lo.gather(1,gen); lo=lo.scatter(1,gen,torch.where(s<0,s*rep,s/rep))/temp
         p=lo.softmax(-1); p=p.masked_fill(p<min_p*p.max(-1,keepdim=True).values,0)
@@ -95,6 +99,7 @@ def tokens_batch(m,texts,cfg=0.2,temp=0.6,min_p=0.05,rep=2.0,seed=1,lang="de"):
         if bool(done.all()): break
         emb=(t3.speech_emb(nx)+t3.speech_pos_emb.get_fixed_embedding(i+1)).repeat_interleave(2,0)
         mask=torch.cat([mask,mask.new_ones(n,1)],1); pos=mask.sum(-1,keepdim=True)-1
+        if i%30==29: torch.cuda.empty_cache()   # the growing buffer fragments memory
     r=[]
     for g in gen[:,1:]:
         e=(g==hp.stop_speech_token).nonzero(); g=g[:int(e[0])] if len(e) else g
@@ -104,3 +109,18 @@ def tokens_batch(m,texts,cfg=0.2,temp=0.6,min_p=0.05,rep=2.0,seed=1,lang="de"):
 def wave(m,s):
     if len(s)<4: return np.zeros(2400,np.float32)
     w,_=m.s3gen.inference(speech_tokens=s,ref_dict=m.conds.gen); return w.squeeze(0).cpu().numpy()
+
+def waves(m,toks,limit=420):
+    """Many clips per pass: codes are joined, turned into sound once and split again (960 samples a code)."""
+    out=[None]*len(toks); grp=[]; n=0
+    def flush():
+        nonlocal grp,n
+        if not grp: return
+        w=wave(m,torch.cat([toks[i] for i in grp])); at=0; per=len(w)/n
+        for i in grp: k=len(toks[i]); out[i]=w[int(at*per):int((at+k)*per)]; at+=k
+        grp=[]; n=0
+    for i,t in enumerate(toks):
+        if len(t)<4: out[i]=np.zeros(2400,np.float32); continue
+        if n+len(t)>limit: flush()
+        grp.append(i); n+=len(t)
+    flush(); return out
