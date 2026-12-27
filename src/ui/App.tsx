@@ -68,7 +68,9 @@ export default function App() {
     return () => clearInterval(t);
   }, []);
 
-  useEffect(() => window.scrollTo?.(0, 0), [tab, settings]);
+  useEffect(() => {
+    window.scrollTo(0, 0);
+  }, [tab, settings]);
 
   // Theme
   useEffect(() => {

@@ -1,5 +1,5 @@
-/* Content types. Content is data: adding a Lektion means adding one file in
-   src/content/ and one line in index.ts. The engine never changes. */
+/* Content types. Content is data: units are written in content-src/units and
+   compiled to units.json. The engine never changes. */
 
 /** [german, english] */
 export type Pair = [de: string, en: string];

@@ -110,7 +110,8 @@ export function wordStats(ws: WordStates): Stats {
 /* ---------- exercises for one word ---------- */
 
 const LEK = "words";
-const short = (en: string) => en.replace(/ \((?!\+|sich|wh|you).*?\)/g, "").trim() || en;
+/** Meanings are shown whole: "(all)", "(formal)" and "(+ Dat)" are what tell words apart. */
+const short = (en: string) => en;
 
 function distractors(b: Bank, w: Word, n: number, rand: () => number): Word[] {
   const mine = new Set(glosses(w.en));

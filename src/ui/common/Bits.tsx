@@ -151,7 +151,7 @@ export function GrammarCardView({ card, color }: { card: GrammarCard; color?: st
                   </div>
                 );
               })}
-              <p className="gorder-legend"><span className="slot-verb">verb</span></p>
+              {part.order.some((r) => verbSlot(r) >= 0) && <p className="gorder-legend"><span className="slot-verb">verb</span></p>}
             </div>
           )}
           {part.note && <p className="gnote"><Rich text={part.note} /></p>}

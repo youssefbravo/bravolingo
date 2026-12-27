@@ -154,7 +154,10 @@ export function LessonScreen({
   });
 
   if (end) return <EndScreen title={spec.title} {...end} perfect={st.mistakes + extraMistakes.current === 0} report={report} again={spec.again} onDone={onClose} />;
-  if (outOfHearts) return <NoHearts onClose={onClose} />;
+  if (outOfHearts) return <NoHearts onClose={onClose} onGoOn={() => {
+    setProgress((q) => ({ ...q, settings: { ...q.settings, heartsOn: false } }));
+    setOutOfHearts(false);
+  }} />;
 
   if (intro && spec.intro) {
     return (
@@ -326,7 +329,7 @@ function EndScreen({ title, xp, streak, acc, ms, perfect, report, again, onDone 
   );
 }
 
-function NoHearts({ onClose }: { onClose: () => void }) {
+function NoHearts({ onClose, onGoOn }: { onClose: () => void; onGoOn: () => void }) {
   const p = useProgress();
   const ms = nextHeartIn(p) ?? 0;
   return (
@@ -334,10 +337,11 @@ function NoHearts({ onClose }: { onClose: () => void }) {
       <main className="end-body">
         <Bear size={110} mood="sad" />
         <h1>Keine Herzen mehr</h1>
-        <p className="end-sub">Next heart in {Math.ceil(ms / 60000)} min. Finish a "Fehler üben" round to earn one now, or turn hearts off in Settings.</p>
+        <p className="end-sub">Next heart in {Math.ceil(ms / 60000)} min. Finish a "Fehler üben" round to earn one now, or switch hearts off and keep learning. You can switch them back on in Settings.</p>
       </main>
       <footer className="lesson-foot">
-        <button className="btn btn-primary btn-big" onClick={onClose}>OK</button>
+        <button className="btn btn-ghost" onClick={onClose}>Stop here</button>
+        <button className="btn btn-primary btn-big" onClick={onGoOn}>Keep going without hearts</button>
       </footer>
     </div>
   );
