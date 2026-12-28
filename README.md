@@ -52,7 +52,8 @@ python scripts/voice/record.py                   # keeps only takes Whisper hear
 node scripts/voice/pack.mjs texts.json clips     # bundles in public/audio
 ```
 
-`record.py` can be stopped and started again.
+`record.py` can be stopped and started again. For the full set use `scripts/voice/run.sh`, which
+restarts it every 25 minutes (it slowly fills the memory); `retry.py` gives rejected texts a second chance.
 
 ## Layout
 
