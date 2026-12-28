@@ -110,6 +110,7 @@ words.forEach((w, i) => {
 });
 
 /* ---------- examples ---------- */
+const WRONG = /ich woll keinen|^Diese Erzähler ist/; // mistakes in the source sentences
 const BAD = /\b(sex|sexy|sexuell|nackt|fick|scheiß|hure|vergewaltig|selbstmord|umbringen|umgebracht|ermord|erschoss|hitler|nazi|arsch|penis|vagina|porno|schlampe|neger|zigeuner|boston|sch?wul)/i;
 const lvl = { a1: 0, a2: 1, b1: 2, b2: 3 };
 const knownAt = new Map();
@@ -122,7 +123,7 @@ const seenDe = new Set();
 const sents = [];
 for (const l of readFileSync(`${dir}/deu.txt`, "utf8").split(/\r?\n/)) {
   const [en, de] = l.split("\t");
-  if (!de || seenDe.has(de) || de.length > 95 || en.length > 105 || BAD.test(de) || OLD.test(de) || /\b(fuck|shit|sex|rape|kill yourself|suicide)/i.test(en)) continue;
+  if (!de || seenDe.has(de) || de.length > 95 || en.length > 105 || BAD.test(de) || OLD.test(de) || WRONG.test(de) || /\b(fuck|shit|sex|rape|kill yourself|suicide)/i.test(en)) continue;
   if (/["„“»«]/.test(de) || (de.match(/[.!?]/g) ?? []).length > 1) continue;
   seenDe.add(de);
   const tok = de.replace(/[.,!?;:…()]/g, " ").split(/\s+/).filter(Boolean);
