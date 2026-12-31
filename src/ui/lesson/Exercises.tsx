@@ -1,13 +1,14 @@
 /* One component per exercise kind. Each gets the current answer `value`,
    reports changes with setValue, and is read-only once `result` is set. */
 import { useEffect, useMemo, useRef, useState } from "react";
-import { say } from "../../audio/tts";
+import { talkLines } from "../../engine/text";
+import { say, sayAsync, stopSpeech } from "../../audio/tts";
 import { listen, sttAvailable } from "../../audio/stt";
 import type { EchtCard } from "../../content/types";
 import type { Result } from "../../engine/check";
 import type {
   ArticleEx, ChoiceEx, ClozeEx, DictationEx, EchtCardEx, EchtPickEx, Exercise, GapEx, ListenNumberEx, ListenPickEx,
-  MatchEx, OrderEx, SpeakEx, TilesEx, TypeEx, WordCardEx
+  AnswerEx, MatchEx, OrderEx, QuestionEx, SpeakEx, StoryEx, TalkEx, TilesEx, TypeEx, WordCardEx
 } from "../../engine/exercises";
 import { getBank } from "../../content/bank";
 import { label } from "../../engine/gender";
@@ -40,6 +41,10 @@ export const TITLES: Record<Exercise["kind"], string> = {
   echtCard: "What Germans really say",
   echtPick: "Which fits best?",
   wordCard: "New word",
+  story: "Listen first",
+  question: "Did you get it?",
+  answer: "Answer about yourself",
+  talk: "Now everything together",
   article: "der, die or das?",
   dictation: "Write what you hear",
   cloze: "Finish the word"
@@ -47,6 +52,7 @@ export const TITLES: Record<Exercise["kind"], string> = {
 
 export function titleFor(ex: Exercise): string {
   if (ex.kind === "tiles") return ex.listen ? "Build what you hear" : ex.to === "de" ? "Translate into German" : "Translate into English";
+  if (ex.kind === "story" && !ex.listen) return "Read this";
   if (ex.kind === "choice" && ex.dir === "en-de") return "Choose the German word";
   return TITLES[ex.kind];
 }
@@ -64,6 +70,10 @@ export function ExerciseView(props: ExProps<Exercise>) {
     case "order": return <Order {...(props as ExProps<OrderEx>)} />;
     case "speak": return <Speak {...(props as ExProps<SpeakEx>)} />;
     case "echtCard": return <EchtCardView {...(props as ExProps<EchtCardEx>)} />;
+    case "story": return <StoryView {...(props as ExProps<StoryEx>)} />;
+    case "question": return <Question {...(props as ExProps<QuestionEx>)} />;
+    case "answer": return <Answer {...(props as ExProps<AnswerEx>)} />;
+    case "talk": return <TalkCard {...(props as ExProps<TalkEx>)} />;
     case "wordCard": return <WordCard {...(props as ExProps<WordCardEx>)} />;
     case "article": return <ArticlePick {...(props as ExProps<ArticleEx>)} />;
     case "dictation": return <Dictation {...(props as ExProps<DictationEx>)} />;
@@ -356,11 +366,11 @@ function Gap({ ex, value, setValue, result }: ExProps<GapEx>) {
 
 /* ---------- speak ---------- */
 
-function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
+/** Microphone, with a box to type or dictate into. */
+function SpeakInput({ value, setValue, off }: { value: string; setValue: (v: string) => void; off: boolean }) {
   const [listening, setListening] = useState(false);
   const [err, setErr] = useState("");
   const stop = useRef<() => void>(() => {});
-  const canStt = sttAvailable();
   useEffect(() => () => stop.current(), []);
 
   function mic() {
@@ -376,6 +386,25 @@ function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
 
   return (
     <>
+      {sttAvailable() && (
+        <button type="button" className={`mic ${listening ? "on" : ""}`} onClick={mic} disabled={off} aria-label={listening ? "Stop" : "Speak"}>
+          <IconMic size={32} />
+          <span>{listening ? "Listening … tap to stop" : "Tap and speak"}</span>
+        </button>
+      )}
+      {err && <p className="hint err">{err}</p>}
+      <textarea
+        className="text-input" rows={2} lang="de" autoCorrect="off" spellCheck={false}
+        placeholder="…or type / dictate here" aria-label="What you said" value={value} disabled={off}
+        onChange={(e) => setValue(e.target.value)}
+      />
+    </>
+  );
+}
+
+function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
+  return (
+    <>
       <div className="prompt column">
         <div className="speak-target">
           <Audio text={ex.de} />
@@ -389,20 +418,125 @@ function Speak({ ex, value, setValue, result }: ExProps<SpeakEx>) {
         </div>
         <span className="hint">{ex.en}</span>
       </div>
-      {canStt && (
-        <button type="button" className={`mic ${listening ? "on" : ""}`} onClick={mic} disabled={!!result} aria-label={listening ? "Stop" : "Speak"}>
-          <IconMic size={32} />
-          <span>{listening ? "Listening … tap to stop" : "Tap and speak"}</span>
-        </button>
-      )}
-      {err && <p className="hint err">{err}</p>}
-      <textarea
-        className="text-input" rows={2} lang="de" autoCorrect="off" spellCheck={false}
-        placeholder="…or type / dictate here" aria-label="What you said" value={value} disabled={!!result}
-        onChange={(e) => setValue(e.target.value)}
-      />
+      <SpeakInput value={value} setValue={setValue} off={!!result} />
       <p className="hint">Tap the mic on your iPhone keyboard (German keyboard) and speak.</p>
     </>
+  );
+}
+
+/* ---------- conversations and texts ---------- */
+
+/** Reads line after line and says which one is on. */
+function usePlayAll(lines: string[]) {
+  const [at, setAt] = useState(-1);
+  const run = useRef(0);
+  useEffect(() => () => { run.current = -1; stopSpeech(); }, []);
+
+  async function from(first: number, last: number) {
+    const me = ++run.current;
+    for (let i = first; i <= last; i++) {
+      setAt(i);
+      await sayAsync(lines[i]);
+      if (run.current !== me) return;
+      if (i < last) await new Promise((r) => setTimeout(r, 350));
+      if (run.current !== me) return;
+    }
+    setAt(-1);
+  }
+  const play = () => {
+    if (at < 0) return void from(0, lines.length - 1);
+    run.current++;
+    stopSpeech();
+    setAt(-1);
+  };
+  return { at, play, one: (i: number) => void from(i, i) };
+}
+
+/** A conversation is heard before it is seen; a text is read. */
+function StoryView({ ex }: ExProps<StoryEx>) {
+  const [show, setShow] = useState(!ex.listen);
+  const [en, setEn] = useState(false);
+  const { at, play, one } = usePlayAll(ex.story.lines.map((l) => l.de));
+  const who = [...new Set(ex.story.lines.map((l) => l.who))];
+
+  return (
+    <div className="story">
+      <h3 lang="de">{ex.story.title}</h3>
+      <p className="lead">{ex.story.intro}</p>
+      <div className="story-tools">
+        <button type="button" className="btn btn-primary" onClick={play}><IconSpeaker size={20} /> {at >= 0 ? "Stop" : "Play all"}</button>
+        {show && <button type="button" className="btn btn-ghost" aria-pressed={en} onClick={() => setEn(!en)}>{en ? "Hide English" : "Show English"}</button>}
+      </div>
+      {show ? (
+        <ol className={ex.listen ? "story-lines talk" : "story-lines"}>
+          {ex.story.lines.map((l, i) => (
+            <li key={i} className={`${i === at ? "on" : ""} ${who.indexOf(l.who) % 2 ? "b" : "a"}`}>
+              {l.who && <b>{l.who}</b>}
+              <span lang="de"><Tap text={l.de} /></span>
+              {en && <small>{l.en}</small>}
+              <button type="button" className="audio-inline" aria-label={`Play: ${l.de}`} onClick={() => one(i)}>▶</button>
+            </li>
+          ))}
+        </ol>
+      ) : (
+        <button type="button" className="btn btn-ghost" onClick={() => setShow(true)}>Listen twice, then show the text</button>
+      )}
+    </div>
+  );
+}
+
+function Question({ ex, value, setValue, result }: ExProps<QuestionEx>) {
+  return (
+    <>
+      <div className="prompt column"><span className="prompt-sentence">{ex.q}</span></div>
+      <Options options={ex.options} value={value} setValue={setValue} result={result} answer={ex.answer} german={false} />
+    </>
+  );
+}
+
+/* ---------- your own words ---------- */
+
+/** The question is heard, not shown: like in a real conversation. */
+function Answer({ ex, value, setValue, result }: ExProps<AnswerEx>) {
+  const [show, setShow] = useState(false);
+  useEffect(() => { void sayAsync(ex.q); }, [ex]);
+  return (
+    <>
+      <div className="prompt column center">
+        <Audio text={ex.q} big />
+        {show || result ? (
+          <><span className="prompt-sentence" lang="de"><Tap text={ex.q} /></span><span className="hint">{ex.en}</span></>
+        ) : (
+          <button type="button" className="btn btn-ghost" onClick={() => setShow(true)}>Show the question</button>
+        )}
+      </div>
+      <SpeakInput value={value} setValue={setValue} off={!!result} />
+    </>
+  );
+}
+
+function TalkCard({ ex }: ExProps<TalkEx>) {
+  const [ticked, setTicked] = useState<number[]>([]);
+  const [show, setShow] = useState(false);
+  const lines = talkLines(ex.model);
+  const { at, play } = usePlayAll(lines);
+  return (
+    <div className="story">
+      <p className="lead">{ex.task}</p>
+      <p className="hint">Speak out loud, without reading. Tick what you have said.</p>
+      <ul className="talk-points">
+        {ex.points.map((x, i) => (
+          <li key={i}><label><input type="checkbox" checked={ticked.includes(i)} onChange={() => setTicked((o) => o.includes(i) ? o.filter((j) => j !== i) : [...o, i])} /> {x}</label></li>
+        ))}
+      </ul>
+      {show ? (
+        <div className="talk-model">
+          <button type="button" className="btn btn-ghost" onClick={play}><IconSpeaker size={20} /> {at >= 0 ? "Stop" : "Listen"}</button>
+          <p lang="de">{lines.map((x, i) => <span key={i} className={i === at ? "on" : ""}><Tap text={x} /> </span>)}</p>
+          <small>{ex.modelEn}</small>
+        </div>
+      ) : <button type="button" className="btn btn-ghost" onClick={() => setShow(true)}>Show how Bravo would say it</button>}
+    </div>
   );
 }
 

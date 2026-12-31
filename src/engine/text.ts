@@ -73,3 +73,6 @@ export function shuffle<T>(arr: T[], rand: () => number): T[] {
 export function sample<T>(arr: T[], n: number, rand: () => number): T[] {
   return shuffle(arr, rand).slice(0, n);
 }
+
+/** The single sentences of a longer talk; a dash marks the other speaker. */
+export const talkLines = (s: string) => s.split(/(?<=[.!?]) (?=[–„\p{Lu}])/u).map((x) => x.replace(/^– /, ""));

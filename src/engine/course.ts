@@ -3,7 +3,7 @@ import { lektionen, LEVELS } from "../content";
 import type { Lektion } from "../content/types";
 import type { Word, Bank } from "../content/bank";
 import type { Progress } from "../state/store";
-import { STATIONS, stationId, type StationKind } from "./session";
+import { stationsOf, stationId, type StationKind } from "./session";
 
 export interface StationRef {
   lektion: Lektion;
@@ -11,7 +11,7 @@ export interface StationRef {
   id: string;
 }
 
-const all: StationRef[] = lektionen.flatMap((l) => STATIONS.map((s) => ({ lektion: l, kind: s.kind, id: stationId(l.id, s.kind) })));
+const all: StationRef[] = lektionen.flatMap((l) => stationsOf(l).map((s) => ({ lektion: l, kind: s.kind, id: stationId(l.id, s.kind) })));
 export const allStations = () => all;
 
 const startIndex = (p: Progress) => Math.max(0, all.findIndex((s) => s.lektion.id === p.settings.startAt));
@@ -36,8 +36,8 @@ export const currentUnit = (p: Progress): Lektion => currentRef(p)?.lektion ?? l
 export const unitsBefore = (l: Lektion): Lektion[] => lektionen.slice(0, lektionen.indexOf(l));
 
 /** How often every station of a unit has been done (0–3). */
-export const unitRounds = (p: Progress, l: Lektion) => Math.min(3, ...STATIONS.map((s) => p.done[stationId(l.id, s.kind)]?.times ?? 0));
-export const unitDone = (p: Progress, l: Lektion) => STATIONS.filter((s) => p.done[stationId(l.id, s.kind)]).length;
+export const unitRounds = (p: Progress, l: Lektion) => Math.min(3, ...stationsOf(l).map((s) => p.done[stationId(l.id, s.kind)]?.times ?? 0));
+export const unitDone = (p: Progress, l: Lektion) => stationsOf(l).filter((s) => p.done[stationId(l.id, s.kind)]).length;
 
 /** Choices for "where are you?" and the words that come before each. */
 export const STARTS: { id: string; title: string; desc: string }[] = [

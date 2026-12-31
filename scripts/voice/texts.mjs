@@ -8,6 +8,8 @@ const { lektionen } = await vite.ssrLoadModule("/src/content/index.ts");
 const { guides, spoken } = await vite.ssrLoadModule("/src/content/lessons.ts");
 const { clipKey, speakable } = await vite.ssrLoadModule("/src/audio/voice.ts");
 const { label } = await vite.ssrLoadModule("/src/engine/gender.ts");
+const { talkLines } = await vite.ssrLoadModule("/src/engine/text.ts");
+const { numbersOf } = await vite.ssrLoadModule("/src/engine/session.ts");
 const bank = (l) => JSON.parse(readFileSync(`src/content/bank/${l}.json`, "utf8"));
 const themes = bank("themes");
 
@@ -32,7 +34,11 @@ const unit = (l) => add(`u-${l.id.toLowerCase().replace(".", "-")}`, [
   ...(guides[l.id]?.steps ?? []).flatMap((s) => s.ex.map(([de]) => spoken(de))),
   ...l.gaps.map((g) => g.text.replace("___", g.options[0])),
   ...l.echt.flatMap((e) => [e.book, ...e.real, ...(e.regions ?? []).map(([, p]) => p.replace(/\(.*?\)/g, ""))]),
-  ...l.picks.map((p) => p.options[0])
+  ...l.picks.map((p) => p.options[0]),
+  ...[l.dialog, l.read].flatMap((s) => s?.lines ?? []).map((x) => x.de),
+  ...(l.asks ?? []).flatMap((a) => [a.q, a.model]),
+  ...(l.talk ? talkLines(l.talk.model) : []),
+  ...(l.numbers ? numbersOf(l).map(String) : [])
 ]);
 const words = (level) => themes.filter((t) => t.level === level).forEach((t) => add(`w-${t.id}`, bank(level).filter((w) => w.theme === t.id).map(label)));
 const examples = (level) => themes.filter((t) => t.level === level).forEach((t) => {

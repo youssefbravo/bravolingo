@@ -1,6 +1,6 @@
 /* Every exercise the engine can build. All are plain JSON so they can be
    stored in the mistakes list and rebuilt later. */
-import type { EchtCard } from "../content/types";
+import type { EchtCard, Story } from "../content/types";
 
 export type Lang = "de" | "en";
 
@@ -110,6 +110,42 @@ export interface EchtPickEx extends Base {
   note: string;
 }
 
+/** Hear a conversation or read a text. Not scored. */
+export interface StoryEx extends Base {
+  kind: "story";
+  story: Story;
+  /** a conversation is heard first, a text is read first */
+  listen: boolean;
+}
+
+/** A question about the story. */
+export interface QuestionEx extends Base {
+  kind: "question";
+  q: string;
+  options: string[];
+  answer: string;
+  why: string;
+}
+
+/** Bravo asks; the learner answers about themself. */
+export interface AnswerEx extends Base {
+  kind: "answer";
+  q: string;
+  en: string;
+  need: string[];
+  model: string;
+  modelEn: string;
+}
+
+/** Talk or write about the whole topic. Not scored. */
+export interface TalkEx extends Base {
+  kind: "talk";
+  task: string;
+  points: string[];
+  model: string;
+  modelEn: string;
+}
+
 /** First meeting with a word. Not scored. The view looks it up in the bank. */
 export interface WordCardEx extends Base {
   kind: "wordCard";
@@ -159,15 +195,20 @@ export type Exercise =
   | OrderEx
   | SpeakEx
   | EchtCardEx
-  | EchtPickEx;
+  | EchtPickEx
+  | StoryEx
+  | QuestionEx
+  | AnswerEx
+  | TalkEx;
 
 export type Kind = Exercise["kind"];
 
 export const ALL_KINDS: Kind[] = [
   "match", "choice", "listenPick", "listenNumber", "tiles", "type",
   "gap", "order", "speak", "echtCard", "echtPick",
-  "wordCard", "article", "dictation", "cloze"
+  "wordCard", "article", "dictation", "cloze",
+  "story", "question", "answer", "talk"
 ];
 
 /** Exercises that are just shown, never wrong. */
-export const UNSCORED: Kind[] = ["echtCard", "wordCard"];
+export const UNSCORED: Kind[] = ["echtCard", "wordCard", "story", "talk"];

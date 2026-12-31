@@ -175,7 +175,7 @@ export function LessonScreen({
   }
 
   if (!ex) return null;
-  const isCard = ex.kind === "echtCard" || ex.kind === "wordCard";
+  const isCard = UNSCORED.includes(ex.kind);
   const markable = !!ex.word && !!spec.words && canMark(before[ex.word]) && (!result || result.ok);
   const mark = markable ? (
     <button className="btn btn-ghost memorized" onClick={memorized}><IconCheck size={18} /> I memorized this, move on</button>
@@ -197,11 +197,11 @@ export function LessonScreen({
       ) : (
         <footer className="lesson-foot">
           {mark}
-          {ex.kind === "speak" && (
+          {(ex.kind === "speak" || ex.kind === "answer") && (
             <button className="btn btn-ghost" onClick={() => next(true)}>Can't speak now</button>
           )}
           {isCard ? (
-            <button className="btn btn-primary btn-big" onClick={() => next()}>{ex.kind === "wordCard" ? "Next" : "Got it"}</button>
+            <button className="btn btn-primary btn-big" onClick={() => next()}>{ex.kind === "wordCard" ? "Next" : ex.kind === "story" ? "Now the questions" : ex.kind === "talk" ? "I did it" : "Got it"}</button>
           ) : isMatch ? (
             <p className="hint center">Match all five pairs</p>
           ) : ex.kind === "article" ? (
@@ -246,6 +246,7 @@ export function pairOf(ex: Exercise): [de: string, en: string] | null {
     case "article": return [`${ex.answer} ${ex.noun}`, ex.en];
     case "dictation": return [ex.answer, ex.en];
     case "cloze": return [ex.full, ex.en];
+    case "answer": return [ex.model, ex.modelEn];
     default: return null;
   }
 }
@@ -261,8 +262,10 @@ function Feedback({ ex, given, result, combo, mark, onNext }: { ex: Exercise; gi
   if (ex.kind === "speak" && result.score !== undefined) {
     headline = ok ? `Very good! ${Math.round(result.score * 100)} % of the words` : `${Math.round(result.score * 100)} % of the words. Try it again later.`;
   }
+  if (ex.kind === "answer") headline = ok ? "Good, that answers it!" : "Hmm, I expected something else.";
+  if (ex.kind === "question" && !ok) headline = `Not quite. It's: ${ex.answer}`;
   const other = ok && ex.kind === "type" && result.correct !== ex.answer;
-  const showWhy = result.why && ex.kind !== "dictation" && (!ok || ["echtPick", "article", "cloze", "gap"].includes(ex.kind));
+  const showWhy = result.why && ex.kind !== "dictation" && (!ok || ["echtPick", "question", "article", "cloze", "gap"].includes(ex.kind));
   return (
     <footer className={`feedback ${ok ? "ok" : "bad"}`} role="status">
       <div className="feedback-text">
@@ -272,7 +275,7 @@ function Feedback({ ex, given, result, combo, mark, onNext }: { ex: Exercise; gi
           <div className="feedback-pair">
             <button className="audio-inline" onClick={() => say(pair[0])} aria-label="Play">▶</button>
             <p className="feedback-answer">
-              {!ok && <span className="feedback-label">Correct answer: </span>}
+              {ex.kind === "answer" ? <span className="feedback-label">For example: </span> : !ok && <span className="feedback-label">Correct answer: </span>}
               <Tap text={pair[0]} />
               {pair[1] && <small>{pair[1]}</small>}
             </p>

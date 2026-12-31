@@ -1,0 +1,1219 @@
+// Lessons 1 to 12. Topics follow the course book; every text is our own.
+
+== L1
+v: hallo ; tschüs ; ja ; nein ; bitte ; danke ; heißen ; kommen ; sein ; wohnen ; wer ; wie ; woher ; wo ; was ; und ; auch ; aus ; in ; Name ; Vorname ; Nachname ; Frau ; Herr ; gut ; sehr ; schlecht ; buchstabieren ; Buchstabe ; Entschuldigung ; willkommen ; Land ; Stadt ; Deutschland ; Österreich ; heute
+v+: Guten Morgen | good morning
+v+: Guten Tag | good day, hello
+v+: Guten Abend | good evening
+v+: Gute Nacht | good night
+v+: Auf Wiedersehen | goodbye (formal)
+v+: Bis bald | see you soon
+v+: Freut mich | nice to meet you
+v+: Wie geht's? | how are you?
+v+: Es geht | so-so, okay
+v+: super | great
+v+: nicht so gut | not so good
+v+: die Schweiz | Switzerland
+v+: die Türkei | Turkey
+v+: Ägypten | Egypt
+v+: Spanien | Spain
+v+: Italien | Italy
+v+: Frankreich | France
+v+: Polen | Poland
+v+: England | England
+v+: Syrien | Syria
+v+: die Ukraine | Ukraine
+v+: Indien | India
+v+: die USA | the USA
+v+: Marokko | Morocco
+v+: Brasilien | Brazil
+v+: der Iran | Iran
+s: Guten Abend, Frau Wagner. | Good evening, Ms Wagner. | Good evening, Mrs Wagner.
+s: Mein Name ist Karim Haddad. | My name is Karim Haddad.
+s: Freut mich, ich bin Julia. | Nice to meet you, I'm Julia. | Nice to meet you, I am Julia.
+s: Wie schreibt man das? | How do you write that? | How do you spell that?
+s: Können Sie das bitte buchstabieren? | Can you spell that, please? | Could you spell that, please?
+s: Ich komme aus der Türkei. | I come from Turkey. | I am from Turkey. | I'm from Turkey.
+s: Er kommt aus der Schweiz. | He comes from Switzerland. | He is from Switzerland. | He's from Switzerland.
+s: Wie geht es Ihnen, Herr Braun? | How are you, Mr Braun?
+s: Mir geht es heute nicht so gut. | I'm not so well today. | I am not so well today. | I'm not feeling so good today. | I'm not doing so well today.
+s: Es geht, danke. | So-so, thanks. | I'm okay, thanks. | Okay, thanks.
+s: Das ist Herr Yilmaz aus Köln. | This is Mr Yilmaz from Cologne. | That is Mr Yilmaz from Cologne. | That's Mr Yilmaz from Cologne.
+s: Und das ist meine Freundin Sofia. | And this is my friend Sofia. | And that is my friend Sofia. | And this is my girlfriend Sofia.
+s: Sind Sie Frau Peters? | Are you Ms Peters? | Are you Mrs Peters?
+s: Nein, mein Name ist Berger. | No, my name is Berger.
+s: Auf Wiedersehen und bis bald! | Goodbye and see you soon!
+g: Er ___ Karim. | heißt / heiße / heißen | His name is Karim. | er / sie → -t. After ß just one t: er heißt.
+g: Sie ___ aus Polen. Sie heißt Ola. | kommt / komme / kommst | She is from Poland. Her name is Ola. | sie (she) → -t: sie kommt.
+g: Das ___ Herr Schmidt. | ist / bin / bist | This is Mr Schmidt. | Introducing someone: Das ist …
+g: Ich komme aus ___ Türkei. | der / die / das | I come from Turkey. | die Türkei, die Schweiz, die Ukraine: after aus they become aus der …
+g: Ich komme ___ Italien. | aus / in / von | I come from Italy. | Where from? → aus.
+g: Wo ___ Sie, Frau Kaya? | wohnen / wohnt / wohnst | Where do you live, Ms Kaya? | Sie (formal) → -en.
+g: Wie geht es ___, Herr Braun? | Ihnen / dir / Sie | How are you, Mr Braun? | Formal: Ihnen. To a friend: dir.
+g: Gut, danke. Und ___, Tim? | dir / Ihnen / du | Good, thanks. And you, Tim? | A friend → dir.
+g: ___ schreibt man das? | Wie / Was / Wo | How do you spell that? | wie = how.
+g: Mein Name ___ Nour. | ist / bin / heißt | My name is Nour. | The name is … → ist.
+k: An official can't write your surname. What does she ask? | Können Sie das bitte buchstabieren? / Wie geht's dir? / Woher kommst du? | You will hear this in every office. Practise spelling your name until it is automatic.
+k: You meet your friend's mother for the first time. You say: | Guten Tag, ich bin Sam. Freut mich! / Na, alles klar? / Gute Nacht, Frau Keller. | Adults you don't know: Guten Tag and Sie.
+h: The alphabet: how the letters are called
+t: A ah | B beh | C tseh | D deh
+t: E eh | F eff | G geh | H hah
+t: I ee | J yott | K kah | L ell
+t: M emm | N enn | O oh | P peh
+t: Q koo | R air | S ess | T teh
+t: U oo | V fow | W veh | X iks
+t: Y üpsilon | Z tsett | Ä Ö Ü | ß ess-tsett
+n: Watch out: E sounds like English "ay", I like English "ee", A like "ah". W is spoken like English v, V like English f, Z like ts.
+h: Where from? aus + country
+t: most countries | aus | aus Ägypten, aus Italien, aus Deutschland
+t: with die | aus der | aus der Türkei, aus der Schweiz, aus der Ukraine
+t: with der | aus dem | aus dem Iran
+t: plural | aus den | aus den USA
+h: How are you?
+t: 😀 | Sehr gut, danke! | Super!
+t: 🙂 | Gut, danke. | Ganz gut.
+t: 😐 | Es geht. | Geht so.
+t: 🙁 | Nicht so gut. | Schlecht.
+n: Then ask back: **Und dir?** to a friend, **Und Ihnen?** to someone you call Sie.
+gs: Spell your name | On the phone and in offices people ask you to spell your name. The German letters have their own names. The three that trick everyone are *E* (say ay), *I* (say ee) and *A* (say ah).
+gx: A, B, C, D, E, F, G | listen and repeat
+gx: H, I, J, K, L, M, N | listen and repeat
+gx: O, P, Q, R, S, T, U | listen and repeat
+gx: V, W, X, Y, Z | listen and repeat
+gx: Können Sie das bitte buchstabieren? | Can you spell that, please?
+gq: The letter I in German sounds like | ee / eye / ay | German *I* is like the ee in see. *E* is like ay in day.
+gs: This is my friend | To introduce someone, start with *Das ist*. Then use *er* for a man and *sie* for a woman. The verb ends in *-t*.
+gx: **Das ist** Karim. **Er kommt** aus Syrien. | This is Karim. He is from Syria.
+gx: **Das ist** Sofia. **Sie wohnt** in Bonn. | This is Sofia. She lives in Bonn.
+gq: Das ist Ben. ___ kommt aus England. | Er / Sie / Du | Ben is a man, so *er*.
+gr: Someone else: **Das ist** … **Er** or **Sie** kommt aus …
+d: Neu im Deutschkurs | It is the first evening of a German course. Lena sits down next to Karim.
+> Lena | Hallo! Ist hier frei? | Hi! Is this seat free?
+> Karim | Ja, bitte. Ich bin Karim. Und wie heißt du? | Yes, please. I'm Karim. And what's your name?
+> Lena | Ich heiße Lena. Freut mich! | My name is Lena. Nice to meet you!
+> Karim | Freut mich auch. Woher kommst du, Lena? | Nice to meet you too. Where are you from, Lena?
+> Lena | Aus Polen. Und du? | From Poland. And you?
+> Karim | Ich komme aus Syrien, aber ich wohne in Potsdam. | I'm from Syria, but I live in Potsdam.
+> Lena | Ah, schön! Und wer ist das? | Oh, nice! And who is that?
+> Karim | Das ist Frau Berger. Sie ist die Lehrerin. | That is Ms Berger. She is the teacher.
+> Frau Berger | Guten Abend! Wie geht es Ihnen? | Good evening! How are you?
+> Lena | Sehr gut, danke. Und Ihnen? | Very well, thank you. And you?
+> Frau Berger | Auch gut, danke. Wie ist Ihr Name, bitte? | Also well, thank you. What is your name, please?
+> Lena | Lena Kowalska. | Lena Kowalska.
+> Frau Berger | Oh, können Sie das bitte buchstabieren? | Oh, can you spell that, please?
+? Where does Lena come from? | Poland / Syria / Germany | Lena: "Aus Polen."
+? Where does Karim live? | In Potsdam / In Poland / In Syria | "Ich wohne in Potsdam."
+? Who is Frau Berger? | The teacher / Lena's mother / A student | "Sie ist die Lehrerin."
+? How do Lena and Frau Berger talk to each other? | With Sie / With du / Only in English | "Wie geht es Ihnen?" is the polite form.
+r: Hallo aus Hamburg! | Three people introduce themselves in a language app. Read slowly. You don't need every word.
+> Hallo, ich heiße Mateo Silva. | Hello, my name is Mateo Silva.
+> Ich komme aus Brasilien und wohne in Hamburg. | I'm from Brazil and live in Hamburg.
+> Hamburg ist super! | Hamburg is great!
+> Guten Tag, mein Name ist Aylin Demir. | Hello, my name is Aylin Demir.
+> Ich komme aus der Türkei, aus Izmir. | I'm from Turkey, from Izmir.
+> Heute wohne ich in Wien, in Österreich. | Today I live in Vienna, in Austria.
+> Hi, ich bin Tom, und das ist Lucy. | Hi, I'm Tom, and this is Lucy.
+> Wir kommen aus England und wohnen in der Schweiz. | We're from England and live in Switzerland.
+> Woher kommst du? Schreib uns! | Where are you from? Write to us!
+? Who lives in Austria? | Aylin / Mateo / Tom | Aylin: "Heute wohne ich in Wien, in Österreich."
+? Where is Mateo from? | Brazil / Hamburg / Spain | "Ich komme aus Brasilien."
+? What do Tom and Lucy want from you? | A message / Money / Your address | "Schreib uns!" = write to us.
+a: Wie heißt du? | What's your name? | ich heiße / ich bin / mein name ist | Ich heiße Samir. | My name is Samir.
+a: Woher kommst du? | Where are you from? | aus / ich komme | Ich komme aus Ägypten. | I'm from Egypt.
+a: Wo wohnst du? | Where do you live? | in / ich wohne | Ich wohne in Berlin. | I live in Berlin.
+a: Wie geht's dir heute? | How are you today? | gut / es geht / schlecht / super / geht so / müde | Gut, danke. Und dir? | Good, thanks. And you?
+a: Wie ist Ihr Nachname, bitte? | What is your surname, please? | ist / heiße / nachname / name | Mein Nachname ist Haddad. | My surname is Haddad.
+a: Wie schreibt man das? Buchstabieren Sie bitte. | How do you spell that? Please spell it. | * | H, A, D, D, A, D. | H, A, D, D, A, D.
+a: Wer ist dein Freund oder deine Freundin? Woher kommt er oder sie? | Who is your friend? Where is he or she from? | das ist / er / sie / mein freund / meine freundin | Das ist Leila. Sie kommt aus Marokko. | This is Leila. She is from Morocco.
+f: You are new in a German course. Stand up and introduce yourself, then the person next to you. | say hello ; your name, and spell it ; where you come from ; where you live ; introduce one other person ; say goodbye | Guten Abend! Ich heiße Samir Haddad, H, A, D, D, A, D. Ich komme aus Ägypten und wohne in Berlin. Und das ist Leila. Sie kommt aus Marokko und wohnt auch in Berlin. Danke und tschüs! | Good evening! My name is Samir Haddad, H, A, D, D, A, D. I'm from Egypt and live in Berlin. And this is Leila. She is from Morocco and also lives in Berlin. Thanks and bye!
+
+== L2
+num: 100
+v: Beruf ; Arbeit ; Job ; Firma ; arbeiten ; studieren ; lernen ; machen ; haben ; leben ; Lehrer ; Lehrerin ; Schüler ; Schülerin ; Student ; Studentin ; Arzt ; Ärztin ; Ingenieur ; Kellner ; Verkäufer ; Verkäuferin ; Mechaniker ; Journalist ; Schauspieler ; Friseur ; Architekt ; Sekretärin ; Praktikum ; Ausbildung ; Schule ; Universität ; Kurs ; verheiratet ; ledig ; geschieden ; Kind ; allein ; zusammen ; Alter ; Jahr ; alt ; jung ; neu ; Zahl ; Telefonnummer ; Adresse ; nicht ; als ; bei ; zwanzig ; dreißig ; hundert
+v+: die Krankenschwester | nurse (woman)
+v+: der Krankenpfleger | nurse (man)
+v+: der Koch | cook (man)
+v+: die Köchin | cook (woman)
+v+: der Informatiker | computer scientist
+v+: arbeitslos | unemployed
+v+: selbstständig | self-employed
+v+: Single | single (not in a relationship)
+v+: von Beruf | by profession
+v+: vierzig | forty
+v+: fünfzig | fifty
+v+: sechzig | sixty
+v+: siebzig | seventy
+v+: achtzig | eighty
+v+: neunzig | ninety
+s: Was sind Sie von Beruf? | What is your profession? | What do you do for a living? | What's your job? | What is your job?
+s: Ich bin Krankenpfleger von Beruf. | I am a nurse by profession. | I'm a nurse by profession.
+s: Sie arbeitet als Verkäuferin. | She works as a shop assistant. | She works as a saleswoman.
+s: Ich mache eine Ausbildung als Koch. | I am training as a cook. | I'm training as a cook. | I'm training to be a cook. | I am doing an apprenticeship as a cook.
+s: Er macht ein Praktikum bei BMW. | He is doing an internship at BMW. | He's doing an internship at BMW.
+s: Ich habe einen Job als Kellnerin. | I have a job as a waitress.
+s: Zurzeit bin ich arbeitslos. | At the moment I am unemployed. | I'm unemployed at the moment. | At the moment I'm unemployed. | I am currently unemployed.
+s: Sind Sie verheiratet? | Are you married?
+s: Nein, ich bin geschieden. | No, I am divorced. | No, I'm divorced.
+s: Wir sind nicht verheiratet, aber wir leben zusammen. | We are not married, but we live together. | We're not married, but we live together. | We aren't married but we live together.
+s: Haben Sie Kinder? | Do you have children? | Do you have any children? | Do you have kids?
+s: Ja, wir haben zwei Kinder. | Yes, we have two children. | Yes, we have two kids.
+s: Mein Sohn ist sieben Jahre alt. | My son is seven years old.
+s: Seid ihr Studenten? | Are you students? | Are you guys students?
+s: Ich lebe allein in Leipzig. | I live alone in Leipzig.
+s: Wie ist Ihre Telefonnummer? | What is your phone number? | What's your phone number?
+s: Meine Nummer ist null eins sieben sechs. | My number is zero one seven six.
+s: Er ist fünfunddreißig Jahre alt. | He is thirty-five years old. | He's thirty-five years old. | He is 35 years old. | He's 35 years old.
+g: Wir ___ Studenten. | sind / seid / ist | We are students. | wir → sind.
+g: Woher ___ ihr? – Aus Rom. | kommt / kommen / kommst | Where are you from? – From Rome. | ihr → -t: ihr kommt.
+g: ___ ihr verheiratet? | Seid / Sind / Bist | Are you two married? | ihr → seid. Only sein does this.
+g: Ich ___ zwei Kinder. | habe / hat / bin | I have two children. | ich habe. In German you *have* children, like in English.
+g: ___ du Kinder? | Hast / Habst / Hat | Do you have children? | du hast: the b disappears.
+g: Sie ___ ein Kind. Sie heißt Eva. | hat / habt / haben | She has one child. Her name is Eva. | er / sie → hat.
+g: Wir sind ___ verheiratet. | nicht / kein / nein | We are not married. | Not + adjective → nicht.
+g: Was sind Sie ___ Beruf? | von / als / bei | What is your profession? | Fixed phrase: von Beruf.
+g: Er arbeitet als ___. | Krankenpfleger / ein Krankenpfleger / der Krankenpfleger | He works as a nurse. | als + job, without an article.
+g: 47 ist ___. | siebenundvierzig / vierundsiebzig / vierzigsieben | 47 is forty-seven. | Small number first: sieben-und-vierzig.
+g: 82 ist ___. | zweiundachtzig / achtundzwanzig / achtzigzwei | 82 is eighty-two. | zwei-und-achtzig: read it from right to left.
+g: Sie ___ in Köln und haben drei Kinder. | leben / lebt / lebst | They live in Cologne and have three children. | they → -en: sie leben. "haben" shows it's they.
+g: Ich bin zwanzig Jahre ___. | alt / Alter / Jahr | I am twenty years old. | … Jahre alt = years old.
+k: A form asks for "Familienstand". What do you write? | ledig / Student / Berlin | Familienstand = are you single, married, divorced …
+k: Someone reads you their number: "fünfundsechzig". You write: | 65 / 56 / 605 | fünf-und-sechzig: five and sixty. The small number is spoken first.
+h: haben = to have
+t: ich | habe | wir | haben
+t: du | hast | ihr | habt
+t: er / sie | hat | sie / Sie | haben
+n: Ich habe zwei Kinder. Hast du Kinder? The b disappears in du **hast** and er **hat**.
+h: sein, all persons
+t: ich | bin | wir | sind
+t: du | bist | ihr | seid
+t: er / sie | ist | sie / Sie | sind
+h: Numbers 21 to 100: back to front
+t: 21 | einundzwanzig | one-and-twenty
+t: 35 | fünfunddreißig | five-and-thirty
+t: 48 | achtundvierzig | eight-and-forty
+t: 67 | siebenundsechzig | seven-and-sixty
+t: 99 | neunundneunzig | nine-and-ninety
+t: 100 | hundert | (ein)hundert
+n: 30 is drei**ß**ig, all the others end in -**z**ig. 60 is sechzig, 70 is siebzig: both lose a bit.
+h: About me
+t: ledig | not married
+t: verheiratet | married
+t: geschieden | divorced
+t: Wir leben zusammen. | We live together.
+t: Ich lebe allein. | I live alone.
+gs: To have | You need *haben* for children, a job, time and later for the past. It is almost regular, but *du* and *er* lose the letter b.
+gx: Ich **habe** zwei Kinder. | I have two children.
+gx: **Hast** du Kinder? | Do you have children?
+gx: Sie **hat** einen Job. | She has a job.
+gq: Er ___ drei Kinder. | hat / habt / habe | *er* loses the b: *er hat*.
+gs: We are, you all are | You know *ich bin* and *du bist*. For a group it is *wir sind*. When you talk to two or more friends, it is *ihr seid*.
+gx: Wir **sind** Studenten. | We are students.
+gx: **Seid** ihr verheiratet? | Are you two married?
+gq: You ask two friends: ___ ihr neu hier? | Seid / Sind / Bist | Two friends are *ihr*, and *ihr* goes with *seid*.
+gs: Numbers go back to front | After twenty, Germans say the small number first. It is like the old English four and twenty. When someone tells you a number, wait for the end before you write.
+gx: **vier**und**zwanzig** | 24
+gx: **drei**und**fünfzig** | 53
+gx: **acht**und**siebzig** | 78
+gq: sechsunddreißig is | 36 / 63 / 306 | six and thirty: 36.
+gr: ich **habe**, du **hast**, er **hat**, wir **haben**
+gr: wir **sind**, ihr **seid**
+gr: 45 = **fünf**und**vierzig**: small number first
+d: In der Mittagspause | Lunch break at a hospital. Nadia is new and sits down with Jan.
+> Jan | Hallo, du bist neu hier, oder? | Hi, you're new here, right?
+> Nadia | Ja, ich bin Nadia. Ich mache hier ein Praktikum. | Yes, I'm Nadia. I'm doing an internship here.
+> Jan | Schön! Ich bin Jan. Ich arbeite hier als Krankenpfleger. | Nice! I'm Jan. I work here as a nurse.
+> Nadia | Und was macht sie? | And what does she do?
+> Jan | Das ist Doktor Vogel. Sie ist Ärztin. | That is Doctor Vogel. She is a doctor.
+> Nadia | Wie alt bist du, Jan? | How old are you, Jan?
+> Jan | Ich bin vierunddreißig. Und du? | I'm thirty-four. And you?
+> Nadia | Dreiundzwanzig. Bist du verheiratet? | Twenty-three. Are you married?
+> Jan | Nein, ich bin geschieden. Aber ich habe eine Tochter. | No, I'm divorced. But I have a daughter.
+> Nadia | Wie alt ist sie? | How old is she?
+> Jan | Sie ist sechs. Und du? Hast du Kinder? | She's six. And you? Do you have children?
+> Nadia | Nein, ich habe keine Kinder. Ich wohne mit Freunden zusammen. | No, I have no children. I live with friends.
+> Jan | Wie ist deine Telefonnummer? | What's your phone number?
+> Nadia | Null eins fünf zwei, sechsundvierzig, achtzehn, neunzig. | Zero one five two, forty-six, eighteen, ninety.
+? What does Jan do? | He is a nurse / He is a doctor / He is an intern | "Ich arbeite hier als Krankenpfleger."
+? How old is Jan? | 34 / 43 / 23 | vierunddreißig = four and thirty = 34.
+? Is Jan married? | No, he is divorced / Yes / No, he is single and has no children | "Ich bin geschieden. Aber ich habe eine Tochter."
+? What is the end of Nadia's number? | 46 18 90 / 64 80 19 / 46 80 90 | sechsundvierzig, achtzehn, neunzig.
+r: Mein Profil | Two profiles from a language exchange website. Read them, then compare.
+> Name: Elif Arslan. Alter: 29 Jahre. | Name: Elif Arslan. Age: 29.
+> Herkunft: Türkei. Wohnort: Stuttgart. | Origin: Turkey. Lives in: Stuttgart.
+> Ich bin Ingenieurin und arbeite bei Bosch. | I'm an engineer and work at Bosch.
+> Ich bin verheiratet und habe einen Sohn. Er ist drei Jahre alt. | I'm married and have a son. He is three years old.
+> Name: Paul Novak. Alter: 41 Jahre. | Name: Paul Novak. Age: 41.
+> Ich komme aus Tschechien und lebe in Dresden. | I'm from the Czech Republic and live in Dresden.
+> Ich bin Koch von Beruf, aber zurzeit arbeite ich nicht. | I'm a cook by profession, but I'm not working at the moment.
+> Ich mache einen Deutschkurs. | I'm doing a German course.
+> Ich bin nicht verheiratet, aber ich lebe nicht allein. | I'm not married, but I don't live alone.
+? Who works at the moment? | Only Elif / Only Paul / Both | Paul: "zurzeit arbeite ich nicht."
+? What is Elif's job? | Engineer / Teacher / Cook | "Ich bin Ingenieurin."
+? What is true about Paul? | He lives with someone / He is married / He lives alone | "Ich lebe nicht allein."
+? How old is Elif's son? | 3 / 29 / 13 | "Er ist drei Jahre alt."
+a: Was machst du beruflich? | What do you do for a living? | ich bin / ich arbeite / ich studiere / ich mache / ich lerne | Ich bin Student und arbeite als Kellner. | I'm a student and work as a waiter.
+a: Wo arbeitest oder studierst du? | Where do you work or study? | bei / in / an / ich arbeite / ich studiere / nicht | Ich studiere in Berlin. | I study in Berlin.
+a: Wie alt bist du? | How old are you? | ich bin / jahre | Ich bin zwanzig Jahre alt. | I'm twenty years old.
+a: Bist du verheiratet? | Are you married? | ja / nein / ich bin | Nein, ich bin ledig. | No, I'm single.
+a: Hast du Kinder? | Do you have children? | ja / nein / ich habe | Nein, ich habe keine Kinder. | No, I have no children.
+a: Wohnst du allein? | Do you live alone? | ja / nein / ich wohne / ich lebe | Nein, ich wohne mit zwei Freunden zusammen. | No, I live with two friends.
+a: Wie ist deine Telefonnummer? | What's your phone number? | * | Null eins sieben sechs, dreiundzwanzig, fünfundvierzig. | Zero one seven six, twenty-three, forty-five.
+a: Was macht dein Freund oder deine Freundin beruflich? | What does your friend do for a living? | er / sie / ist / arbeitet | Er arbeitet als Mechaniker bei Mercedes. | He works as a mechanic at Mercedes.
+f: One minute about you: say it like in a first lesson, without reading. Then write it down as your own profile. | name and age ; where you come from and live ; job or studies ; where you work or study ; family: married, single, children ; one thing you do not do | Ich heiße Nadia und bin dreiundzwanzig Jahre alt. Ich komme aus Ägypten und lebe in Potsdam. Ich studiere Medizin und mache ein Praktikum. Ich bin ledig und habe keine Kinder. Ich wohne nicht allein, ich lebe mit Freunden zusammen. | My name is Nadia and I'm twenty-three. I'm from Egypt and live in Potsdam. I study medicine and I'm doing an internship. I'm single and have no children. I don't live alone, I live with friends.
+
+== L3
+vt: familie
+v: mein ; dein ; auch ; doch ; oder ; Freund ; Freundin
+v+: Arabisch | Arabic
+v+: Spanisch | Spanish
+v+: Französisch | French
+v+: Türkisch | Turkish
+v+: Italienisch | Italian
+v+: Russisch | Russian
+v+: Polnisch | Polish
+v+: Portugiesisch | Portuguese
+v+: tausend | thousand
+v+: die Million | million
+num: 999
+s: Das sind meine Großeltern. | These are my grandparents. | Those are my grandparents.
+s: Meine Tante lebt in Kanada. | My aunt lives in Canada.
+s: Ist das deine Frau? – Nein, das ist meine Schwester. | Is that your wife? – No, that's my sister. | Is that your wife? No, that is my sister.
+s: Wie viele Geschwister hast du? | How many siblings do you have? | How many brothers and sisters do you have?
+s: Ich habe zwei Brüder und eine Schwester. | I have two brothers and one sister. | I have two brothers and a sister.
+s: Welche Sprachen sprichst du? | Which languages do you speak? | What languages do you speak?
+s: Ich spreche Arabisch, Englisch und ein bisschen Deutsch. | I speak Arabic, English and a little German. | I speak Arabic, English and a bit of German.
+s: Meine Mutter spricht sehr gut Französisch. | My mother speaks very good French. | My mother speaks French very well.
+s: Sprecht ihr zu Hause Türkisch? | Do you speak Turkish at home? | Do you guys speak Turkish at home?
+s: Kommst du nicht aus Berlin? – Doch! | Aren't you from Berlin? – Yes, I am! | You're not from Berlin? – Yes, I am! | Don't you come from Berlin? – Yes, I do!
+s: Hast du keine Kinder? – Doch, ich habe einen Sohn. | Don't you have children? – Yes, I have a son. | Do you have no children? – Yes, I have a son.
+s: Mein Opa ist achtundsiebzig Jahre alt. | My grandpa is seventy-eight years old. | My grandpa is 78 years old. | My grandfather is seventy-eight years old.
+s: Was macht dein Onkel beruflich? | What does your uncle do for a living? | What does your uncle do for work?
+s: Unsere Stadt hat dreihunderttausend Einwohner. | Our city has three hundred thousand inhabitants. | Our city has 300,000 inhabitants.
+g: Das ist ___ Oma. | meine / mein / meinen | That is my grandma. | die Oma → meine.
+g: Das sind ___ Eltern. | meine / mein / meinen | Those are my parents. | Plural → meine.
+g: Wie heißt ___ Bruder? | dein / deine / deinen | What is your brother's name? | der Bruder → dein.
+g: ___ ihr Englisch? | Sprecht / Sprichst / Sprechen | Do you all speak English? | ihr keeps the e: ihr sprecht. Only du and er change to i.
+g: Mein Vater ___ drei Sprachen. | spricht / sprecht / sprichst | My father speaks three languages. | er / sie: e → i: spricht.
+g: ___ Sprachen sprichst du? | Welche / Wie / Wer | Which languages do you speak? | which + plural → welche.
+g: Wie ___ Geschwister hast du? | viele / viel / alt | How many siblings do you have? | Things you can count → wie viele.
+g: Bist du nicht müde? – ___, sehr müde! | Doch / Ja / Nein | Aren't you tired? – Yes I am, very! | A question with nicht, and you disagree → doch.
+g: Hast du keine Geschwister? – ___, ich bin allein. | Nein / Doch / Ja | Don't you have siblings? – No, I'm an only child. | You agree with the "no" → nein.
+g: 250 ist zweihundert___. | fünfzig / fünfzehn / fünf | 250 | Hundreds first, then the rest: zweihundert-fünfzig.
+k: Someone asks: "Sprichst du kein Deutsch?" You do speak a little. | Doch, ein bisschen! / Ja, ein bisschen! / Nein, ein bisschen! | Against a "no" question, only doch works. Germans smile when learners get this right.
+h: Languages: country + isch
+t: Arabisch | Spanisch | Türkisch
+t: Italienisch | Russisch | Polnisch
+t: Französisch | Deutsch | Portugiesisch
+h: How well do you speak it?
+t: sehr gut | very well
+t: gut | well
+t: ein bisschen | a little
+t: nicht so gut | not so well
+t: gar nicht | not at all
+h: Big numbers
+t: 100 | (ein)hundert | 250 | zweihundertfünfzig
+t: 1.000 | (ein)tausend | 3.700 | dreitausendsiebenhundert
+t: 100.000 | hunderttausend | 1.000.000 | eine Million
+n: German writes a dot where English writes a comma: 1.000. And it is all one long word.
+gs: Speaking changes its vowel | *sprechen* means to speak. For you and he, the E turns into an I. With I, we and you all, nothing changes.
+gx: Ich **spreche** Arabisch. | I speak Arabic.
+gx: **Sprichst** du Englisch? | Do you speak English?
+gx: Sie **spricht** drei Sprachen. | She speaks three languages.
+gq: Mein Bruder ___ Spanisch. | spricht / sprecht / sprech | *er* changes E to I: *er spricht*.
+gr: du spr**i**chst, er spr**i**cht, but ihr spr**e**cht
+d: Das Familienfoto | Mia shows Omar a photo on her phone.
+> Omar | Wer ist das? Ist das deine Mutter? | Who is that? Is that your mother?
+> Mia | Nein, das ist meine Tante Ines. | No, that's my aunt Ines.
+> Omar | Und der Mann hier, ist das dein Vater? | And the man here, is that your father?
+> Mia | Ja! Und das sind meine Großeltern. | Yes! And those are my grandparents.
+> Omar | Hast du keine Geschwister? | Don't you have any siblings?
+> Mia | Doch! Ich habe zwei Brüder, Leo und Finn. | Yes, I do! I have two brothers, Leo and Finn.
+> Omar | Deine Familie ist groß. Wo leben sie? | Your family is big. Where do they live?
+> Mia | Meine Eltern leben in Bremen. Tante Ines lebt in Portugal. | My parents live in Bremen. Aunt Ines lives in Portugal.
+> Omar | Sprichst du Portugiesisch? | Do you speak Portuguese?
+> Mia | Nur ein bisschen. Aber mein Bruder Leo spricht sehr gut Portugiesisch. | Only a little. But my brother Leo speaks very good Portuguese.
+> Omar | Ist er verheiratet? | Is he married?
+> Mia | Ja, seine Frau kommt aus Lissabon. | Yes, his wife is from Lisbon.
+? Who is Ines? | Mia's aunt / Mia's mother / Mia's sister | "Das ist meine Tante Ines."
+? How many brothers does Mia have? | Two / None / Three | "Doch! Ich habe zwei Brüder."
+? Who speaks very good Portuguese? | Leo / Mia / Finn | "Mein Bruder Leo spricht sehr gut Portugiesisch."
+? Where do Mia's parents live? | In Bremen / In Portugal / In Lisbon | "Meine Eltern leben in Bremen."
+r: Meine Familie | A learner writes about their family in the course forum.
+> Meine Familie ist groß und international. | My family is big and international.
+> Mein Vater kommt aus Tunesien, meine Mutter kommt aus Italien. | My father is from Tunisia, my mother is from Italy.
+> Zu Hause sprechen wir Italienisch und Französisch. | At home we speak Italian and French.
+> Ich habe eine Schwester, sie heißt Amira. | I have a sister, her name is Amira.
+> Amira ist achtundzwanzig und arbeitet als Architektin in Genf. | Amira is twenty-eight and works as an architect in Geneva.
+> Sie ist verheiratet und hat ein Baby. | She is married and has a baby.
+> Mein Großvater ist zweiundneunzig Jahre alt. | My grandfather is ninety-two years old.
+> Er spricht vier Sprachen, aber kein Deutsch. | He speaks four languages, but no German.
+? Where is the writer's mother from? | Italy / Tunisia / Switzerland | "Meine Mutter kommt aus Italien."
+? How old is the grandfather? | 92 / 29 / 82 | zweiundneunzig = two and ninety.
+? What is true about Amira? | She has a child / She is not married / She lives in Tunisia | "Sie ist verheiratet und hat ein Baby."
+a: Hast du Geschwister? | Do you have siblings? | ja / nein / ich habe | Ja, ich habe eine Schwester und zwei Brüder. | Yes, I have one sister and two brothers.
+a: Wie heißen deine Eltern? | What are your parents' names? | mein vater / meine mutter / sie heißen / meine eltern | Mein Vater heißt Hassan und meine Mutter heißt Mona. | My father's name is Hassan and my mother's is Mona.
+a: Wo lebt deine Familie? | Where does your family live? | in / familie | Meine Familie lebt in Kairo. | My family lives in Cairo.
+a: Was macht deine Mutter oder dein Vater beruflich? | What does your mother or father do for a living? | er / sie / mein vater / meine mutter / ist | Meine Mutter ist Lehrerin. | My mother is a teacher.
+a: Welche Sprachen sprichst du? | Which languages do you speak? | ich spreche / arabisch / englisch / deutsch | Ich spreche Arabisch, Englisch und ein bisschen Deutsch. | I speak Arabic, English and a little German.
+a: Sprichst du kein Deutsch? | Don't you speak any German? | doch | Doch, ich spreche ein bisschen Deutsch! | Yes I do, I speak a little German!
+a: Wie alt ist dein Opa oder deine Oma? | How old is your grandpa or grandma? | jahre / ist / er / sie / habe | Meine Oma ist einundachtzig Jahre alt. | My grandma is eighty-one years old.
+f: Take a family photo (or imagine one) and explain who is who. | four people: Das ist … ; how old they are ; where they live ; what they do ; which languages they speak | Das ist meine Familie. Das ist mein Vater, er ist fünfundfünfzig und arbeitet als Ingenieur. Das ist meine Mutter, sie ist Lehrerin. Meine Schwester heißt Leila. Sie ist verheiratet und lebt in Dubai. Mein Bruder ist achtzehn, er spricht sehr gut Englisch. Und das bin ich! | This is my family. This is my father, he is fifty-five and works as an engineer. This is my mother, she's a teacher. My sister's name is Leila. She's married and lives in Dubai. My brother is eighteen, he speaks very good English. And that's me!
+
+== L4
+vt: wohnen
+v+: die Küche | kitchen
+v+: neu | new
+v+: wie viel | how much
+v+: gemütlich | cosy
+v+: das Kissen | cushion
+s: Entschuldigung, was kostet das Regal? | Excuse me, how much is the shelf? | Excuse me, what does the shelf cost? | Excuse me, how much does the shelf cost?
+s: Es kostet nur neunundvierzig Euro. | It costs only forty-nine euros. | It only costs forty-nine euros. | It costs only 49 euros. | It only costs 49 euros.
+s: Das ist aber günstig! | That's really cheap! | That is really cheap! | That's a good price!
+s: Brauchen Sie Hilfe? | Do you need help? | Do you need any help?
+s: Ja, bitte. Ich suche einen Stuhl. | Yes, please. I'm looking for a chair. | Yes, please. I am looking for a chair.
+s: Der Sessel ist bequem, aber zu groß. | The armchair is comfortable, but too big.
+s: Wie finden Sie die Lampe hier? | What do you think of the lamp here? | How do you find the lamp here?
+s: Ich finde sie modern und praktisch. | I think it is modern and practical. | I think it's modern and practical. | I find it modern and practical.
+s: Der Spiegel ist schön. Er kostet 35 Euro. | The mirror is nice. It costs 35 euros. | The mirror is beautiful. It costs 35 euros.
+s: Welche Farbe hat das Sofa? | What colour is the sofa? | What color is the sofa?
+s: Es ist dunkelgrün. | It is dark green. | It's dark green.
+s: Das Bett ist zwei Meter lang. | The bed is two metres long. | The bed is two meters long.
+s: Der Schrank ist ein Sonderangebot. | The wardrobe is a special offer. | The wardrobe is on special offer.
+s: Heute kostet er nur 199 Euro. | Today it costs only 199 euros. | Today it only costs 199 euros.
+g: ___ Sessel ist sehr bequem. | Der / Die / Das | The armchair is very comfortable. | der Sessel: most -el words are der.
+g: ___ Regal ist billig. | Das / Der / Die | The shelf is cheap. | das Regal.
+g: ___ Teppich ist hässlich. | Der / Das / Die | The carpet is ugly. | der Teppich: -ich is der.
+g: ___ Betten sind neu. | Die / Das / Der | The beds are new. | Plural is always die.
+g: Der Spiegel ist teuer. ___ kostet 200 Euro. | Er / Es / Sie | The mirror is expensive. It costs 200 euros. | der Spiegel → er, even though English says it.
+g: Wie findest du die Farbe? – Ich finde ___ schön. | sie / es / er | How do you like the colour? – I like it. | die Farbe → sie.
+g: Was ___ die Stühle? | kosten / kostet / kostest | How much are the chairs? | More than one → kosten.
+g: Der Tisch ist ___ klein. Wir sind sechs Personen. | zu / kein / nie | The table is too small. There are six of us. | zu = more than is good.
+g: Das Bild ist nicht billig, es ist sehr ___. | teuer / günstig / klein | The picture isn't cheap, it's very expensive. | teuer is the opposite of billig.
+g: Die Wand ist nicht dunkel, sie ist ___. | hell / kurz / alt | The wall isn't dark, it's light. | hell and dunkel are a pair.
+k: The shop assistant asks "Kann ich Ihnen helfen?" You only want to look. | Danke, ich schaue nur. / Nein! / Ich helfe Ihnen. | Polite and normal in every shop. They'll leave you in peace.
+h: Asking about prices
+t: one thing | Was kostet der Tisch? | Er kostet 80 Euro.
+t: several things | Was kosten die Stühle? | Sie kosten 80 Euro.
+t: you like it | Das ist günstig! | Das ist ein gutes Angebot.
+t: you don't | Das ist zu teuer. | Haben Sie etwas Billigeres?
+n: 19,99 € is spoken: neunzehn Euro neunundneunzig.
+h: Opposites: learn them in pairs
+t: groß | klein | big, small
+t: lang | kurz | long, short
+t: teuer | billig | expensive, cheap
+t: schön | hässlich | beautiful, ugly
+t: hell | dunkel | light, dark
+t: neu | alt | new, old
+gs: Give your opinion | To say what you think of something, use *finden*. First the thing, then your word for it. Too much is *zu*, very is *sehr*.
+gx: Wie **findest** du den Tisch? | What do you think of the table?
+gx: Ich **finde** ihn schön. | I think it's nice.
+gx: Die Lampe ist **zu** teuer. | The lamp is too expensive.
+gq: The sofa is much bigger than your room. It is | zu groß / sehr schön / zu billig | *zu groß*: more than is good.
+gr: Ich **finde** das schön. **zu** teuer = too expensive
+d: Im Möbelhaus | Sara and Ben need furniture. A shop assistant comes over.
+> Verkäufer | Guten Tag! Brauchen Sie Hilfe? | Hello! Do you need help?
+> Sara | Ja, bitte. Was kostet das Sofa hier? | Yes, please. How much is this sofa?
+> Verkäufer | Das Sofa kostet 799 Euro. | The sofa costs 799 euros.
+> Sara | Oh, das ist sehr teuer! | Oh, that's very expensive!
+> Verkäufer | Und wie finden Sie das Sofa dort? Es ist ein Sonderangebot. | And what do you think of the sofa over there? It's a special offer.
+> Ben | Das finde ich hässlich. Es ist braun! | I think it's ugly. It's brown!
+> Sara | Nein, es ist schön und praktisch. Was kostet es? | No, it's nice and practical. How much is it?
+> Verkäufer | Nur 249 Euro. | Only 249 euros.
+> Ben | Hm, das ist wirklich günstig. | Hm, that is really cheap.
+> Sara | Wie lang ist es? | How long is it?
+> Verkäufer | Zwei Meter zehn. | Two metres ten.
+> Ben | Oh nein, das ist zu lang. Unser Wohnzimmer ist klein. | Oh no, that's too long. Our living room is small.
+? How much is the first sofa? | 799 euros / 249 euros / 210 euros | siebenhundertneunundneunzig Euro.
+? Why doesn't Ben like the second sofa? | It is brown / It is too expensive / It is old | "Es ist braun!"
+? What is the problem at the end? | It is too long / It is too small / It is sold | "Das ist zu lang. Unser Wohnzimmer ist klein."
+r: Zu verkaufen | Small ads on a neighbourhood board. You need a table and have 60 euros.
+> Tisch, weiß, modern, ein Meter zwanzig lang, 85 Euro. | Table, white, modern, one metre twenty long, 85 euros.
+> Tisch aus Holz, alt, aber sehr schön, 50 Euro. | Wooden table, old but very nice, 50 euros.
+> Vier Stühle, schwarz, zusammen nur 40 Euro. | Four chairs, black, only 40 euros together.
+> Lampe, klein und praktisch, 12 Euro. Sie ist neu! | Lamp, small and practical, 12 euros. It's new!
+> Großer Teppich, blau und grau, drei Meter lang, 70 Euro. | Large rug, blue and grey, three metres long, 70 euros.
+> Bett, neunzig Zentimeter breit, für Kinder, 30 Euro. | Bed, ninety centimetres wide, for children, 30 euros.
+? Which table can you afford? | The wooden one / The white one / Both | "Tisch aus Holz … 50 Euro."
+? What do you know about the lamp? | It is new / It is old / It is big | "Sie ist neu!" die Lampe → sie.
+? Who is the bed for? | Children / Two adults / Dogs | "für Kinder"
+a: Was brauchst du für deine Wohnung? | What do you need for your flat? | ich brauche / einen / eine / ein | Ich brauche einen Schreibtisch und eine Lampe. | I need a desk and a lamp.
+a: Wie findest du dein Bett? | What do you think of your bed? | ich finde / es ist / es | Ich finde es bequem, aber zu klein. | I find it comfortable but too small.
+a: Welche Farbe hat dein Sofa oder dein Stuhl? | What colour is your sofa or chair? | es ist / er ist / ist / rot / blau / grau / schwarz / weiß / braun / grün | Mein Sofa ist grau. | My sofa is grey.
+a: Was kostet ein Kaffee in deiner Stadt? | What does a coffee cost in your city? | euro / kostet | Ein Kaffee kostet drei Euro fünfzig. | A coffee costs three euros fifty.
+a: Was ist deine Lieblingsfarbe? | What is your favourite colour? | rot / blau / grün / gelb / schwarz / weiß / meine lieblingsfarbe / lila / rosa / orange / braun | Meine Lieblingsfarbe ist Blau. | My favourite colour is blue.
+a: Das Sofa kostet zweitausend Euro. Was sagst du? | The sofa costs two thousand euros. What do you say? | teuer / zu / viel | Oh, das ist zu teuer! | Oh, that's too expensive!
+f: You are in a furniture shop. Play both people: the customer and the assistant. | say hello and ask for help ; ask what something costs ; say what you think of it ; ask about the colour or the size ; say if it is too expensive ; decide and say thank you | Guten Tag! Ich brauche einen Tisch. Was kostet der Tisch hier? – Er kostet 120 Euro. – Hm, das ist zu teuer. Und der Tisch dort? – Er kostet nur 60 Euro. – Das ist günstig! Ich finde ihn sehr schön. Wie lang ist er? – Ein Meter vierzig. – Super, den nehme ich. Danke! | Hello! I need a table. How much is this table? – It costs 120 euros. – Hm, that's too expensive. And the table over there? – It only costs 60 euros. – That's cheap! I think it's very nice. How long is it? – One metre forty. – Great, I'll take it. Thank you!
+
+== L5
+v+: der Fotoapparat | camera (for photos only)
+vt: dinge
+v: Farbe ; neu ; alt
+v+: aus | made of; from
+v+: das Leder | leather
+v+: der Stoff | fabric
+v+: die Kerze | candle
+v+: der Vorname | first name
+v+: das Geburtsdatum | date of birth
+v+: das Land | country
+s: Entschuldigung, wie heißt das auf Deutsch? | Excuse me, what's that called in German? | Excuse me, what is that called in German?
+s: Das ist ein Regenschirm. | That is an umbrella. | That's an umbrella. | This is an umbrella.
+s: Noch einmal, bitte. | Once more, please. | One more time, please. | Again, please.
+s: Sprechen Sie bitte langsam. | Please speak slowly. | Speak slowly, please.
+s: Ist das eine Kamera? – Nein, das ist keine Kamera. | Is that a camera? – No, that's not a camera. | Is that a camera? No, that is not a camera.
+s: Die Tasche ist aus Leder. | The bag is made of leather. | The bag is leather.
+s: Die Kette ist nicht rund, sie ist eckig. | The necklace isn't round, it's square. | The necklace is not round, it is angular. | The necklace is not round, it's square.
+s: Hast du einen Bleistift für mich? | Do you have a pencil for me?
+s: Hier ist mein Schlüssel. Er ist alt und schwer. | Here is my key. It is old and heavy. | Here's my key. It's old and heavy.
+s: Vielen Dank für die Hilfe! | Thank you very much for the help! | Many thanks for the help! | Thanks a lot for the help!
+s: Bitte, gern! | You're welcome! | You are welcome!
+s: Die Flasche ist aus Glas. | The bottle is made of glass. | The bottle is glass.
+s: Schreiben Sie bitte Ihren Namen. | Please write your name. | Write your name, please.
+s: Was bedeutet das Wort? | What does the word mean?
+g: Das ist ___ Uhr. | eine / ein / einen | That is a watch. | die Uhr → eine.
+g: Das ist ___ Handy. | ein / eine / einer | That is a mobile phone. | das Handy → ein.
+g: Das ist ___ Kugelschreiber, das ist ein Bleistift. | kein / keine / nicht | That's not a pen, it's a pencil. | der Kugelschreiber → kein.
+g: Das sind ___ Streichhölzer. | keine / kein / nicht | Those are not matches. | Plural → keine.
+g: Das ist ein Buch. ___ Buch ist interessant. | Das / Ein / Die | That is a book. The book is interesting. | Second time → das Buch.
+g: Die Brille ist aus ___. | Plastik / rund / leicht | The glasses are made of plastic. | aus + material, no article.
+g: Das Glas ist ___ eckig, es ist rund. | nicht / kein / keine | The glass isn't square, it's round. | Adjective → nicht.
+g: Wie ___ das auf Deutsch? | heißt / ist / macht | What's that called in German? | heißen = to be called, also for things.
+g: Können Sie das bitte ___? | wiederholen / verstehen / heißen | Can you repeat that, please? | wiederholen = to repeat.
+g: Die Tasche ist nicht schwer, sie ist ___. | leicht / eckig / alt | The bag isn't heavy, it's light. | leicht: light, and also easy.
+k: A German speaks far too fast. What helps most? | Bitte langsam, ich lerne Deutsch. / Ich verstehe Sie sehr gut. / Auf Wiedersehen! | Say it with a smile. Almost everyone slows down.
+h: Three sentences that save you
+t: Wie heißt das auf Deutsch? | What's that called in German?
+t: Noch einmal, bitte. | Once more, please.
+t: Bitte langsam. | Slowly, please.
+h: Describe a thing
+t: colour | Es ist rot.
+t: shape | Es ist rund. Es ist eckig.
+t: material | Es ist aus Holz, Glas, Metall, Plastik, Leder.
+t: weight | Es ist leicht. Es ist schwer.
+h: Words on every form
+t: Name, Nachname | surname
+t: Vorname | first name
+t: Straße, Hausnummer | street, house number
+t: Postleitzahl (PLZ), Ort | postcode, town
+t: Geburtsdatum | date of birth
+t: Staatsangehörigkeit | nationality
+gs: Made of | To say what a thing is made of, use *aus* and the material. There is no word for a or the in front of it.
+gx: Der Tisch ist **aus Holz**. | The table is made of wood.
+gx: Die Flasche ist **aus Plastik**. | The bottle is made of plastic.
+gq: The glasses are made of metal. | Die Brille ist aus Metall. / Die Brille ist Metall aus. / Die Brille ist von ein Metall. | *aus* and then only the material.
+gr: made of = **aus** + material
+d: Im Fundbüro | Yusuf has lost his bag on the train. He is at the lost property office.
+> Frau Krüger | Guten Tag. Was suchen Sie? | Hello. What are you looking for?
+> Yusuf | Guten Tag. Ich suche eine Tasche. | Hello. I'm looking for a bag.
+> Frau Krüger | Wie ist die Tasche? Groß oder klein? | What is the bag like? Big or small?
+> Yusuf | Sie ist klein und schwarz. | It is small and black.
+> Frau Krüger | Ist sie aus Leder? | Is it made of leather?
+> Yusuf | Entschuldigung, was ist Leder? | Sorry, what is Leder?
+> Frau Krüger | Meine Schuhe hier, die sind aus Leder. | My shoes here, they are made of leather.
+> Yusuf | Ah! Nein, sie ist nicht aus Leder. Sie ist aus Stoff. | Ah! No, it isn't leather. It's fabric.
+> Frau Krüger | Und was ist in der Tasche? | And what is in the bag?
+> Yusuf | Ein Buch, eine Brille und ein, ähm … Wie heißt das auf Deutsch? | A book, glasses and a, um … What's this called in German?
+> Frau Krüger | Das ist ein Regenschirm. | That's an umbrella.
+> Yusuf | Ja, genau! Ein Regenschirm. Er ist blau. | Yes, exactly! An umbrella. It's blue.
+> Frau Krüger | Einen Moment … Ist das die Tasche? | One moment … Is this the bag?
+> Yusuf | Ja! Super, vielen Dank! | Yes! Great, thank you very much!
+? What is the bag made of? | Fabric / Leather / Plastic | "Sie ist aus Stoff."
+? What is NOT in the bag? | A mobile phone / A book / An umbrella | A book, glasses and an umbrella are.
+? What colour is the umbrella? | Blue / Black / Brown | "Er ist blau." The bag is black.
+? Which word did Yusuf not know? | Regenschirm / Tasche / Buch | He asks: "Wie heißt das auf Deutsch?"
+r: Aus dem Online-Shop | Product texts. Which thing fits which person?
+> Die Uhr „Nord“: rund, aus Metall, sehr leicht. 89 Euro. | The "Nord" watch: round, metal, very light. 89 euros.
+> Die Tasche „City“: aus Leder, braun, für Laptop und Bücher. 120 Euro. | The "City" bag: leather, brown, for laptop and books. 120 euros.
+> Die Flasche „Aqua“: kein Plastik! Sie ist aus Glas. 18 Euro. | The "Aqua" bottle: no plastic! It is made of glass. 18 euros.
+> Der Regenschirm „Mini“: klein, praktisch, nur 200 Gramm schwer. 15 Euro. | The "Mini" umbrella: small, practical, weighs only 200 grams. 15 euros.
+> Das Heft „Natur“: aus altem Papier, grün oder blau. 3 Euro. | The "Natur" notebook: made of old paper, green or blue. 3 euros.
+> Bestellen Sie heute! Die Produkte sind neu im Shop. | Order today! The products are new in the shop.
+? Which product is good for someone who hates plastic? | The bottle / The umbrella / The watch | "Kein Plastik! Sie ist aus Glas."
+? What fits in the bag? | A laptop and books / Only a phone / An umbrella | "für Laptop und Bücher"
+? How heavy is the umbrella? | 200 grams / 15 grams / It doesn't say | "nur 200 Gramm schwer"
+a: Was ist in deiner Tasche? | What is in your bag? | ein / eine / mein / meine | Mein Handy, ein Schlüssel und eine Flasche Wasser. | My phone, a key and a bottle of water.
+a: Welche Farbe hat dein Handy? | What colour is your phone? | schwarz / weiß / blau / es ist / rot / grün / grau / rosa | Es ist schwarz. | It's black.
+a: Ist dein Tisch aus Holz? | Is your table made of wood? | ja / nein / aus | Ja, er ist aus Holz. | Yes, it's made of wood.
+a: Hast du eine Brille? | Do you have glasses? | ja / nein / ich habe | Nein, ich habe keine Brille. | No, I don't have glasses.
+a: Du verstehst ein Wort nicht. Was sagst du? | You don't understand a word. What do you say? | wiederholen / noch einmal / langsam / verstehe / was bedeutet / was ist / wie | Entschuldigung, können Sie das bitte wiederholen? | Excuse me, can you repeat that, please?
+a: Beschreib deinen Schlüssel oder deine Uhr. | Describe your key or your watch. | er ist / sie ist / ist / aus | Meine Uhr ist rund und aus Metall. | My watch is round and made of metal.
+f: Pick three things on your table. Describe each one without saying its name first, like a riddle. Say the name at the end. | colour ; shape ; material ; heavy or light ; what it is not ; its name | Es ist klein und eckig. Es ist schwarz und aus Glas und Metall. Es ist nicht schwer. Es ist kein Buch. Es ist mein Handy! Und das hier ist lang und dünn. Es ist aus Plastik, und ich schreibe damit. Es ist ein Kugelschreiber. | It's small and rectangular. It's black and made of glass and metal. It isn't heavy. It's not a book. It's my phone! And this here is long and thin. It's made of plastic and I write with it. It's a pen.
+
+== L6
+vt: buero
+v: Computer ; Laptop ; Handy ; Formular
+v+: das Passwort | password
+v+: die Datei | file (computer)
+v+: das Papier | paper
+v+: besetzt | busy (phone), occupied
+v+: Auf Wiederhören | goodbye (on the phone)
+s: Guten Tag, hier ist Omar Said. | Hello, this is Omar Said. | Good day, this is Omar Said.
+s: Ist Frau Lange da? | Is Ms Lange there? | Is Ms Lange in? | Is Mrs Lange there?
+s: Nein, sie hat gerade Mittagspause. | No, she is on her lunch break right now. | No, she's on her lunch break right now. | No, she has her lunch break right now.
+s: Einen Moment, bitte. | One moment, please. | Just a moment, please.
+s: Ich rufe später noch einmal an. | I'll call again later. | I will call again later. | I'll call back later.
+s: Danke für Ihren Anruf. Auf Wiederhören! | Thanks for your call. Goodbye! | Thank you for your call. Goodbye!
+s: Der Computer ist kaputt. Ich brauche einen Laptop. | The computer is broken. I need a laptop.
+s: Wo ist die Maus? Ich finde sie nicht. | Where is the mouse? I can't find it. | Where's the mouse? I can't find it.
+s: Haben Sie einen Termin? | Do you have an appointment?
+s: Ich habe keinen Drucker zu Hause. | I don't have a printer at home. | I have no printer at home.
+s: Wir haben drei Drucker, aber kein Papier. | We have three printers but no paper. | We have three printers, but no paper.
+s: Wie viele Kollegen hast du? | How many colleagues do you have?
+s: Schreiben Sie mir bitte eine E-Mail. | Please write me an e-mail. | Please send me an e-mail. | Please write me an email.
+s: Meine E-Mail-Adresse ist nadia at web Punkt de. | My e-mail address is nadia at web dot de. | My email address is nadia at web dot de.
+g: Ich brauche ___ Stift. | einen / ein / eine | I need a pen. | der Stift gets the action: ein → einen.
+g: Hast du ___ Kalender? | einen / ein / eine | Do you have a calendar? | der Kalender → einen Kalender.
+g: Ich suche ___ Handy. | das / den / der | I'm looking for the mobile. | das stays das.
+g: Wir brauchen ___ Rechnung. | die / den / der | We need the invoice. | die stays die.
+g: Er hat ___ Termin heute. | keinen / kein / keine | He has no appointment today. | der Termin → keinen.
+g: Ich habe ___ Zeit. | keine / keinen / kein | I have no time. | die Zeit → keine.
+g: ein Stift, drei ___ | Stifte / Stiften / Stifts | one pen, three pens | der Stift, die Stifte: plural with -e.
+g: ein Handy, zwei ___ | Handys / Handyen / Handy | one phone, two phones | Words from English mostly take -s.
+g: eine Lampe, fünf ___ | Lampen / Lampes / Lampe | one lamp, five lamps | Words ending in -e take -n.
+g: ein Buch, zehn ___ | Bücher / Buchs / Buchen | one book, ten books | das Buch, die Bücher: dots plus -er.
+g: ___ Chef ist nett. | Der / Den / Das | The boss is nice. | The boss does it → der.
+g: Kennst du ___ Chef? | den / der / das | Do you know the boss? | You know him, he gets it → den.
+k: You call a company and someone answers. How do you start? | Guten Tag, mein Name ist Said. Ist Frau Lange da? / Hallo, wer bist du? / Ja? | On the phone Germans say their name first. Not saying it feels rude.
+h: On the phone
+t: you start | Guten Tag, hier ist … / mein Name ist …
+t: you ask | Kann ich bitte Frau Lange sprechen?
+t: they are away | Er ist leider nicht da. Sie ist in der Pause.
+t: you end | Danke. Auf Wiederhören!
+h: Plural: the best guesses
+t: ends in -e | + n | die Lampe, die Lampen
+t: English words | + s | das Büro, die Büros
+t: short der words | + e | der Tisch, die Tische
+t: many das words | ¨ + er | das Buch, die Bücher
+t: ends in -er, -en | nothing | der Drucker, die Drucker
+t: woman with -in | + nen | die Kollegin, die Kolleginnen
+h: Who gets it? Accusative
+t: | der | das | die | plural
+t: the | **den** Stift | das Buch | die Maus | die Stifte
+t: a | **einen** Stift | ein Buch | eine Maus | Stifte
+t: no | **keinen** Stift | kein Buch | keine Maus | keine Stifte
+gs: The verbs that hand over | Some verbs almost always need somebody or something on the other side: have, need, look for, buy, find, see. After them, a *der* word becomes *den* or *einen*.
+gx: Ich **habe einen** Termin. | I have an appointment.
+gx: Ich **suche den** Schlüssel. | I'm looking for the key.
+gx: Wir **brauchen eine** Rechnung. | We need an invoice.
+gq: Ich brauche ___ Computer. | einen / ein / der | *der Computer* gets it: *einen Computer*.
+gr: haben, brauchen, suchen, finden: **den**, **einen**, **keinen**
+d: Ein Anruf im Büro | Omar calls a company. Ms Brandt answers.
+> Frau Brandt | Firma Lindner, Brandt, guten Tag! | Lindner company, Brandt speaking, hello!
+> Omar | Guten Tag, mein Name ist Said. Ist Herr Lindner da? | Hello, my name is Said. Is Mr Lindner there?
+> Frau Brandt | Nein, er hat leider einen Termin. | No, unfortunately he has an appointment.
+> Omar | Ach so. Ich brauche eine Rechnung für den Drucker. | I see. I need an invoice for the printer.
+> Frau Brandt | Kein Problem. Haben Sie eine Kundennummer? | No problem. Do you have a customer number?
+> Omar | Ja, einen Moment … vier sieben zwei, neun acht. | Yes, one moment … four seven two, nine eight.
+> Frau Brandt | Danke. Und wie ist Ihre E-Mail-Adresse? | Thank you. And what is your e-mail address?
+> Omar | said at post Punkt de. | said at post dot de.
+> Frau Brandt | Gut. Ich schreibe Ihnen heute eine E-Mail. | Good. I'll write you an e-mail today.
+> Omar | Vielen Dank! Auf Wiederhören. | Thank you very much! Goodbye.
+> Frau Brandt | Auf Wiederhören, Herr Said. | Goodbye, Mr Said.
+? Why can't Omar talk to Mr Lindner? | He has an appointment / He is ill / He is on holiday | "Er hat leider einen Termin."
+? What does Omar need? | An invoice / A new printer / An appointment | "Ich brauche eine Rechnung für den Drucker."
+? What is his customer number? | 47298 / 42798 / 47289 | vier sieben zwei, neun acht.
+? How will he get the invoice? | By e-mail / By post / He collects it | "Ich schreibe Ihnen heute eine E-Mail."
+r: Nachrichten | Messages on Lea's phone at work. Who needs what?
+> Hallo Lea, der Drucker ist kaputt. Hast du die Nummer vom Service? Tim | Hi Lea, the printer is broken. Do you have the number of the service? Tim
+> Liebe Frau Sommer, ich habe heute leider keine Zeit. Haben Sie am Montag einen Termin? Viele Grüße, Jonas Weber | Dear Ms Sommer, unfortunately I have no time today. Do you have an appointment on Monday? Kind regards, Jonas Weber
+> Lea, wo bist du? Wir haben jetzt Pause! | Lea, where are you? We're on our break now!
+> Hi, ich brauche den Schlüssel für Büro 12. Hast du ihn? Danke, Kim | Hi, I need the key for office 12. Do you have it? Thanks, Kim
+> Hallo Schatz, wir haben kein Brot. Kaufst du eins? Kuss | Hi darling, we have no bread. Will you buy some? Kiss
+> Guten Tag, Ihre Rechnung ist da. Sie finden sie im Kundenportal. | Hello, your invoice is here. You can find it in the customer portal.
+? What does Tim need? | A phone number / A printer / A key | "Hast du die Nummer vom Service?"
+? What does Mr Weber want? | A different day / More money / A break | He has no time today and asks about Monday.
+? Who is not writing about work? | The person who needs bread / Kim / Tim | "Hallo Schatz" is a message from home.
+a: Hast du einen Computer zu Hause? | Do you have a computer at home? | ja / nein / ich habe | Ja, ich habe einen Laptop. | Yes, I have a laptop.
+a: Was brauchst du heute für die Arbeit oder den Kurs? | What do you need today for work or the course? | ich brauche / einen / eine / ein | Ich brauche einen Stift und ein Heft. | I need a pen and an exercise book.
+a: Wie viele Kollegen oder Freunde hast du? | How many colleagues or friends do you have? | ich habe / viele / kollegen / freunde | Ich habe zehn Kollegen. | I have ten colleagues.
+a: Wie ist deine E-Mail-Adresse? | What's your e-mail address? | at / ist / punkt | Meine E-Mail-Adresse ist samir at web Punkt de. | My e-mail address is samir at web dot de.
+a: Guten Tag, Firma Lindner. Was kann ich für Sie tun? | Hello, Lindner company. What can I do for you? | mein name ist / hier ist / ich brauche / ich suche / guten tag | Guten Tag, hier ist Samir Haddad. Ich brauche einen Termin. | Hello, this is Samir Haddad. I need an appointment.
+a: Er ist leider nicht da. Was sagst du? | Unfortunately he isn't here. What do you say? | später / danke / wann / okay / gut | Danke, dann rufe ich später noch einmal an. | Thanks, then I'll call again later.
+f: Make a phone call to a doctor's office or a company. Play both people. | say who you are ; ask for a person ; say what you need, use einen or eine ; give your phone number ; give your e-mail address ; thank them and say Auf Wiederhören | Guten Tag, mein Name ist Haddad. Ist Frau Doktor Klein da? – Sie hat gerade Pause. – Ach so. Ich brauche einen Termin. Haben Sie am Freitag Zeit? – Ja, am Freitag um zehn. – Super. Meine Telefonnummer ist null eins sieben sechs, zwölf, dreißig. – Danke, Herr Haddad. – Vielen Dank, auf Wiederhören! | Hello, my name is Haddad. Is Doctor Klein there? – She's on her break. – I see. I need an appointment. Do you have time on Friday? – Yes, Friday at ten. – Great. My phone number is zero one seven six, twelve, thirty. – Thank you, Mr Haddad. – Thank you very much, goodbye!
+
+== L7
+vt: freizeit
+v+: sehr gern | very much (like doing)
+v+: gar nicht | not at all
+v+: der Freund | friend
+v+: wirklich | really
+v+: joggen | to jog
+v+: im Internet surfen | to surf the internet
+v+: Freunde treffen | to meet friends
+s: Was machst du in der Freizeit? | What do you do in your free time?
+s: Ich höre gern Musik und treffe Freunde. | I like listening to music and meeting friends. | I like to listen to music and meet friends.
+s: Du kannst wirklich toll kochen! | You can cook really well! | You really can cook well! | You're a really great cook!
+s: Danke, das ist nett! | Thank you, that's nice! | Thanks, that's nice! | Thanks, that is nice!
+s: Können Sie Ski fahren? | Can you ski?
+s: Nein, leider gar nicht. | No, unfortunately not at all. | No, not at all, unfortunately.
+s: Meine Schwester kann sehr gut Klavier spielen. | My sister can play the piano very well. | My sister can play piano very well.
+s: Fährst du gern Rad? | Do you like cycling? | Do you like to cycle? | Do you like riding a bike?
+s: Ich gehe oft ins Kino, aber fast nie ins Theater. | I often go to the cinema, but almost never to the theatre. | I often go to the movies but almost never to the theater.
+s: Manchmal mache ich am Sonntag einen Ausflug. | Sometimes I go on a trip on Sunday. | Sometimes I go on an outing on Sunday. | Sometimes I take a trip on Sunday.
+s: Kannst du mir bitte helfen? | Can you help me, please? | Can you please help me?
+s: Ja, natürlich! | Yes, of course!
+s: Am liebsten lese ich im Wald. | Most of all I like reading in the forest. | I like reading in the forest best. | My favourite thing is reading in the forest.
+s: Wir können heute nicht Tennis spielen. | We can't play tennis today. | We cannot play tennis today.
+g: Ich ___ gut schwimmen. | kann / könne / kannt | I can swim well. | ich kann: no ending, and ö becomes a.
+g: ___ ihr Schach spielen? | Könnt / Können / Kannst | Can you all play chess? | ihr → könnt.
+g: Meine Eltern ___ sehr gut tanzen. | können / kann / könnt | My parents can dance very well. | they → können.
+g: Kannst du heute ___? | kochen / kochst / gekocht | Can you cook today? | After können, the second verb is in the basic form, at the end.
+g: Ich spiele ___ Fußball. | gern / gut gern / lieb | I like playing football. | verb + gern = like doing it.
+g: Ich mag Tee, aber ich trinke ___ Kaffee. | lieber / gern / am liebsten | I like tea, but I prefer coffee. | lieber = rather, comparing two.
+g: Er ___ gern Bücher. | liest / lest / lese | He likes reading books. | lesen: e → ie: du liest, er liest.
+g: Sie ___ am Wochenende Freunde. | trifft / trefft / treffe | She meets friends at the weekend. | treffen: e → i: er / sie trifft.
+g: Du ___ sehr gut Auto. | fährst / fahrst / fahre | You drive very well. | fahren: a → ä: du fährst, er fährt.
+g: Ich rauche ___. Ich finde es schlimm. | nie / immer / oft | I never smoke. I think it's bad. | nie = never.
+k: A friend plays you a song on the guitar. It was great. | Wow, du kannst super spielen! / Du spielst Gitarre. / Kannst du nicht spielen? | Compliments in German are short and honest. The answer is simply: Danke!
+h: können = can
+t: ich | kann | wir | können
+t: du | kannst | ihr | könnt
+t: er / sie | kann | sie / Sie | können
+n: ich and er are the same, without an ending. All the modal verbs do this.
+h: How often?
+t: immer | always | 100 %
+t: oft | often | 75 %
+t: manchmal | sometimes | 40 %
+t: selten | rarely | 15 %
+t: nie | never | 0 %
+h: How much do you like it?
+t: gern | Ich koche gern. | I like cooking.
+t: lieber | Ich backe lieber. | I prefer baking.
+t: am liebsten | Am liebsten esse ich! | Best of all I like eating!
+h: Hobby verbs that change
+t: lesen | du liest | er liest
+t: treffen | du triffst | er trifft
+t: fahren | du fährst | er fährt
+t: laufen | du läufst | er läuft
+gs: Verbs that change inside | You know *sprechen, du sprichst*. Many hobby verbs do the same for you and he. E becomes I or IE, and A becomes Ä.
+gx: Ich lese gern. **Liest** du auch gern? | I like reading. Do you like reading too?
+gx: Er **fährt** Rad. | He rides a bike.
+gx: Sie **trifft** Freunde. | She is meeting friends.
+gq: Wann ___ du Tom? | triffst / treffst / treffen | *treffen* changes to *du triffst*.
+gr: du l**ie**st, er f**ä**hrt, sie tr**i**fft
+d: Ein neues Hobby | Party at Jana's. She has cooked, and Amir is impressed.
+> Amir | Jana, das Essen ist super! Du kannst wirklich toll kochen. | Jana, the food is great! You really can cook.
+> Jana | Danke, das ist nett! Kochst du auch gern? | Thanks, that's nice! Do you like cooking too?
+> Amir | Nein, ich kann gar nicht kochen. Aber ich esse gern! | No, I can't cook at all. But I like eating!
+> Jana | Und was machst du in der Freizeit? | And what do you do in your free time?
+> Amir | Ich spiele Gitarre, und am Wochenende spiele ich Fußball. | I play the guitar, and at the weekend I play football.
+> Jana | Gitarre? Das ist ja interessant! Kannst du auch singen? | Guitar? How interesting! Can you sing too?
+> Amir | Ein bisschen. Aber ich singe lieber allein. | A little. But I prefer singing alone.
+> Jana | Schade! Wir suchen eine Person für unsere Band. | Pity! We're looking for someone for our band.
+> Amir | Du hast eine Band? | You have a band?
+> Jana | Ja, ich spiele Klavier. Wir treffen uns immer am Mittwoch. | Yes, I play the piano. We always meet on Wednesdays.
+> Amir | Am Mittwoch kann ich! | I can do Wednesday!
+> Jana | Super! Dann komm und spiel mit uns. | Great! Then come and play with us.
+? What can Amir not do? | Cook / Play the guitar / Play football | "Ich kann gar nicht kochen."
+? What does Jana play? | The piano / The guitar / Football | "Ja, ich spiele Klavier."
+? When does the band meet? | On Wednesdays / At the weekend / Every day | "Wir treffen uns immer am Mittwoch."
+? How does Amir like to sing? | Alone / With the band / Never | "Ich singe lieber allein."
+r: Partner gesucht! | Notes on the board of a sports and culture club.
+> Ich bin Eva, 31. Ich spiele gern Tennis, aber nicht sehr gut. Wer spielt mit mir? | I'm Eva, 31. I like playing tennis, but I'm not very good. Who will play with me?
+> Kannst du Schach spielen? Ich suche einen Partner für Sonntag. Boris | Can you play chess? I'm looking for a partner for Sunday. Boris
+> Wir wandern oft und machen Ausflüge in die Natur. Hunde sind kein Problem! | We often go hiking and go on trips into nature. Dogs are no problem!
+> Ich kann gut backen, aber ich kann nicht singen. Hast du eine Idee für ein Duett? | I can bake well, but I can't sing. Do you have an idea for a duet?
+> Fotografierst du gern? Unser Fotoclub trifft sich am Donnerstag. | Do you like taking photos? Our photo club meets on Thursday.
+> Rauchen kannst du bei uns leider nicht. | Unfortunately you can't smoke with us.
+? You are a beginner at tennis. Who do you write to? | Eva / Boris / The photo club | "Ich spiele gern Tennis, aber nicht sehr gut."
+? What does Boris need on Sunday? | A chess partner / A dog / A camera | "Ich suche einen Partner für Sonntag."
+? When does the photo club meet? | On Thursday / On Sunday / Every day | "Unser Fotoclub trifft sich am Donnerstag."
+a: Was machst du gern in der Freizeit? | What do you like doing in your free time? | ich / gern | Ich spiele gern Fußball und höre Musik. | I like playing football and listening to music.
+a: Was kannst du gut? | What can you do well? | ich kann | Ich kann gut kochen. | I can cook well.
+a: Was kannst du gar nicht? | What can't you do at all? | nicht | Ich kann gar nicht singen. | I can't sing at all.
+a: Wie oft machst du Sport? | How often do you do sport? | oft / nie / selten / immer / manchmal / mal / jeden | Ich mache manchmal Sport, aber nicht oft. | I sometimes do sport, but not often.
+a: Was machst du am liebsten am Sonntag? | What do you like doing best on Sunday? | am liebsten / ich / sonntag | Am liebsten treffe ich Freunde. | Best of all I like meeting friends.
+a: Dein Freund kocht für dich. Es schmeckt super. Was sagst du? | Your friend cooks for you. It tastes great. What do you say? | super / toll / gut / lecker / kannst | Das schmeckt super! Du kannst toll kochen. | That tastes great! You can really cook.
+a: Kannst du mir bitte helfen? | Can you help me, please? | ja / nein / natürlich / klar / leider / gern | Ja, natürlich! | Yes, of course!
+f: Talk about your free time for one minute. | two things you like doing: gern ; how often: oft, manchmal, nie ; what you can do well ; what you can't do ; what you like best: am liebsten ; one compliment to a friend | In der Freizeit höre ich gern Musik und treffe Freunde. Ich spiele oft Fußball, aber ich gehe fast nie ins Kino. Ich kann gut kochen, aber ich kann gar nicht singen. Am liebsten fahre ich am Wochenende Rad. Mein Freund Ali kann super Gitarre spielen. Er ist toll! | In my free time I like listening to music and meeting friends. I often play football, but I hardly ever go to the cinema. I can cook well, but I can't sing at all. Best of all I like cycling at the weekend. My friend Ali can play the guitar really well. He's great!
+
+== L8
+vt: zeit
+v+: der Morgen | morning
+v+: der Abend | evening
+v+: die Nacht | night
+v+: heute | today
+v+: morgen | tomorrow
+v+: heute Abend | this evening, tonight
+v+: das Kino | cinema
+v+: Tut mir leid | I'm sorry
+v+: Gute Idee! | good idea!
+s: Entschuldigung, wie viel Uhr ist es? | Excuse me, what time is it?
+s: Es ist Viertel nach drei. | It is quarter past three. | It's quarter past three. | It's a quarter past three.
+s: Es ist zehn vor neun. | It is ten to nine. | It's ten to nine. | It's ten before nine.
+s: Hast du morgen Lust auf Kino? | Do you feel like going to the cinema tomorrow? | Do you fancy the cinema tomorrow? | Do you feel like the movies tomorrow?
+s: Ja, gute Idee! Wann denn? | Yes, good idea! When? | Yes, good idea! When then?
+s: Um halb acht vor dem Kino? | At half past seven in front of the cinema? | At 7:30 in front of the cinema?
+s: Am Dienstag habe ich leider keine Zeit. | Unfortunately I don't have time on Tuesday. | On Tuesday I unfortunately have no time. | I'm afraid I don't have time on Tuesday.
+s: Am Samstagvormittag gehe ich einkaufen. | On Saturday morning I go shopping. | On Saturday morning I'm going shopping.
+s: Die Ausstellung ist von zehn bis achtzehn Uhr geöffnet. | The exhibition is open from ten to six. | The exhibition is open from 10 a.m. to 6 p.m. | The exhibition is open from ten to eighteen o'clock.
+s: Wir treffen uns um Viertel vor sechs im Café. | We're meeting at quarter to six in the café. | We are meeting at a quarter to six in the café. | We'll meet at quarter to six in the café.
+s: Schade! Vielleicht am Wochenende? | Pity! Maybe at the weekend? | What a pity! Maybe on the weekend? | Too bad! Maybe at the weekend?
+s: Danke für die Einladung, ich komme gern. | Thanks for the invitation, I'd love to come. | Thank you for the invitation, I'm happy to come. | Thanks for the invitation, I'll gladly come.
+s: In der Nacht arbeite ich nicht. | I don't work at night. | At night I don't work. | I do not work at night.
+s: Bis später! | See you later!
+g: Der Film beginnt ___ acht Uhr. | um / am / im | The film starts at eight o'clock. | Clock time → um.
+g: ___ Mittwoch habe ich Zeit. | Am / Um / Im | I have time on Wednesday. | Day → am.
+g: ___ der Nacht schlafe ich. | In / Am / Um | At night I sleep. | The odd one: in der Nacht. Everything else is am: am Morgen, am Abend.
+g: Der Kurs geht ___ neun bis zwölf. | von / um / am | The course goes from nine to twelve. | from … to = von … bis.
+g: Es ist 7:30. Es ist halb ___. | acht / sieben / neun | It's half past seven. | halb acht = half way to eight.
+g: Es ist 10:45. Es ist Viertel ___ elf. | vor / nach / bis | It is quarter to eleven. | before = vor.
+g: Es ist 16:20. Es ist zwanzig ___ vier. | nach / vor / um | It is twenty past four. | past = nach.
+g: Heute ___ ins Museum. | gehe ich / ich gehe / gehen ich | Today I'm going to the museum. | Time first → the verb stays in seat two, then ich.
+g: Morgen Abend ___ wir keine Zeit. | haben / wir haben / hat | Tomorrow evening we have no time. | Seat two is the verb.
+g: Hast du Lust ___ einen Kaffee? | auf / für / an | Do you feel like a coffee? | Lust auf + thing.
+k: A friend suggests Saturday, but you can't. Most friendly answer? | Tut mir leid, da kann ich nicht. Geht auch Sonntag? / Nein. / Ich habe keine Lust auf dich. | Say no, then offer another day. That shows you really want to meet.
+h: Two ways to tell the time
+t: 8:00 | acht Uhr | 20:00 | zwanzig Uhr
+t: 8:15 | Viertel nach acht | 20:15 | zwanzig Uhr fünfzehn
+t: 8:30 | halb neun | 20:30 | zwanzig Uhr dreißig
+t: 8:45 | Viertel vor neun | 20:45 | zwanzig Uhr fünfundvierzig
+n: Friends say the first way. Trains, TV and offices say the second way and count to 24.
+h: am, um, in
+t: am | days, parts of the day | am Montag, am Abend
+t: um | clock time | um neun Uhr
+t: in der | only the night | in der Nacht
+t: von … bis | from, to | von acht bis zehn
+h: Making a date
+t: suggest | Hast du Lust? Gehen wir ins Kino?
+t: yes | Gute Idee! Ja, gern! Das passt gut.
+t: no | Tut mir leid, da kann ich nicht. Schade!
+t: maybe | Vielleicht. Ich weiß noch nicht.
+gs: Suggest something | To suggest something, put the verb first and *wir* second. It is the easiest invitation in German. Or ask with *Hast du Lust*.
+gx: **Gehen wir** ins Café? | Shall we go to the café?
+gx: **Hast du Lust** auf Pizza? | Do you feel like pizza?
+gx: **Treffen wir uns** um sechs? | Shall we meet at six?
+gq: Shall we go to the museum? | Gehen wir ins Museum? / Wir gehen Museum? / Gehen ins Museum wir? | Verb first, then *wir*.
+gr: Suggest: **Gehen wir** …? **Hast du Lust** auf …?
+d: Hast du Zeit? | Selin calls Max. They want to meet this week.
+> Selin | Hi Max! Hast du am Donnerstag Zeit? | Hi Max! Do you have time on Thursday?
+> Max | Am Donnerstag? Nein, leider nicht. Da arbeite ich bis neun. | On Thursday? No, unfortunately not. I'm working until nine.
+> Selin | Schade. Und am Freitag? | Pity. And on Friday?
+> Max | Am Freitagabend habe ich Zeit. Was machen wir? | I have time on Friday evening. What shall we do?
+> Selin | Hast du Lust auf Kino? | Do you feel like the cinema?
+> Max | Ja, gute Idee! Wann beginnt der Film? | Yes, good idea! When does the film start?
+> Selin | Um Viertel nach acht. | At quarter past eight.
+> Max | Gut. Gehen wir dann um sieben zusammen essen? | Good. Shall we go and eat together at seven then?
+> Selin | Um sieben kann ich nicht. Mein Kurs geht bis sieben. | I can't at seven. My course goes until seven.
+> Max | Dann um halb acht vor dem Kino? | Then at half past seven in front of the cinema?
+> Selin | Perfekt. Bis Freitag! | Perfect. See you on Friday!
+> Max | Bis dann! | See you then!
+? Why can't Max meet on Thursday? | He works until nine / He has a course / He is ill | "Da arbeite ich bis neun."
+? When does the film start? | 8:15 pm / 7:30 pm / 8:45 pm | "Um Viertel nach acht."
+? When do they meet? | 7:30 pm / 8:30 pm / 7 pm | halb acht = 7:30!
+? What do they do on Friday? | Go to the cinema / Work / Go to a concert | "Hast du Lust auf Kino?"
+r: Einladung und Antwort | Paul invites friends to a party. Three of them answer.
+> Hallo Leute, ich habe Geburtstag! Die Party ist am Samstag, ab acht Uhr, bei mir zu Hause. Kommt ihr? Paul | Hi everyone, it's my birthday! The party is on Saturday, from eight, at my place. Are you coming? Paul
+> Hi Paul, danke für die Einladung! Ich komme gern und bringe einen Kuchen mit. Bis Samstag! Lena | Hi Paul, thanks for the invitation! I'd love to come and I'll bring a cake. See you on Saturday! Lena
+> Lieber Paul, tut mir leid, am Samstag kann ich nicht. Ich besuche meine Eltern. Viel Spaß! Ivo | Dear Paul, I'm sorry, I can't on Saturday. I'm visiting my parents. Have fun! Ivo
+> Hey Paul! Ich arbeite am Samstag bis halb zehn. Kann ich später kommen? Aida | Hey Paul! I'm working until half past nine on Saturday. Can I come later? Aida
+> Na klar, Aida! Wir feiern bis in die Nacht. | Of course, Aida! We're celebrating into the night.
+> Und Ivo: schade! Gehen wir nächste Woche ins Café? | And Ivo: pity! Shall we go to a café next week?
+? Who is not coming? | Ivo / Lena / Aida | "Am Samstag kann ich nicht."
+? Until when does Aida work? | 9:30 pm / 10:30 pm / 9 pm | halb zehn = 9:30.
+? What does Lena bring? | A cake / Her parents / Coffee | "Ich … bringe einen Kuchen mit."
+a: Wie spät ist es jetzt? | What time is it now? | es ist / uhr / halb / viertel | Es ist halb sechs. | It's half past five.
+a: Wann beginnt dein Kurs oder deine Arbeit? | When does your course or work start? | um | Mein Kurs beginnt um neun Uhr. | My course starts at nine.
+a: Was machst du am Wochenende? | What are you doing at the weekend? | ich / am / wochenende | Am Samstag treffe ich Freunde. | On Saturday I'm meeting friends.
+a: Hast du am Freitagabend Zeit? | Do you have time on Friday evening? | ja / nein / leider / zeit | Ja, am Freitag habe ich Zeit. | Yes, I have time on Friday.
+a: Hast du Lust auf Kino? | Do you feel like going to the cinema? | ja / nein / lust / gern / leider / idee | Ja, gute Idee! Wann denn? | Yes, good idea! When?
+a: Treffen wir uns um acht? | Shall we meet at eight? | ja / nein / um / kann / gern / okay | Um acht kann ich nicht. Geht es um neun? | I can't at eight. Is nine okay?
+a: Von wann bis wann arbeitest oder lernst du? | From when to when do you work or study? | von / bis | Ich arbeite von acht bis sechzehn Uhr. | I work from eight to four.
+f: Invite a friend for the weekend. Play both people. Your first idea doesn't work for them. | suggest something: Hast du Lust? ; name a day and a time ; your friend says no and says why ; suggest another time ; agree where you meet ; say see you then | Hi Sara! Hast du am Samstag Lust auf ein Konzert? – Am Samstag? Tut mir leid, da kann ich nicht. Ich besuche meine Oma. – Schade! Und am Sonntag? – Ja, am Sonntagnachmittag habe ich Zeit. – Gehen wir ins Museum? – Gute Idee! Wann denn? – Um halb drei vor dem Museum? – Super, bis Sonntag! | Hi Sara! Do you feel like a concert on Saturday? – On Saturday? Sorry, I can't. I'm visiting my grandma. – Pity! And on Sunday? – Yes, I have time on Sunday afternoon. – Shall we go to the museum? – Good idea! When? – At half past two in front of the museum? – Great, see you on Sunday!
+
+== L9
+vt: essen
+v+: vegetarisch | vegetarian
+v+: lecker | delicious
+v+: die Tasse | cup
+v+: noch ein | another, one more
+s: Was isst du zum Frühstück? | What do you eat for breakfast? | What do you have for breakfast?
+s: Meistens esse ich ein Brötchen mit Marmelade. | I usually eat a roll with jam. | I mostly eat a bread roll with jam. | Mostly I eat a roll with jam.
+s: Magst du Käse? | Do you like cheese?
+s: Ja, aber ich mag keine Wurst. | Yes, but I don't like sausage. | Yes, but I do not like sausage.
+s: Möchtest du noch etwas Suppe? | Would you like some more soup?
+s: Nein danke, ich bin satt. | No thanks, I'm full. | No thank you, I am full.
+s: Das schmeckt wirklich lecker! | That tastes really delicious! | This tastes really delicious! | It tastes really delicious!
+s: Kann ich bitte das Salz haben? | Can I have the salt, please? | Could I have the salt, please?
+s: Guten Appetit! – Danke, gleichfalls! | Enjoy your meal! – Thanks, you too! | Enjoy your meal! Thanks, same to you!
+s: Ich esse kein Fleisch. | I don't eat meat. | I do not eat meat.
+s: Er isst gern Fisch mit Kartoffeln. | He likes eating fish with potatoes. | He likes to eat fish with potatoes.
+s: Zum Abendessen möchten wir Pizza essen. | We'd like to eat pizza for dinner. | For dinner we would like to eat pizza. | For dinner we'd like to eat pizza.
+s: Trinkst du den Kaffee mit Milch und Zucker? | Do you drink your coffee with milk and sugar? | Do you take your coffee with milk and sugar?
+s: Die Suppe ist zu salzig und nicht mehr heiß. | The soup is too salty and not hot any more. | The soup is too salty and no longer hot.
+g: Was ___ du trinken? | möchtest / möchte / magst | What would you like to drink? | du möchtest = polite "would you like".
+g: ___ du Fisch? | Magst / Mögst / Mag | Do you like fish? | mögen: ich mag, du magst, er mag.
+g: Er ___ kein Bier. | mag / mögt / möge | He doesn't like beer. | er mag: no ending, like kann.
+g: Wir ___ gern Suppe. | essen / isst / esst | We like eating soup. | wir → full verb.
+g: Meine Tochter ___ kein Gemüse. | isst / esst / esse | My daughter doesn't eat vegetables. | essen: e → i: sie isst.
+g: Ich möchte ___ Apfel, bitte. | einen / ein / eine | I'd like an apple, please. | der Apfel gets it → einen.
+g: Ich nehme ___ Salat. | den / der / dem | I'll have the salad. | der Salat → den.
+g: Ich nehme ___ Suppe. | die / den / der | I'll have the soup. | die stays die.
+g: die Tomate + der Salat = ___ Tomatensalat | der / die / das | the tomato salad | The last word decides: der Salat.
+g: das Obst + der Kuchen = ___ Obstkuchen | der / das / die | the fruit cake | der Kuchen is last, so der.
+g: Ich habe Durst. Ich möchte etwas ___. | trinken / essen / kochen | I'm thirsty. I'd like something to drink. | Durst = thirst.
+k: Your host offers more food. You're full, but it was good. | Nein danke, ich bin satt. Es war sehr lecker! / Nein. / Ich mag das nicht. | "Ich bin satt" is the normal way. "Ich bin voll" means drunk!
+h: mögen and möchten
+t: | mögen = like | möchten = would like
+t: ich | mag | möchte
+t: du | magst | möchtest
+t: er / sie | mag | möchte
+t: wir | mögen | möchten
+t: ihr | mögt | möchtet
+t: sie / Sie | mögen | möchten
+n: Ich **mag** Kaffee = I like coffee in general. Ich **möchte** einen Kaffee = I want one now.
+h: At the table
+t: before eating | Guten Appetit! – Danke, gleichfalls!
+t: drinks | Prost! Zum Wohl!
+t: ask for something | Kann ich bitte das Brot haben?
+t: it's good | Das schmeckt lecker!
+t: more? | Ja, gern. / Nein danke, ich bin satt.
+h: Meals
+t: zum Frühstück | for breakfast
+t: zum Mittagessen | for lunch
+t: zum Abendessen | for dinner
+gs: I like it, I'd like it | Two verbs look alike but do different jobs. *Ich mag* is what you like in general. *Ich möchte* is what you want right now, politely.
+gx: Ich **mag** Schokolade. | I like chocolate.
+gx: Ich **möchte** ein Eis, bitte. | I'd like an ice cream, please.
+gx: **Magst** du Fisch? | Do you like fish?
+gq: In a café you order. You say: Ich ___ einen Tee. | möchte / mag / mögen | You want it now, so *ich möchte*.
+gr: Ich **mag** = I like. Ich **möchte** = I want one now
+d: Zu Gast bei Familie Weber | Farid is having dinner with his German friend's family for the first time.
+> Frau Weber | Herzlich willkommen, Farid! Hast du Hunger? | Welcome, Farid! Are you hungry?
+> Farid | Ja, sehr! Danke für die Einladung. | Yes, very! Thank you for the invitation.
+> Frau Weber | Es gibt Braten mit Kartoffeln. Magst du Fleisch? | There is roast with potatoes. Do you like meat?
+> Farid | Ist das Schweinefleisch? Das esse ich nicht. | Is that pork? I don't eat that.
+> Frau Weber | Nein, keine Sorge! Das ist Rindfleisch. | No, don't worry! It's beef.
+> Farid | Super, das esse ich sehr gern. | Great, I like that very much.
+> Herr Weber | Und was möchtest du trinken? Bier, Wein, Wasser? | And what would you like to drink? Beer, wine, water?
+> Farid | Ein Wasser, bitte. | Water, please.
+> Herr Weber | Guten Appetit! | Enjoy your meal!
+> Farid | Danke, gleichfalls! Mmh, das schmeckt lecker! | Thanks, you too! Mmm, that's delicious!
+> Frau Weber | Möchtest du noch etwas? | Would you like some more?
+> Farid | Ja, gern. Und kann ich bitte das Salz haben? | Yes, please. And can I have the salt, please?
+? What does Farid not eat? | Pork / Beef / Potatoes | "Ist das Schweinefleisch? Das esse ich nicht."
+? What does he drink? | Water / Beer / Wine | "Ein Wasser, bitte."
+? Does he want more? | Yes / No, he is full / He doesn't like it | "Möchtest du noch etwas? – Ja, gern."
+? What does he ask for at the end? | Salt / Sugar / Bread | "Kann ich bitte das Salz haben?"
+r: Was essen die Deutschen? | A short magazine text about meals in Germany.
+> Zum Frühstück essen viele Deutsche Brot oder Brötchen mit Butter, Käse, Wurst oder Marmelade. | For breakfast many Germans eat bread or rolls with butter, cheese, sausage or jam.
+> Dazu trinken sie Kaffee oder Tee. | With it they drink coffee or tea.
+> Am Sonntag gibt es oft auch ein Ei. | On Sundays there is often an egg too.
+> Das Mittagessen ist warm: Nudeln, Suppe oder Fleisch mit Gemüse. | Lunch is warm: pasta, soup or meat with vegetables.
+> Am Abend essen viele Familien kalt: Brot, Salat und Käse. Das heißt „Abendbrot“. | In the evening many families eat cold food: bread, salad and cheese. This is called "Abendbrot".
+> Am Nachmittag trinkt man gern Kaffee und isst ein Stück Kuchen. | In the afternoon people like to drink coffee and eat a piece of cake.
+> Immer mehr Menschen essen vegetarisch. | More and more people eat vegetarian.
+? Which meal is often cold? | Dinner / Lunch / None | "Am Abend essen viele Familien kalt."
+? When do many people eat an egg? | On Sunday / Every morning / In the evening | "Am Sonntag gibt es oft auch ein Ei."
+? What do people have in the afternoon? | Coffee and cake / Soup / Sausage | "Kaffee und ein Stück Kuchen"
+a: Was isst du zum Frühstück? | What do you eat for breakfast? | ich esse / brot / ei / nichts / zum frühstück | Ich esse Brot mit Käse und trinke Tee. | I eat bread with cheese and drink tea.
+a: Was magst du gar nicht? | What don't you like at all? | nicht / kein / keine / keinen | Ich mag keinen Fisch. | I don't like fish.
+a: Was ist dein Lieblingsessen? | What is your favourite food? | mein lieblingsessen / ich esse / ist | Mein Lieblingsessen ist Reis mit Hähnchen. | My favourite food is rice with chicken.
+a: Was möchten Sie trinken? | What would you like to drink? | ich möchte / bitte / einen / ein / eine | Ich möchte einen Apfelsaft, bitte. | I'd like an apple juice, please.
+a: Möchtest du noch etwas essen? | Would you like to eat some more? | ja / nein / gern / satt | Nein danke, ich bin satt. Es ist sehr lecker! | No thanks, I'm full. It's delicious!
+a: Guten Appetit! | Enjoy your meal! | gleichfalls / danke / auch | Danke, gleichfalls! | Thanks, you too!
+a: Was kochst du gern? | What do you like cooking? | ich koche / ich kann / nicht | Ich koche gern Nudeln mit Tomatensoße. | I like cooking pasta with tomato sauce.
+f: You are at a German family's home for dinner. Tell them about food in your country. | thank them for the invitation ; say the food tastes good ; what people eat for breakfast in your country ; what you like and don't like ; ask for something on the table ; say you are full | Danke für die Einladung! Das Essen schmeckt sehr lecker. In Ägypten essen wir zum Frühstück Bohnen, Brot und Eier. Wir trinken gern Tee mit viel Zucker. Ich mag Fisch und Reis, aber ich esse kein Schweinefleisch. Kann ich bitte noch Wasser haben? Danke, ich bin satt! | Thank you for the invitation! The food is delicious. In Egypt we eat beans, bread and eggs for breakfast. We like drinking tea with lots of sugar. I like fish and rice, but I don't eat pork. Can I have some more water, please? Thanks, I'm full!
+
+== L10
+v+: das Ticket | ticket (any kind)
+vt: reise
+v+: anrufen | to call (phone)
+v+: mitkommen | to come along
+v+: einkaufen | to do the shopping
+v+: fernsehen | to watch TV
+v+: gerade | just now, at the moment
+v+: der Platz | seat; square
+v+: einfach | one-way; simple
+v+: Gute Reise! | have a good trip!
+s: Entschuldigung, wo fährt der Bus nach Mitte ab? | Excuse me, where does the bus to Mitte leave from? | Excuse me, where does the bus to Mitte leave?
+s: Der Zug fährt auf Gleis sieben ab. | The train leaves from platform seven. | The train departs from platform seven. | The train leaves on platform seven. | The train leaves from platform 7.
+s: Wann kommst du in Köln an? | When do you arrive in Cologne?
+s: Ich steige jetzt in die Straßenbahn ein. | I'm getting on the tram now. | I am getting on the tram now. | I'm getting into the tram now.
+s: Steigen Sie am Rathaus aus. | Get off at the town hall. | Get off at the city hall.
+s: Fährst du mit dem Auto oder mit dem Zug? | Are you going by car or by train? | Do you go by car or by train?
+s: Einmal nach München und zurück, bitte. | A return ticket to Munich, please. | One return to Munich, please. | One round trip to Munich, please.
+s: Der Flug aus Rom ist pünktlich. | The flight from Rome is on time.
+s: Achtung, der Zug fährt heute von Gleis zwei ab. | Attention, the train leaves from platform two today. | Attention, today the train leaves from platform two.
+s: Kaufst du am Bahnhof ein? | Do you do your shopping at the station? | Are you shopping at the station?
+s: Mein Koffer ist zu schwer. | My suitcase is too heavy.
+s: Ich hole dich am Flughafen ab. | I'll pick you up at the airport. | I will pick you up at the airport. | I'm picking you up at the airport.
+s: Wie lange dauert die Reise? | How long does the trip take? | How long does the journey take? | How long is the journey?
+s: Ich muss jetzt Schluss machen. Bis später! | I have to go now. See you later! | I have to hang up now. See you later!
+g: Der Zug fährt um neun ___. | ab / an / aus | The train leaves at nine. | abfahren = leave.
+g: Wir kommen um elf in Hamburg ___. | an / ab / ein | We arrive in Hamburg at eleven. | ankommen = arrive.
+g: ___ Sie bitte hier aus! | Steigen / Aussteigen / Steigt | Please get off here! | The front part goes to the end: steigen … aus.
+g: Wo ___ wir um? | steigen / umsteigen / steigt | Where do we change trains? | umsteigen splits: steigen … um.
+g: Ich ___ dich heute Abend an. | rufe / anrufe / ruft | I'll call you this evening. | anrufen: ich rufe … an.
+g: Kannst du mich ___? | abholen / holen ab / holst ab | Can you pick me up? | With können the verb is back together: abholen.
+g: Wir fahren mit ___ Bus. | dem / der / den | We go by bus. | mit + der Bus → mit dem Bus.
+g: Fährst du mit ___ U-Bahn? | der / dem / die | Do you go by underground? | mit + die U-Bahn → mit der U-Bahn.
+g: Ich fahre ___ Berlin. | nach / in / zu | I'm going to Berlin. | To a city → nach.
+g: Er ___ heute Abend fern. | sieht / sehen / fernsieht | He's watching TV tonight. | fernsehen: er sieht … fern.
+k: At the station you hear: "Bitte nicht einsteigen." What do you do? | You stay on the platform. / You get on quickly. / You buy a ticket. | The train ends here or isn't taking passengers. Wait for the next one.
+h: Travel verbs that split
+t: abfahren | Der Zug fährt um acht ab. | leave
+t: ankommen | Er kommt um zehn an. | arrive
+t: einsteigen | Ich steige ein. | get on
+t: aussteigen | Du steigst aus. | get off
+t: umsteigen | Wir steigen in Fulda um. | change
+t: abholen | Ich hole dich ab. | pick up
+h: How do you travel? mit + dem or der
+t: der Bus, der Zug | mit **dem** Bus, mit **dem** Zug
+t: das Auto, das Taxi | mit **dem** Auto, mit **dem** Taxi
+t: die U-Bahn, die Straßenbahn | mit **der** U-Bahn, mit **der** Straßenbahn
+t: on foot | **zu Fuß**
+h: At the ticket counter
+t: one way | Einmal einfach nach Köln, bitte.
+t: return | Einmal hin und zurück, bitte.
+t: when? | Wann fährt der nächste Zug?
+t: change? | Muss ich umsteigen?
+gs: How you travel | To say by bus or by train, use *mit*. After *mit*, *der* and *das* turn into *dem*, and *die* turns into *der*. On foot is simply *zu Fuß*.
+gx: Ich fahre **mit dem** Zug. | I go by train.
+gx: Sie fährt **mit der** U-Bahn. | She goes by underground.
+gx: Wir gehen **zu Fuß**. | We walk.
+gq: das Auto: Er fährt mit ___ Auto. | dem / der / das | After *mit*, *das* becomes *dem*.
+gr: mit **dem** Bus, mit **dem** Auto, mit **der** U-Bahn
+d: Ich bin im Zug! | Noura is on her way to Leipzig. She calls her friend Tim.
+> Noura | Hallo Tim! Ich bin jetzt am Hauptbahnhof in Berlin. | Hi Tim! I'm at Berlin main station now.
+> Tim | Super! Wann fährt dein Zug ab? | Great! When does your train leave?
+> Noura | Um 14 Uhr 28 auf Gleis drei. | At 2:28 pm from platform three.
+> Tim | Und wann kommst du in Leipzig an? | And when do you arrive in Leipzig?
+> Noura | Um 15 Uhr 43. Ich muss nicht umsteigen. | At 3:43 pm. I don't have to change.
+> Tim | Gut! Ich hole dich ab. | Good! I'll pick you up.
+> Noura | Das ist nett! Moment, da ist eine Durchsage … Oh nein! | That's nice! Wait, there's an announcement … Oh no!
+> Tim | Was ist los? | What's the matter?
+> Noura | Der Zug hat zwanzig Minuten Verspätung. | The train is twenty minutes late.
+> Tim | Kein Problem. Dann trinke ich noch einen Kaffee. | No problem. Then I'll have another coffee.
+> Noura | Okay, ich rufe dich im Zug noch einmal an. | Okay, I'll call you again on the train.
+> Tim | Alles klar. Gute Reise! | All right. Have a good trip!
+? From which platform does the train leave? | 3 / 14 / 28 | "auf Gleis drei"
+? What is the problem? | The train is 20 minutes late / She has to change trains / She has no ticket | "zwanzig Minuten Verspätung"
+? What does Tim do? | He picks her up / He takes the train too / He goes home | "Ich hole dich ab."
+? When will she really arrive? | About 4 pm / 3:43 pm / 2:48 pm | 15:43 plus 20 minutes.
+r: Durchsagen | What you hear at stations and airports. Read them as if they were spoken.
+> Achtung an Gleis fünf: Der ICE nach Frankfurt hat heute zehn Minuten Verspätung. | Attention on platform five: the ICE to Frankfurt is ten minutes late today.
+> Nächster Halt: Zoologischer Garten. Ausstieg links. | Next stop: Zoologischer Garten. Exit on the left.
+> Der Zug endet hier. Bitte alle aussteigen! | This train ends here. All change, please!
+> Der Regionalzug nach Dresden fährt heute von Gleis neun ab, nicht von Gleis elf. | The regional train to Dresden leaves from platform nine today, not from platform eleven.
+> Letzter Aufruf für Flug 482 nach Kairo. Bitte kommen Sie zu Gate B12. | Last call for flight 482 to Cairo. Please come to gate B12.
+> Bitte steigen Sie ein, der Zug fährt gleich ab. | Please get on, the train is about to leave.
+? Where does the train to Dresden leave today? | Platform 9 / Platform 11 / Platform 5 | "von Gleis neun ab, nicht von Gleis elf"
+? "Bitte alle aussteigen!" What do you do? | Get off / Get on / Wait inside | aussteigen = get off.
+? On which side do you get off at the zoo? | Left / Right / Both | "Ausstieg links."
+a: Wie kommst du zum Kurs oder zur Arbeit? | How do you get to your course or work? | mit / zu fuß / ich fahre / ich gehe | Ich fahre mit der U-Bahn. | I go by underground.
+a: Wann fährst du morgens los? | When do you leave in the morning? | um / ich | Ich fahre um acht Uhr los. | I leave at eight.
+a: Musst du umsteigen? | Do you have to change? | ja / nein / umsteigen / steige | Ja, ich steige am Alexanderplatz um. | Yes, I change at Alexanderplatz.
+a: Wohin möchtest du reisen? | Where would you like to travel? | nach / in die / in den / ans | Ich möchte nach Italien reisen. | I'd like to travel to Italy.
+a: Dein Zug hat Verspätung. Ruf deinen Freund an. | Your train is late. Call your friend. | verspätung / später / minuten | Hallo, mein Zug hat dreißig Minuten Verspätung. Ich komme später an. | Hi, my train is thirty minutes late. I'll arrive later.
+a: Fährst du lieber mit dem Auto oder mit dem Zug? | Do you prefer going by car or by train? | lieber / mit / auto / zug | Ich fahre lieber mit dem Zug. | I prefer going by train.
+a: Guten Tag, wohin möchten Sie? | Hello, where would you like to go? | nach / bitte / einmal | Einmal nach Hamburg und zurück, bitte. | A return to Hamburg, please.
+f: You are travelling to a friend in another city. Call them and tell them everything. | how you travel: mit dem, mit der ; when the train leaves and from where ; if you have to change ; when you arrive ; something goes wrong ; ask your friend to pick you up | Hallo Leo! Ich fahre heute mit dem Zug nach Hamburg. Der Zug fährt um zehn Uhr auf Gleis vier ab. Ich steige in Hannover um. Ich komme um halb drei an. Oh, warte, der Zug hat fünfzehn Minuten Verspätung! Kannst du mich trotzdem abholen? Super, danke! Ich rufe dich später noch einmal an. Tschüs! | Hi Leo! I'm going to Hamburg by train today. The train leaves at ten from platform four. I change in Hanover. I arrive at half past two. Oh wait, the train is fifteen minutes late! Can you still pick me up? Great, thanks! I'll call you again later. Bye!
+
+== L11
+v+: beginnen | to begin, to start
+v+: zahlen | to pay (a bill)
+vt: alltag
+v+: gestern | yesterday
+v+: heute | today
+v+: zu Hause | at home
+v+: nach Hause | home (going there)
+v+: von ... bis | from ... to
+v+: ab | from (a time) on
+v+: ganz | whole, quite
+v+: kochen | to cook
+v+: arbeiten | to work
+v+: essen | to eat
+s: Ich stehe jeden Tag um sieben Uhr auf. | I get up at seven every day. | I get up at seven o'clock every day. | Every day I get up at seven.
+s: Zuerst dusche ich, danach frühstücke ich. | First I shower, then I have breakfast. | First I take a shower, after that I have breakfast. | First I have a shower, then I have breakfast.
+s: Ab neun Uhr habe ich Deutschkurs. | From nine o'clock I have German class. | From nine I have German class. | From nine on I have a German course.
+s: Heute habe ich viel gemacht. | I did a lot today. | Today I did a lot. | I have done a lot today.
+s: Zuerst habe ich eingekauft. | First I did the shopping. | First I went shopping.
+s: Danach habe ich Mittagessen gekocht. | After that I cooked lunch. | Then I cooked lunch.
+s: Von zwei bis vier habe ich gelernt. | From two to four I studied. | I studied from two to four.
+s: Hast du die Hausaufgaben schon gemacht? | Have you done the homework yet? | Have you already done the homework? | Did you do the homework already?
+s: Nein, ich habe noch nicht angefangen. | No, I haven't started yet. | No, I have not started yet.
+s: Wir haben gestern einen Film gesehen. | We watched a film yesterday. | We saw a film yesterday. | We watched a movie yesterday. | Yesterday we saw a film.
+s: Was hast du zum Frühstück gegessen? | What did you eat for breakfast? | What did you have for breakfast?
+s: Ich habe nur einen Kaffee getrunken. | I only drank a coffee. | I only had a coffee. | I just had a coffee.
+s: Sie hat eine E-Mail an den Chef geschrieben. | She wrote an e-mail to the boss. | She has written an email to the boss. | She wrote an email to the boss.
+s: Hast du mit deiner Mutter gesprochen? | Did you talk to your mother? | Have you spoken with your mother? | Did you speak with your mother? | Have you talked to your mother?
+s: Ich habe den Bus genommen. | I took the bus.
+g: Ich habe gestern lange ___. | gearbeitet / gearbeit / arbeitet | I worked for a long time yesterday. | arbeit- ends in t, so -et: gearbeitet.
+g: Was ___ du heute gemacht? | hast / bist / habst | What did you do today? | machen → haben. du hast.
+g: Wir haben Pizza ___. | gegessen / geesst / geessen | We ate pizza. | essen → gegessen, with an extra g.
+g: Er hat einen Tee ___. | getrunken / getrinkt / getrinken | He drank a tea. | trinken → getrunken.
+g: Hast du das Buch ___? | gelesen / gelest / geliest | Have you read the book? | lesen → gelesen.
+g: Ich habe die Küche ___. | aufgeräumt / geaufräumt / aufräumt | I tidied the kitchen. | Split verbs: ge goes in the middle: auf-ge-räumt.
+g: Hast du heute schon ___? | eingekauft / geeinkauft / einkauft | Have you been shopping today? | ein-ge-kauft.
+g: Sie hat mir alles ___. | erzählt / geerzählt / erzahlt | She told me everything. | Verbs with er-, be-, ver- have no ge.
+g: Wir haben einen Brief ___. | geschrieben / geschreibt / geschreiben | We wrote a letter. | schreiben → geschrieben: ei becomes ie.
+g: Der Kurs geht von acht ___ zehn. | bis / ab / um | The course goes from eight to ten. | von … bis.
+g: ___ Montag habe ich Urlaub. | Ab / Bis / Von | From Monday on I'm on holiday. | ab = starting from then.
+k: Your boss asks on Monday: "Was haben Sie am Wochenende gemacht?" Natural answer? | Nicht viel. Ich habe viel geschlafen und einen Film gesehen. / Ich mache nichts. / Ja, Wochenende. | Small talk! Two sentences in the past are enough, then ask back: Und Sie?
+h: Past forms you need every day
+t: machen | gemacht | arbeiten | gearbeitet
+t: kochen | gekocht | lernen | gelernt
+t: kaufen | gekauft | spielen | gespielt
+t: essen | gegessen | trinken | getrunken
+t: lesen | gelesen | schreiben | geschrieben
+t: sehen | gesehen | schlafen | geschlafen
+t: sprechen | gesprochen | treffen | getroffen
+t: nehmen | genommen | finden | gefunden
+h: Where does ge go?
+t: normal | ge + … | gekauft, gelesen
+t: verbs that split | in the middle | aufgeräumt, eingekauft, ferngesehen
+t: be-, er-, ver-, -ieren | no ge | bezahlt, erzählt, vergessen, telefoniert
+h: The order of your day
+t: zuerst | first
+t: dann, danach | then, after that
+t: später | later
+t: am Abend | in the evening
+t: zuletzt | last of all
+n: Start with the time word, then the verb: Danach **habe** ich gekocht.
+gs: Where does ge go? | When a verb splits, *ge* slips into the middle. When a verb starts with *be*, *er* or *ver*, there is no *ge* at all.
+gx: Ich habe **auf**ge**räumt**. | I tidied up.
+gx: Sie hat **ein**ge**kauft**. | She did the shopping.
+gx: Er hat alles **bezahlt**. | He paid for everything.
+gq: fernsehen: Wir haben gestern ___. | ferngesehen / gefernsehen / fernsehen | *ge* goes between *fern* and *sehen*.
+gs: Tell it in order | A story needs order. Put *zuerst*, *dann* or *danach* first. The verb stays in seat two, so *habe* comes next and *ich* after it.
+gx: **Zuerst habe ich** gefrühstückt. | First I had breakfast.
+gx: **Danach habe ich** gelernt. | After that I studied.
+gq: Then I cooked. | Dann habe ich gekocht. / Dann ich habe gekocht. / Dann ich gekocht habe. | *habe* must be in seat two.
+gr: auf-**ge**-räumt, but bezahlt has **no** ge
+gr: Danach **habe ich** … (verb in seat two)
+d: Was hast du heute gemacht? | Evening in the shared flat. Lisa comes home, Kofi is on the sofa.
+> Lisa | Hallo Kofi! Na, was hast du heute gemacht? | Hi Kofi! So, what did you do today?
+> Kofi | Sehr viel! Zuerst habe ich lange geschlafen. | A lot! First I slept in.
+> Lisa | Aha. Und danach? | I see. And after that?
+> Kofi | Danach habe ich gefrühstückt und Kaffee getrunken. | After that I had breakfast and drank coffee.
+> Lisa | Hast du auch eingekauft? Wir haben keine Milch. | Did you go shopping too? We have no milk.
+> Kofi | Oh, das habe ich vergessen. Tut mir leid! | Oh, I forgot. Sorry!
+> Lisa | Und die Küche? Hast du sie aufgeräumt? | And the kitchen? Did you tidy it?
+> Kofi | Noch nicht. Aber ich habe zwei Stunden Deutsch gelernt! | Not yet. But I studied German for two hours!
+> Lisa | Wirklich? Ich habe den ganzen Tag gearbeitet und bin müde. | Really? I worked all day and I'm tired.
+> Kofi | Dann habe ich eine Überraschung: Ich habe gekocht! | Then I have a surprise: I've cooked!
+> Lisa | Was? Du hast gekocht? Super, ich habe Hunger! | What? You cooked? Great, I'm hungry!
+? What did Kofi do first? | He slept a long time / He had breakfast / He studied | "Zuerst habe ich lange geschlafen."
+? What did he forget? | The shopping / His homework / Breakfast | "Oh, das habe ich vergessen." There is no milk.
+? How long did he study German? | Two hours / All day / Not at all | "zwei Stunden"
+? Why is Lisa happy at the end? | Kofi has cooked / The kitchen is clean / She has a day off | "Ich habe gekocht!"
+r: Mein Tag gestern | An e-mail from Marta to her friend.
+> Liebe Sofia, gestern war ein langer Tag. | Dear Sofia, yesterday was a long day.
+> Ich bin schon um sechs aufgestanden und habe schnell gefrühstückt. | I got up at six and had a quick breakfast.
+> Von acht bis zwölf habe ich im Büro gearbeitet und viele E-Mails geschrieben. | From eight to twelve I worked in the office and wrote lots of e-mails.
+> In der Mittagspause habe ich eine Kollegin getroffen. Wir haben Suppe gegessen und viel gelacht. | In my lunch break I met a colleague. We ate soup and laughed a lot.
+> Am Nachmittag habe ich mit meinem Chef gesprochen. Ab März habe ich mehr Zeit! | In the afternoon I talked to my boss. From March I'll have more time!
+> Am Abend habe ich eingekauft, gekocht und ein bisschen ferngesehen. | In the evening I went shopping, cooked and watched a bit of TV.
+> Und du? Was hast du gemacht? Liebe Grüße, Marta | And you? What did you do? Love, Marta
+? What did Marta do in the morning? | She worked in the office / She cooked / She met her boss | "Von acht bis zwölf habe ich im Büro gearbeitet."
+? What is the good news? | More time from March / A new office / A holiday | "Ab März habe ich mehr Zeit!"
+? What did she eat for lunch? | Soup / Bread / Nothing | "Wir haben Suppe gegessen."
+a: Wann bist du heute aufgestanden? | When did you get up today? | um / aufgestanden | Ich bin um sieben Uhr aufgestanden. | I got up at seven.
+a: Was hast du heute gegessen? | What did you eat today? | gegessen / ich habe | Ich habe Brot mit Käse gegessen. | I ate bread with cheese.
+a: Was hast du gestern gemacht? | What did you do yesterday? | ich habe / gestern / ich bin | Gestern habe ich gearbeitet und Deutsch gelernt. | Yesterday I worked and studied German.
+a: Mit wem hast du heute gesprochen? | Who did you talk to today? | mit / gesprochen | Ich habe mit meiner Mutter gesprochen. | I talked to my mother.
+a: Hast du gestern ferngesehen? | Did you watch TV yesterday? | ja / nein / ferngesehen | Nein, ich habe ein Buch gelesen. | No, I read a book.
+a: Was hast du heute vergessen? | What did you forget today? | vergessen / nichts | Ich habe meinen Schlüssel vergessen. | I forgot my key.
+a: Was machst du jeden Tag zuerst? | What do you do first every day? | zuerst / ich | Zuerst trinke ich einen Kaffee. | First I drink a coffee.
+f: Tell a friend about your day yesterday, from morning to night. | when you got up ; breakfast: what you ate and drank ; what you did from … to … ; who you met or talked to ; the evening ; use zuerst, dann, danach | Gestern bin ich um halb acht aufgestanden. Zuerst habe ich geduscht, danach habe ich gefrühstückt. Ich habe Brot gegessen und Tee getrunken. Von neun bis zwölf habe ich Deutsch gelernt. Dann habe ich einen Freund getroffen, und wir haben zusammen gekocht. Am Abend habe ich aufgeräumt und einen Film gesehen. | Yesterday I got up at half past seven. First I showered, after that I had breakfast. I ate bread and drank tea. From nine to twelve I studied German. Then I met a friend and we cooked together. In the evening I tidied up and watched a film.
+
+== L12
+vt: feste
+v+: im | in (a month, a season)
+v+: gefahren | gone, driven (past of fahren)
+v+: geblieben | stayed (past of bleiben)
+v+: Frohe Weihnachten | merry Christmas
+v+: Alles Gute zum Geburtstag | happy birthday
+v+: das Zuckerfest | Eid al-Fitr
+v+: der Kalender | calendar
+v+: die Familie | family
+v+: das Jahr | year
+v+: die Reise | trip
+v+: passieren | to happen
+s: Im Winter ist es in Deutschland kalt. | In winter it is cold in Germany. | It is cold in Germany in winter. | In winter it's cold in Germany.
+s: Mein Geburtstag ist im August. | My birthday is in August.
+s: Letzten Sommer sind wir nach Spanien geflogen. | Last summer we flew to Spain. | We flew to Spain last summer.
+s: Wie lange seid ihr geblieben? | How long did you stay? | How long did you guys stay?
+s: Wir sind zwei Wochen geblieben. | We stayed two weeks. | We stayed for two weeks.
+s: An Silvester sind viele Leute auf der Straße. | On New Year's Eve many people are on the street. | On New Year's Eve lots of people are in the street. | There are lots of people in the streets on New Year's Eve.
+s: Wir haben getanzt, gesungen und viel gegessen. | We danced, sang and ate a lot.
+s: Um Mitternacht sind wir nach Hause gegangen. | At midnight we went home. | We went home at midnight.
+s: Zu Weihnachten bekommen die Kinder Geschenke. | At Christmas the children get presents. | The children get presents at Christmas. | At Christmas children get presents.
+s: Wie feiert ihr Neujahr? | How do you celebrate New Year? | How do you guys celebrate New Year's?
+s: Ich bin noch nie Ski gefahren. | I have never skied. | I have never been skiing. | I've never been skiing. | I've never skied.
+s: Der Bus ist nicht gekommen. | The bus didn't come. | The bus did not come.
+s: Im Herbst haben wir Ferien. | We have holidays in autumn. | In autumn we have holidays. | We have a school break in autumn.
+s: Herzlichen Glückwunsch! | Congratulations!
+g: Wir ___ im Juli nach Italien gefahren. | sind / haben / hat | We went to Italy in July. | Going from A to B → sein.
+g: Ich ___ gestern viel getanzt. | habe / bin / ist | I danced a lot yesterday. | No A to B → haben.
+g: Er ist um neun ___. | gegangen / geganget / gehen | He left at nine. | gehen → gegangen.
+g: Bist du mit dem Zug ___? | gekommen / gekommt / kommen | Did you come by train? | kommen → gekommen.
+g: Wir sind zu Hause ___. | geblieben / gebleibt / gebleiben | We stayed at home. | bleiben → geblieben, with sein.
+g: Was ___ passiert? | ist / hat / sind | What happened? | Something changes → sein.
+g: Ich bin nach Kairo ___. | geflogen / gefliegt / geflugen | I flew to Cairo. | fliegen → geflogen.
+g: ___ Dezember ist Weihnachten. | Im / Am / Um | Christmas is in December. | Month → im.
+g: ___ Sommer fahren wir ans Meer. | Im / Am / In | In summer we go to the seaside. | Season → im.
+g: Heute ist der ___ Mai. | erste / eins / ersten | Today is the first of May. | der erste Mai is a public holiday: shops are closed!
+g: Wir ___ um Mitternacht noch getanzt. | haben / sind / seid | We were still dancing at midnight. | Dancing on the spot → haben.
+k: It's 24 December and you leave the office. What do you say to colleagues? | Frohe Weihnachten und schöne Feiertage! / Herzlichen Glückwunsch! / Gute Besserung! | From mid-December you hear it everywhere. After 27 December: Guten Rutsch! (into the new year)
+h: Past with sein: the short list
+t: gehen | ist gegangen | kommen | ist gekommen
+t: fahren | ist gefahren | fliegen | ist geflogen
+t: laufen | ist gelaufen | reisen | ist gereist
+t: aufstehen | ist aufgestanden | ankommen | ist angekommen
+t: bleiben | ist geblieben | sein | ist gewesen
+t: passieren | ist passiert | werden | ist geworden
+h: im, am, um: all together
+t: im | months, seasons | im Mai, im Winter
+t: am | days, dates | am Montag, am ersten Mai
+t: um | clock time | um acht Uhr
+t: nothing | years | 2024 (not: in 2024)
+h: What to say on which day
+t: birthday | Alles Gute zum Geburtstag!
+t: Christmas | Frohe Weihnachten!
+t: New Year | Frohes neues Jahr!
+t: Easter | Frohe Ostern!
+t: Eid | Frohes Zuckerfest!
+t: a success | Herzlichen Glückwunsch!
+gs: In which month? | Months and seasons take *im*. Days take *am*, clock times take *um*. For a year you say nothing at all, just the number.
+gx: **Im** Juli habe ich Urlaub. | In July I have holidays.
+gx: **Im** Winter fahren wir Ski. | In winter we go skiing.
+gx: Ich bin 2004 geboren. | I was born in 2004.
+gq: Mein Geburtstag ist ___ März. | im / am / um | A month takes *im*.
+gr: **im** Mai, **am** Montag, **um** acht
+d: Wie war Silvester? | First day of work in January. Two colleagues talk by the coffee machine.
+> Petra | Frohes neues Jahr, Hakan! | Happy New Year, Hakan!
+> Hakan | Danke, dir auch, Petra! Wie hast du gefeiert? | Thanks, you too, Petra! How did you celebrate?
+> Petra | Wir sind nach Hamburg gefahren. Meine Schwester wohnt dort. | We went to Hamburg. My sister lives there.
+> Hakan | Schön! Und was habt ihr gemacht? | Nice! And what did you do?
+> Petra | Zuerst haben wir gegessen. Um elf sind wir zum Hafen gegangen. | First we ate. At eleven we went to the harbour.
+> Hakan | Toll! Seid ihr lange geblieben? | Great! Did you stay long?
+> Petra | Bis zwei Uhr! Und dann ist kein Bus gekommen. | Until two! And then no bus came.
+> Hakan | Oh nein! Was habt ihr gemacht? | Oh no! What did you do?
+> Petra | Wir sind zu Fuß gegangen, eine Stunde! Und du? | We walked, for an hour! And you?
+> Hakan | Ich bin zu Hause geblieben und um zehn eingeschlafen. | I stayed at home and fell asleep at ten.
+> Petra | Um zehn? An Silvester? | At ten? On New Year's Eve?
+> Hakan | Ja! Und am ersten Januar bin ich ganz früh aufgestanden. | Yes! And on the first of January I got up really early.
+? Where did Petra celebrate? | In Hamburg / At home / In Berlin | "Wir sind nach Hamburg gefahren."
+? How did they get home? | On foot / By bus / By taxi | "Wir sind zu Fuß gegangen."
+? What did Hakan do on New Year's Eve? | He slept early / He danced / He went to the harbour | "um zehn eingeschlafen"
+? How long did they stay at the harbour? | Until 2 / Until 11 / One hour | "Bis zwei Uhr!"
+r: Feste im Jahr | A calendar text about celebrations in Germany.
+> Im Januar beginnt das neue Jahr. | The new year begins in January.
+> Im Februar feiert man in Köln und Mainz Karneval. Die Leute tanzen und singen auf der Straße. | In February people celebrate carnival in Cologne and Mainz. They dance and sing in the street.
+> Im März oder April ist Ostern. Die Kinder suchen bunte Eier. | Easter is in March or April. The children look for coloured eggs.
+> Im Herbst, Ende September, beginnt in München das Oktoberfest. | In autumn, at the end of September, the Oktoberfest begins in Munich.
+> Am 3. Oktober ist der Tag der Deutschen Einheit. An diesem Tag arbeitet fast niemand. | 3 October is the Day of German Unity. Almost nobody works on that day.
+> Im Dezember gibt es Weihnachtsmärkte. Am 24. Dezember bekommen die Kinder ihre Geschenke. | In December there are Christmas markets. On 24 December the children get their presents.
+> Viele Familien feiern auch das Zuckerfest. Es ist jedes Jahr zu einer anderen Zeit. | Many families also celebrate Eid. It is at a different time every year.
+? When does the Oktoberfest start? | In September / In October / In August | "Ende September"
+? When do German children get their Christmas presents? | On 24 December / On 25 December / On 6 January | "Am 24. Dezember"
+? Where do people celebrate carnival in the streets? | In Cologne and Mainz / In Munich / In Berlin | "in Köln und Mainz"
+a: Wann hast du Geburtstag? | When is your birthday? | im / am | Ich habe im August Geburtstag. | My birthday is in August.
+a: Wie hast du deinen letzten Geburtstag gefeiert? | How did you celebrate your last birthday? | ich habe / wir haben / gefeiert / ich bin | Ich habe mit Freunden gefeiert. Wir haben Kuchen gegessen. | I celebrated with friends. We ate cake.
+a: Wohin bist du zuletzt gereist? | Where did you last travel to? | nach / ich bin / in | Ich bin nach Hamburg gefahren. | I went to Hamburg.
+a: Was ist dein Lieblingsfest? | What is your favourite celebration? | mein lieblingsfest / ist | Mein Lieblingsfest ist das Zuckerfest. | My favourite celebration is Eid.
+a: Welche Jahreszeit magst du am liebsten? | Which season do you like best? | sommer / winter / frühling / herbst | Ich mag den Sommer am liebsten. | I like summer best.
+a: Bist du schon einmal in München gewesen? | Have you ever been to Munich? | ja / nein / noch nie | Nein, ich bin noch nie in München gewesen. | No, I've never been to Munich.
+a: Deine Freundin hat heute Geburtstag. Was sagst du? | It's your friend's birthday today. What do you say? | alles gute / glückwunsch / geburtstag | Alles Gute zum Geburtstag! | Happy birthday!
+f: Tell someone about a celebration or a trip that you remember well. | when it was: im … ; where you went and how: Ich bin … ; who was there ; what you ate and did: Wir haben … ; how long you stayed ; how it was | Im April haben wir das Zuckerfest gefeiert. Ich bin mit dem Flugzeug nach Kairo geflogen. Meine ganze Familie ist gekommen. Wir haben viel gegessen, und die Kinder haben Geld und Geschenke bekommen. Am Abend sind wir spazieren gegangen. Ich bin eine Woche geblieben. Es war wunderbar! | In April we celebrated Eid. I flew to Cairo. My whole family came. We ate a lot and the children got money and presents. In the evening we went for a walk. I stayed for a week. It was wonderful!

@@ -10,7 +10,7 @@ import { hasCoach } from "../ai/keys";
 import { loadVoice } from "../audio/voice";
 import { currentRef, currentUnit, unitsBefore, wordsBefore, type StationRef } from "../engine/course";
 import { label } from "../engine/gender";
-import { buildEchtDrill, buildSpeakDrill, buildStation, oldGaps, STATIONS } from "../engine/session";
+import { buildEchtDrill, buildSpeakDrill, buildStation, oldGaps, stationsOf } from "../engine/session";
 import { rng, shuffle } from "../engine/text";
 import { buildGender, buildReview, buildRound, currentRound, dayNumber, dueIds, nextWords, place, type Round } from "../engine/words";
 import { currentStreak, finish, heartsNow, localDay, tickTask, todayXp } from "../state/game";
@@ -93,7 +93,7 @@ export default function App() {
   }, [p.settings.theme]);
 
   function startStation(s: StationRef) {
-    const meta = STATIONS.find((x) => x.kind === s.kind)!;
+    const meta = stationsOf(s.lektion).find((x) => x.kind === s.kind)!;
     setLesson({
       title: `${unitName(s.lektion).en}: ${meta.name.toLowerCase()}`,
       color: s.lektion.color,

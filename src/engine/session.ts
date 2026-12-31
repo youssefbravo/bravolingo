@@ -6,21 +6,57 @@ import type {
   ListenPickEx, MatchEx, OrderEx, SpeakEx, TilesEx, TypeEx
 } from "./exercises";
 import { UNSCORED } from "./exercises";
-import { NUMBER_WORDS } from "./numbers";
+import { numberWord } from "./numbers";
 import { normalize, rng, sample, shuffle, tilesOf } from "./text";
 
 /* ---------- stations ---------- */
 
-export type StationKind = "grammar" | "words" | "sentences" | "speak" | "echt" | "test";
+const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
-export const STATIONS: { kind: StationKind; name: string; desc: string }[] = [
-  { kind: "grammar", name: "The rule", desc: "Bravo explains it, then you try" },
-  { kind: "words", name: "New words", desc: "Hear, match and choose" },
-  { kind: "sentences", name: "Sentences", desc: "Build them and write them" },
-  { kind: "speak", name: "Say it", desc: "Speak the sentences out loud" },
-  { kind: "echt", name: "Real German", desc: "What people say on the street" },
-  { kind: "test", name: "Test", desc: "12 mixed questions" }
-];
+export type StationKind =
+  | "grammar" | "practice" | `words${"" | 2 | 3 | 4 | 5 | 6}` | "sentences" | "sentences2"
+  | "dialog" | "read" | "speak" | "answer" | "echt" | "test";
+export interface Station { kind: StationKind; name: string; desc: string }
+
+const PACK = 14;
+/** Words are learned in packs of about 14, so every single one gets its turn. */
+export function wordPacks(l: Lektion): number[][] {
+  const n = Math.min(6, Math.max(1, Math.round(l.vocab.length / PACK)));
+  const size = l.vocab.length / n;
+  return Array.from({ length: n }, (_, p) => range(l.vocab.length).slice(Math.round(p * size), Math.round((p + 1) * size)));
+}
+/** A big pool is split over two stations, so nothing is left to chance. */
+const half = (n: number, part: 0 | 1, min: number) => n < min ? range(n) : range(n).filter((i) => i % 2 === part);
+const TWO_GAPS = 16, TWO_SENTENCES = 20;
+
+const cache = new Map<Lektion, Station[]>();
+/** The steps of a lesson. A lesson only has the steps it has content for. */
+export function stationsOf(l: Lektion): Station[] {
+  let s = cache.get(l);
+  if (s) return s;
+  const packs = wordPacks(l);
+  const words = packs.map((p, i): Station => ({
+    kind: (i ? `words${i + 1}` : "words") as StationKind,
+    name: packs.length > 1 ? `New words ${i + 1}` : "New words",
+    desc: p.slice(0, 3).map((x) => l.vocab[x][1].split(/[,;(]/)[0].trim()).join(", ") + " …"
+  }));
+  s = [
+    { kind: "grammar", name: "The rule", desc: "Bravo explains it, then you try" },
+    ...words.slice(0, 2),
+    { kind: "sentences", name: "Sentences", desc: "Build them and write them" },
+    ...(l.dialog ? [{ kind: "dialog" as const, name: "Listen", desc: l.dialog.title }] : []),
+    ...words.slice(2),
+    ...(l.gaps.length >= TWO_GAPS ? [{ kind: "practice" as const, name: "Practise the rule", desc: "The same rule, new sentences" }] : []),
+    ...(l.sentences.length >= TWO_SENTENCES ? [{ kind: "sentences2" as const, name: "More sentences", desc: "The other half" }] : []),
+    ...(l.read ? [{ kind: "read" as const, name: "Read", desc: l.read.title }] : []),
+    { kind: "speak", name: "Say it", desc: "Speak the sentences out loud" },
+    { kind: "echt", name: "Real German", desc: "What people say on the street" },
+    ...(l.asks?.length ? [{ kind: "answer" as const, name: "Your turn", desc: "Bravo asks, you answer about yourself" }] : []),
+    { kind: "test", name: "Test", desc: "Mixed questions about everything" }
+  ];
+  cache.set(l, s);
+  return s;
+}
 
 export const stationId = (lektion: string, kind: StationKind) => `${lektion}-${kind}`;
 
@@ -65,7 +101,7 @@ export function match(l: Lektion, idx: number[]): MatchEx {
 }
 
 export function listenNumber(l: Lektion, n: number): ListenNumberEx {
-  return { kind: "listenNumber", key: `num:${l.id}:${n}`, lektion: l.id, n, word: NUMBER_WORDS[n] };
+  return { kind: "listenNumber", key: `num:${l.id}:${n}`, lektion: l.id, n, word: numberWord(n) };
 }
 
 /** Distractor tiles: words from other sentences that aren't in the answer. */
@@ -134,43 +170,66 @@ export function echtPick(l: Lektion, i: number, rand: () => number): EchtPickEx 
 
 /* ---------- stations ---------- */
 
-const range = (n: number) => Array.from({ length: n }, (_, i) => i);
 
 /** `prev`: earlier units, mixed in so old grammar keeps coming back. */
 export function buildStation(l: Lektion, kind: StationKind, seed = Date.now(), prev: Lektion[] = []): Exercise[] {
   const rand = rng(seed);
   const V = range(l.vocab.length);
   const S = range(l.sentences.length);
+  const words = /^words(\d?)$/.exec(kind);
+  if (words) {
+    const packs = wordPacks(l);
+    const at = Math.min(packs.length, Number(words[1] || 1)) - 1;
+    const v = shuffle(packs[at], rand);
+    const last = at === packs.length - 1;
+    // Everyone is met once in a match, then once more on its own.
+    const out: Exercise[] = [];
+    for (let i = 0; i < v.length; i += 5) out.push(match(l, [...v.slice(i, i + 5), ...shuffle(v.slice(0, i), rand)].slice(0, 5)));
+    const third = Math.ceil(v.length / 3);
+    out.push(
+      ...v.slice(0, third).map((i) => choice(l, i, "de-en", rand)),
+      ...v.slice(third, 2 * third).map((i) => choice(l, i, "en-de", rand)),
+      ...v.slice(2 * third).map((i) => listenPick(l, i, rand))
+    );
+    if (l.numbers && last) out.push(...numbers(l, 4, rand));
+    return [...out.slice(0, 1), ...interleave(out.slice(1), rand)];
+  }
   switch (kind) {
-    case "grammar": {
-      const gaps = sample(range(l.gaps.length), 7, rand).map((i) => gap(l, i, rand));
+    case "grammar":
+    case "practice": {
+      const pool = half(l.gaps.length, kind === "grammar" ? 0 : 1, TWO_GAPS);
+      const gaps = sample(pool, kind === "grammar" ? 9 : 14, rand).map((i) => gap(l, i, rand));
       const ord = sample(l.order, 3, rand).map((i) => order(l, i, rand));
-      return [...gaps, ...ord, ...oldGaps(prev, 2, rand)];
+      return [...gaps, ...ord, ...oldGaps(prev, kind === "grammar" ? 2 : 3, rand)];
     }
-    case "words": {
-      const v = shuffle(V, rand);
-      const out: Exercise[] = [
-        match(l, v.slice(0, 5)),
-        ...v.slice(0, 3).map((i) => choice(l, i, "de-en", rand)),
-        ...v.slice(5, 7).map((i) => choice(l, i, "en-de", rand)),
-        ...v.slice(7, 9).map((i) => listenPick(l, i, rand))
-      ];
-      if (l.numbers) {
-        out.push(...sample(range(21), 2, rand).map((n) => listenNumber(l, n)));
-      } else {
-        out.push(match(l, v.slice(9, 14)), listenPick(l, v[3], rand));
-      }
-      return interleave(out, rand);
-    }
-    case "sentences": {
-      const s = shuffle(S, rand);
+    case "sentences":
+    case "sentences2": {
+      const s = shuffle(half(S.length, kind === "sentences" ? 0 : 1, TWO_SENTENCES), rand);
       return interleave([
         ...s.slice(0, 3).map((i) => tiles(l, i, "en", rand)),
         ...s.slice(3, 5).map((i) => tiles(l, i, "de", rand)),
         ...s.slice(5, 7).map((i) => tiles(l, i, "de", rand, true)),
-        ...s.slice(7, 10).map((i) => typeDe(l, i))
+        ...s.slice(7, 16).map((i) => typeDe(l, i))
       ], rand);
     }
+    case "dialog":
+    case "read": {
+      const st = l[kind];
+      if (!st) return [];
+      const own = shuffle(range(st.lines.length).filter((i) => { const n = st.lines[i].de.split(" ").length; return n > 2 && n < 13; }), rand);
+      return [
+        { kind: "story", key: `${kind}:${l.id}`, lektion: l.id, story: st, listen: kind === "dialog" },
+        ...st.questions.map((q, i): Exercise => ({
+          kind: "question", key: `${kind}q:${l.id}:${i}`, lektion: l.id, q: q.q, options: shuffle([...q.options], rand), answer: q.options[0], why: q.why
+        })),
+        ...own.slice(0, 4).map((i): Exercise => ({ kind: "speak", key: `${kind}s:${l.id}:${i}`, lektion: l.id, de: st.lines[i].de, en: st.lines[i].en }))
+      ];
+    }
+    case "answer":
+      return [
+        ...(l.asks ?? []).map((a, i): Exercise => ({ kind: "answer", key: `ask:${l.id}:${i}`, lektion: l.id, ...a })),
+        ...(l.talk ? [{ kind: "talk" as const, key: `talk:${l.id}`, lektion: l.id, ...l.talk }] : [])
+      ];
     case "speak": {
       const s = shuffle(S, rand);
       return [
@@ -193,24 +252,32 @@ export function buildStation(l: Lektion, kind: StationKind, seed = Date.now(), p
       return [...out, ...sample(old, Math.max(0, 4 - l.picks.length), rand)];
     }
     case "test": {
+      // A longer lesson gets a longer test.
+      const big = l.vocab.length > 30;
       const v = shuffle(V, rand);
       const s = shuffle(S, rand);
-      const out: Exercise[] = [
-        ...sample(range(l.gaps.length), 3, rand).map((i) => gap(l, i, rand)),
-        choice(l, v[0], "de-en", rand),
-        choice(l, v[1], "en-de", rand),
-        listenPick(l, v[2], rand),
+      return shuffle<Exercise>([
+        ...sample(range(l.gaps.length), big ? 6 : 3, rand).map((i) => gap(l, i, rand)),
+        ...v.slice(0, big ? 4 : 1).map((i) => choice(l, i, "de-en", rand)),
+        ...v.slice(4, big ? 8 : 5).map((i) => choice(l, i, "en-de", rand)),
+        ...v.slice(8, big ? 11 : 9).map((i) => listenPick(l, i, rand)),
         tiles(l, s[0], "en", rand),
         tiles(l, s[1], "de", rand),
-        typeDe(l, s[2]),
+        ...s.slice(4, big ? 7 : 5).map((i) => typeDe(l, i)),
         order(l, l.order[Math.floor(rand() * l.order.length)], rand),
         echtPick(l, Math.floor(rand() * l.picks.length), rand),
-        l.numbers ? listenNumber(l, Math.floor(rand() * 21)) : tiles(l, s[3], "de", rand, true)
-      ];
-      return shuffle(out, rand);
+        ...(l.numbers ? numbers(l, 1, rand) : [tiles(l, s[3], "de", rand, true)])
+      ], rand);
     }
   }
+  throw new Error(`No station ${kind}`);
 }
+
+/** All numbers to 100; past that, a fixed choice, so that each one can be recorded. */
+export const numbersOf = (l: Lektion) => range((l.numbers ?? -1) + 1).filter((x) => x <= 100 || x % 100 === 0 || x % 37 === 0);
+/** Different numbers; past 20, mostly the ones that are said back to front. */
+const numbers = (l: Lektion, n: number, rand: () => number) =>
+  sample(numbersOf(l).filter((x) => x < 21 || x % 10 > 1 || x % 100 === 0), n, rand).map((x) => listenNumber(l, x));
 
 /** Say what people really say. */
 function sayReal(l: Lektion, i: number): SpeakEx {

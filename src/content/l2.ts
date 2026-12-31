@@ -6,7 +6,7 @@ const l2: Omit<Lektion, "level" | "label"> = {
   "line": "U2",
   "color": "#e0442b",
   "title": "Beruf & Zahlen",
-  "topic": "Jobs, studies, numbers 0–20, age",
+  "topic": "Jobs, studies, family status, numbers 0–100",
   "vocab": [
     ["arbeiten", "to work"],
     ["studieren", "to study (at uni)"],
@@ -29,7 +29,7 @@ const l2: Omit<Lektion, "level" | "label"> = {
     ["nicht", "not"],
     ["das Jahr", "the year"]
   ],
-  "numbers": true,
+  "numbers": 100,
   "sentences": [
     {
       "de": "Was machst du beruflich?",

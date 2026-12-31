@@ -1,0 +1,1032 @@
+// Lessons 13 to 24. Topics follow the course book; every text is our own.
+
+== L13
+v: Weg ; links ; rechts ; geradeaus ; Ampel ; Kreuzung ; Brücke ; Ecke ; Platz ; Zentrum ; Mitte ; Straße ; Stadtplan ; Navi ; abbiegen ; wenden ; Post ; Bank ; Bäckerei ; Supermarkt ; Apotheke ; Krankenhaus ; Polizei ; Hotel ; Kirche ; Dom ; Bahnhof ; Haltestelle ; neben ; hinter ; zwischen ; unter ; über ; an ; auf ; vor ; gegenüber ; fremd ; genau ; danken ; weit ; nah
+v+: zu Fuß | on foot
+v+: der Eingang | entrance
+v+: der Ausgang | exit
+v+: das Café | café
+v+: die nächste Straße | the next street
+s: Entschuldigung, ich suche die Post. | Excuse me, I'm looking for the post office. | Excuse me, I am looking for the post office.
+s: Fahren Sie die nächste Straße rechts. | Take the next street on the right. | Turn right at the next street. | Drive down the next street on the right.
+s: Gehen Sie über die Brücke. | Go over the bridge. | Go across the bridge. | Walk across the bridge.
+s: Die Bäckerei ist an der Ecke. | The bakery is on the corner. | The bakery is at the corner.
+s: Das Café ist zwischen der Bank und dem Kino. | The café is between the bank and the cinema.
+s: Ich warte vor dem Eingang. | I'm waiting in front of the entrance. | I am waiting in front of the entrance. | I'll wait in front of the entrance.
+s: Das Auto steht unter der Brücke. | The car is under the bridge. | The car is parked under the bridge.
+s: Tut mir leid, ich bin auch fremd hier. | Sorry, I'm a stranger here too. | I'm sorry, I'm new here too. | I'm sorry, I'm not from here either.
+s: Fragen Sie doch den Mann dort. | Why don't you ask the man over there? | Ask the man over there.
+s: Vielen Dank für Ihre Hilfe! | Thank you very much for your help! | Many thanks for your help! | Thanks a lot for your help!
+s: Die Haltestelle ist gleich hier vorne. | The stop is just up here. | The bus stop is right up here. | The stop is right here in front.
+s: Bitte wenden Sie an der Kreuzung. | Please turn around at the crossroads. | Please make a U-turn at the intersection. | Please turn around at the intersection.
+g: Der Bus hält vor ___ Kirche. | der / die / dem | The bus stops in front of the church. | die Kirche → vor der Kirche.
+g: Das Hotel ist an ___ Ecke. | der / die / dem | The hotel is on the corner. | die Ecke → an der Ecke.
+g: Der Schlüssel liegt unter ___ Buch. | dem / das / der | The key is under the book. | das Buch → dem.
+g: Ich bin ___ Supermarkt. | im / in / zum | I'm in the supermarket. | in + dem = im.
+g: Wir treffen uns ___ Bahnhof. | am / im der / an | We're meeting at the station. | an + dem = am.
+g: Die Bilder hängen ___ der Wand. | an / auf / in | The pictures are hanging on the wall. | On a wall → an. On top of a table → auf.
+g: Das Handy liegt ___ dem Tisch. | auf / an / in | The phone is on the table. | On top of → auf.
+g: Der Park ist zwischen ___ Häusern. | den / die / der | The park is between the houses. | Plural → den, and the noun takes -n.
+g: Biegen Sie die zweite Straße links ___. | ab / an / aus | Turn left at the second street. | abbiegen splits.
+g: ___ ist der Dom? – Neben dem Bahnhof. | Wo / Wohin / Woher | Where is the cathedral? | A place, no movement → wo.
+k: A tourist asks you the way, but you don't know it. | Tut mir leid, das weiß ich leider nicht. / Nein! / Gehen Sie weg! | Add: Fragen Sie mal dort! and point. "Gehen Sie weg" means go away.
+h: Where? preposition + dative
+t: | der / das | die | plural
+t: in | im Park | in der Bank | in den Häusern
+t: an | am Bahnhof | an der Ecke | an den Ampeln
+t: auf | auf dem Platz | auf der Brücke | auf den Straßen
+t: neben, vor, hinter | neben dem Hotel | vor der Post | hinter den Häusern
+t: unter, über | unter dem Tisch | über der Tür | über den Dächern
+t: zwischen | zwischen dem Kino und der Bank | zwischen der Post und dem Café | zwischen den Autos
+h: Say the way
+t: ask | Entschuldigung, wo ist hier …? Wie komme ich zum / zur …?
+t: straight on | Gehen Sie immer geradeaus.
+t: turn | Biegen Sie an der Ampel links ab.
+t: first, second | die erste Straße rechts, die zweite links
+t: far? | Das ist nicht weit, nur fünf Minuten zu Fuß.
+d: Wo ist hier das Museum? | Amira is a tourist in Dresden. She asks a passer-by for the way.
+> Amira | Entschuldigung, können Sie mir helfen? | Excuse me, can you help me?
+> Mann | Ja, gern. Was suchen Sie? | Yes, of course. What are you looking for?
+> Amira | Ich suche das Stadtmuseum. | I'm looking for the city museum.
+> Mann | Das Stadtmuseum? Das ist nicht weit. Gehen Sie hier geradeaus. | The city museum? It isn't far. Go straight on here.
+> Amira | Geradeaus, okay. | Straight on, okay.
+> Mann | An der zweiten Ampel gehen Sie links. Dann sehen Sie eine Kirche. | At the second traffic light you go left. Then you'll see a church.
+> Amira | Und das Museum ist neben der Kirche? | And the museum is next to the church?
+> Mann | Nein, hinter der Kirche, gegenüber vom Park. | No, behind the church, opposite the park.
+> Amira | Entschuldigung, noch einmal bitte: die erste oder die zweite Ampel? | Sorry, once more please: the first or the second traffic light?
+> Mann | Die zweite. Zu Fuß sind es zehn Minuten. | The second. It's ten minutes on foot.
+> Amira | Vielen Dank! | Thank you very much!
+> Mann | Gern! Aber Achtung: Das Museum ist am Montag zu. | You're welcome! But careful: the museum is closed on Mondays.
+? Where does Amira have to turn left? | At the second traffic light / At the first traffic light / At the church | "An der zweiten Ampel gehen Sie links."
+? Where is the museum? | Behind the church / Next to the church / In the park | "hinter der Kirche, gegenüber vom Park"
+? How far is it? | Ten minutes on foot / Two minutes / Ten minutes by bus | "Zu Fuß sind es zehn Minuten."
+? What is the problem on Mondays? | The museum is closed / There is no bus / It is expensive | "am Montag zu"
+r: So findet ihr uns! | Jonas has moved. He sends his friends the way to his party.
+> Hallo Leute, am Samstag ist meine Party. So findet ihr mein Haus: | Hi everyone, my party is on Saturday. This is how you find my house:
+> Fahrt mit der U-Bahn bis zur Haltestelle Marktplatz. | Take the underground to the stop Marktplatz.
+> Nehmt den Ausgang links. Ihr steht jetzt vor einer Bäckerei. | Take the exit on the left. You're now standing in front of a bakery.
+> Geht geradeaus bis zur Kreuzung und dann rechts in die Gartenstraße. | Go straight on to the crossroads and then right into Gartenstraße.
+> Nach der Brücke seht ihr einen kleinen Park. | After the bridge you'll see a small park.
+> Mein Haus ist zwischen dem Park und der Apotheke, Nummer 14. | My house is between the park and the pharmacy, number 14.
+> Der Eingang ist hinter dem Haus, im Hof. | The entrance is behind the house, in the courtyard.
+> Kommt ihr mit dem Auto? Es gibt Parkplätze auf dem Marktplatz. | Are you coming by car? There are parking spaces on the market square.
+? What is in front of the underground exit? | A bakery / A bridge / A pharmacy | "Ihr steht jetzt vor einer Bäckerei."
+? Where is the entrance? | Behind the house / In the park / Next to the pharmacy | "hinter dem Haus, im Hof"
+? Where can you park? | On the market square / In Gartenstraße / Behind the house | "auf dem Marktplatz"
+a: Entschuldigung, wo ist hier ein Supermarkt? | Excuse me, where is there a supermarket here? | neben / hinter / vor / an der / am / gegenüber / geradeaus / links / rechts / nicht von hier / zwischen / in der | Gehen Sie geradeaus, der Supermarkt ist neben der Bank. | Go straight on, the supermarket is next to the bank.
+a: Wo wohnst du genau? | Where exactly do you live? | ich wohne / in der / neben / am / im / gegenüber | Ich wohne in der Schillerstraße, neben dem Park. | I live in Schillerstraße, next to the park.
+a: Wie komme ich von deinem Haus zum Bahnhof? | How do I get from your house to the station? | gehen sie / geh / fahr / fahren sie / geradeaus / mit / links / rechts | Geh geradeaus und dann an der Ampel links. | Go straight on and then left at the traffic light.
+a: Ist das weit? | Is it far? | ja / nein / minuten / weit | Nein, nur zehn Minuten zu Fuß. | No, only ten minutes on foot.
+a: Was ist gegenüber von deinem Haus? | What is opposite your house? | gegenüber / ein / eine / ist | Gegenüber ist eine Bäckerei. | Opposite there is a bakery.
+a: Wo ist dein Handy gerade? | Where is your phone right now? | auf / in / neben / unter / im / hand / tasche | Mein Handy liegt auf dem Tisch. | My phone is on the table.
+f: A friend is visiting you for the first time. Leave them a voice message with the way from the station to your home. | greet them ; which bus or train ; where they get off ; straight on, left, right ; what they see on the way: neben, gegenüber, an der Ecke ; how long it takes | Hallo Sami! Du kommst am Hauptbahnhof an. Nimm die Straßenbahn Nummer drei und steig am Rathaus aus. Geh geradeaus bis zur Ampel und dann rechts. An der Ecke siehst du eine Bäckerei. Mein Haus ist neben der Bäckerei, gegenüber vom Park. Zu Fuß sind es fünf Minuten. Bis später! | Hi Sami! You arrive at the main station. Take tram number three and get off at the town hall. Go straight on to the traffic light and then right. On the corner you'll see a bakery. My house is next to the bakery, opposite the park. It's five minutes on foot. See you later!
+
+== L14
+vt: haus
+v+: das Möbel | piece of furniture
+v+: möbliert | furnished
+v+: die Kaution | deposit
+v+: der Schlüssel | key
+v+: umziehen | to move (house)
+v+: bezahlen | to pay
+s: Wie viele Zimmer hat die Wohnung? | How many rooms does the flat have? | How many rooms does the apartment have?
+s: Die Wohnung ist im Erdgeschoss. | The flat is on the ground floor. | The apartment is on the ground floor.
+s: Gibt es einen Aufzug? | Is there a lift? | Is there an elevator?
+s: Das Schlafzimmer ist sehr ruhig. | The bedroom is very quiet.
+s: Unser Keller ist dunkel und kalt. | Our cellar is dark and cold. | Our basement is dark and cold.
+s: Die Wohnung ist 65 Quadratmeter groß. | The flat is 65 square metres. | The apartment is 65 square meters. | The flat is 65 square metres big.
+s: Peters Wohnung liegt sehr zentral. | Peter's flat is very central. | Peter's apartment is very central. | Peter's flat is in a very central location.
+s: Seine Küche ist modern, aber schmal. | His kitchen is modern but narrow. | His kitchen is modern, but narrow.
+s: Ihre Nachbarin ist laut. | Her neighbour is loud. | Her neighbor is loud. | Her neighbour is noisy.
+s: Ist die Wohnung noch frei? | Is the flat still available? | Is the apartment still available? | Is the flat still free?
+s: Wir ziehen im März um. | We are moving in March. | We're moving in March.
+s: Er wohnt in einer WG mit drei Studenten. | He lives in a shared flat with three students. | He lives in a flat share with three students.
+g: Maria hat einen Garten. ___ Garten ist groß. | Ihr / Sein / Ihre | Maria has a garden. Her garden is big. | Maria → ihr. der Garten → no ending.
+g: Karim hat eine Katze. ___ Katze heißt Mimi. | Seine / Ihre / Sein | Karim has a cat. His cat is called Mimi. | Karim → sein, die Katze → seine.
+g: Eva liebt ___ Balkon. | ihren / ihr / seinen | Eva loves her balcony. | Eva → ihr, der Balkon gets it → ihren.
+g: Tom verkauft ___ Auto. | sein / seinen / ihr | Tom is selling his car. | das Auto → sein.
+g: Das ist ___ Zimmer. (Leon) | Leons / Leon / von Leon das | That's Leon's room. | Name + s.
+g: Die Wohnung ist ___ zweiten Stock. | im / am / auf | The flat is on the second floor. | in + dem = im.
+g: Die ___ ist 700 Euro im Monat. | Miete / Mieter / Vermieter | The rent is 700 euros a month. | die Miete = rent. der Vermieter = landlord.
+g: Das Bad ist nicht breit, es ist ___. | schmal / hoch / hell | The bathroom isn't wide, it's narrow. | breit and schmal are a pair.
+k: You read: "2-Zi.-Whg., 54 m², 620 € warm". What does "warm" mean? | Heating and extras are included. / The flat is never cold. / It has a new heater. | Kalt = only the rent. Warm = rent plus heating and side costs. Always ask which!
+h: sein or ihr?
+t: | der Garten | das Haus | die Küche | die Zimmer
+t: Tom (his) | sein Garten | sein Haus | seine Küche | seine Zimmer
+t: Anna (her) | ihr Garten | ihr Haus | ihre Küche | ihre Zimmer
+t: he/she sees | seinen, ihren Garten | sein, ihr Haus | seine, ihre Küche | seine, ihre Zimmer
+h: Read a flat ad
+t: Whg. | Wohnung | flat
+t: Zi. | Zimmer | room
+t: EG, 1. OG | Erdgeschoss, erstes Obergeschoss | ground floor, 1st floor
+t: KM | Kaltmiete | rent without extras
+t: NK | Nebenkosten | side costs
+t: WM | Warmmiete | rent with everything
+t: Kt. | Kaution | deposit
+n: A three-room flat in Germany means two bedrooms and a living room. Kitchen and bathroom aren't counted.
+gs: Which floor? | Germans start counting above the ground. The *Erdgeschoss* is at street level. The *erster Stock* is one floor up, so what Americans call the second floor.
+gx: im Erdgeschoss | on the ground floor
+gx: im ersten Stock | on the first floor
+gx: im dritten Stock | on the third floor
+gq: You walk in from the street and go up one floor. You are | im ersten Stock / im zweiten Stock / im Erdgeschoss | One floor up is *der erste Stock*.
+gr: ground floor = **Erdgeschoss**, one up = **erster Stock**
+d: Die Wohnungsbesichtigung | Dina is looking at a flat. Mr Krause, the landlord, shows her around.
+> Herr Krause | Guten Tag, kommen Sie rein! Das ist der Flur. | Hello, come in! This is the hallway.
+> Dina | Danke. Oh, das Wohnzimmer ist aber schön hell! | Thank you. Oh, the living room is nice and bright!
+> Herr Krause | Ja, und es hat einen Balkon. Er ist klein, aber sehr ruhig. | Yes, and it has a balcony. It's small but very quiet.
+> Dina | Wie groß ist die Wohnung? | How big is the flat?
+> Herr Krause | 58 Quadratmeter. Hier ist das Schlafzimmer, und dort ist die Küche. | 58 square metres. Here is the bedroom, and there is the kitchen.
+> Dina | Und wo ist das Bad? | And where is the bathroom?
+> Herr Krause | Neben der Küche. Es hat leider kein Fenster. | Next to the kitchen. Unfortunately it has no window.
+> Dina | Hm. Und wie hoch ist die Miete? | Hm. And how much is the rent?
+> Herr Krause | 640 Euro kalt, plus 160 Euro Nebenkosten. | 640 euros cold, plus 160 euros side costs.
+> Dina | Also 800 Euro. Gibt es einen Aufzug? | So 800 euros. Is there a lift?
+> Herr Krause | Nein, aber wir sind nur im ersten Stock. | No, but we're only on the first floor.
+> Dina | Die Wohnung gefällt mir. Wann ist sie frei? | I like the flat. When is it available?
+> Herr Krause | Ab dem ersten März. | From the first of March.
+? What does Dina pay in total each month? | 800 euros / 640 euros / 160 euros | 640 kalt + 160 Nebenkosten.
+? What is the problem with the bathroom? | It has no window / It is too big / It is in the hallway | "Es hat leider kein Fenster."
+? Where is the flat? | On the first floor / On the ground floor / On the top floor | "nur im ersten Stock"
+? When can she move in? | On 1 March / Today / On 3 January | "Ab dem ersten März."
+r: Wohnungsanzeigen | Four ads. Which one would you call?
+> 1. Helle 2-Zimmer-Wohnung, 60 Quadratmeter, vierter Stock ohne Aufzug, 590 Euro kalt. | 1. Bright 2-room flat, 60 square metres, fourth floor without lift, 590 euros cold.
+> 2. WG sucht Mitbewohnerin: Zimmer 14 Quadratmeter, 380 Euro warm, zentral, kein Fernseher! | 2. Flat share seeks female flatmate: room 14 square metres, 380 euros warm, central, no TV!
+> 3. Haus am Stadtrand mit Garten und Garage, vier Zimmer, für eine Familie. 1.450 Euro. | 3. House on the edge of town with garden and garage, four rooms, for a family. 1,450 euros.
+> 4. Kleines möbliertes Apartment, nur drei Monate, von April bis Juni, 520 Euro warm. | 4. Small furnished apartment, only three months, from April to June, 520 euros warm.
+> Bitte schreiben Sie eine E-Mail und erzählen Sie etwas über sich. | Please write an e-mail and tell us something about yourself.
+> Haustiere sind in Wohnung 1 und 2 leider nicht erlaubt. | Unfortunately pets are not allowed in flats 1 and 2.
+? You need a place for three months and have no furniture. | Number 4 / Number 1 / Number 3 | möbliert = with furniture, "nur drei Monate".
+? Your grandma can't climb stairs. Which one is bad for her? | Number 1 / Number 3 / None | "vierter Stock ohne Aufzug"
+? You have a dog and three children. | Number 3 / Number 2 / Number 1 | A garden, four rooms, and pets are only forbidden in 1 and 2.
+a: Wie viele Zimmer hat deine Wohnung? | How many rooms does your flat have? | zimmer / hat / ich habe | Meine Wohnung hat zwei Zimmer. | My flat has two rooms.
+a: Was gefällt dir an deiner Wohnung? | What do you like about your flat? | gefällt / ist / der / die / das / mein / meine | Das Wohnzimmer ist groß und hell. | The living room is big and bright.
+a: Was gefällt dir nicht? | What don't you like? | nicht / zu / kein / keine / keinen / laut / klein | Die Küche ist zu klein. | The kitchen is too small.
+a: In welchem Stock wohnst du? | Which floor do you live on? | im / stock / erdgeschoss | Ich wohne im dritten Stock. | I live on the third floor.
+a: Wie sind deine Nachbarn? | What are your neighbours like? | sie sind / nachbarn / nett / laut / ruhig / freundlich | Meine Nachbarn sind nett, aber laut. | My neighbours are nice but loud.
+a: Beschreib das Haus von einem Freund. | Describe a friend's house. | sein / seine / ihr / ihre / das haus / er / sie | Sein Haus hat einen Garten und eine Garage. | His house has a garden and a garage.
+a: Sie rufen wegen der Wohnung an? Was möchten Sie wissen? | You're calling about the flat? What would you like to know? | wie / gibt es / wann / ist / hat / kann | Wie hoch ist die Miete, und wann ist die Wohnung frei? | How much is the rent, and when is the flat available?
+f: Show a friend your home on a video call, room by room. | how many rooms and how big ; which floor ; every room: big, small, bright ; what you like ; what you don't like ; the neighbours or the street | Hallo! Das ist meine Wohnung. Sie hat zwei Zimmer, eine Küche und ein Bad. Ich wohne im zweiten Stock. Hier ist das Wohnzimmer, es ist hell und gemütlich. Das Schlafzimmer ist klein, aber sehr ruhig. Die Küche gefällt mir nicht, sie ist zu schmal. Aber ich habe einen Balkon! Meine Nachbarn sind sehr nett. | Hi! This is my flat. It has two rooms, a kitchen and a bathroom. I live on the second floor. This is the living room, it's bright and cosy. The bedroom is small but very quiet. I don't like the kitchen, it's too narrow. But I have a balcony! My neighbours are very nice.
+
+== L15
+v: Park ; Garten ; Spielplatz ; Kindergarten ; Bibliothek ; Rathaus ; Turm ; Fluss ; Hafen ; Markt ; Geschäft ; Laden ; Schule ; Museum ; Theater ; Kino ; Schwimmbad ; Restaurant ; Straße ; Dorf ; helfen ; gehören ; gefallen ; danken ; schmecken ; passen ; ruhig ; laut ; schön ; langweilig ; interessant ; sauber ; schmutzig ; zentral ; viele ; Nachbar ; Nachbarin ; Fahrrad ; Mensch ; Leute
+v+: es gibt | there is, there are
+v+: das Stadtviertel | neighbourhood
+v+: der Parkplatz | parking space
+v+: die Fabrik | factory
+v+: mir | (to) me
+v+: dir | (to) you
+v+: ihm | (to) him
+v+: Ihnen | (to) you (formal)
+v+: uns | (to) us
+v+: euch | (to) you all
+v+: leider | unfortunately
+v+: der Imbiss | snack bar
+s: Mein Viertel gefällt mir gut. | I like my neighbourhood. | I like my neighborhood a lot. | I like my neighbourhood a lot.
+s: Gefällt dir das Zentrum nicht? | Don't you like the centre? | Don't you like the city centre? | Don't you like the center?
+s: Hier gibt es viele Geschäfte und Restaurants. | There are many shops and restaurants here. | There are lots of shops and restaurants here.
+s: Der Laden gehört meinem Onkel. | The shop belongs to my uncle. | The store belongs to my uncle.
+s: Gehört Ihnen das Auto? | Does the car belong to you? | Is this your car? | Is that your car?
+s: Das Essen im Restaurant schmeckt uns sehr gut. | We like the food in the restaurant very much. | The food in the restaurant tastes very good to us. | We really like the food at the restaurant.
+s: Ich helfe meiner Nachbarin im Garten. | I help my neighbour in the garden. | I'm helping my neighbor in the garden. | I am helping my neighbour in the garden.
+s: Am Samstag ist hier immer ein Markt. | On Saturdays there is always a market here. | There's always a market here on Saturdays. | On Saturday there is always a market here.
+s: Die Straße ist mir zu laut. | The street is too noisy for me. | The street is too loud for me.
+s: Wo kann man hier gut essen? | Where can you eat well here? | Where can one eat well here? | Where can you get good food here?
+s: Die Bibliothek ist kostenlos und sehr ruhig. | The library is free and very quiet.
+s: Passt dir der Termin am Montag? | Does the appointment on Monday suit you? | Does Monday's appointment work for you? | Does the appointment on Monday work for you?
+g: Gefällt ___ das Viertel, Herr Aydin? | Ihnen / Sie / Ihr | Do you like the neighbourhood, Mr Aydin? | Formal → Ihnen.
+g: Das Haus gehört ___. (wir) | uns / wir / unser | The house belongs to us. | wir → uns.
+g: Die Pizza schmeckt ___ nicht. (er) | ihm / ihn / ihr | He doesn't like the pizza. | er → ihm.
+g: Die Blumen ___ meiner Mutter. | gefallen / gefällt / gefalle | My mother likes the flowers. | The flowers do the pleasing: plural → gefallen.
+g: In unserer Straße gibt es ___ Bäckerei. | eine / einer / ein | There is a bakery in our street. | es gibt + accusative: die → eine.
+g: Hier gibt es leider ___ Parkplatz. | keinen / kein / keinem | Unfortunately there is no parking space here. | der Parkplatz → keinen.
+g: Ich helfe ___ Freund. | meinem / meinen / mein | I'm helping my friend. | helfen + dative: der → meinem.
+g: Danken Sie ___ Frau! | Ihrer / Ihre / Ihr | Thank your wife! | danken + dative: die → Ihrer.
+k: Someone shows you their new flat. You really like it. | Die Wohnung gefällt mir sehr! / Ich gefalle die Wohnung! / Die Wohnung schmeckt mir! | The flat pleases me. "Ich gefalle …" would mean that YOU are pretty.
+h: To me, to you: the dative persons
+t: ich | mir | wir | uns
+t: du | dir | ihr | euch
+t: er, es | ihm | sie / Sie | ihnen / Ihnen
+t: sie (she) | ihr | |
+h: Five verbs that want the dative
+t: gefallen | Das gefällt mir. | I like that.
+t: gehören | Das gehört mir. | That's mine.
+t: helfen | Hilf mir bitte! | Help me, please!
+t: danken | Ich danke dir. | I thank you.
+t: schmecken, passen | Das schmeckt mir. Das passt mir. | I like it (food). It suits me.
+gs: There is, there are | *es gibt* means both there is and there are. It never changes. What comes after it gets the action, so *der* words take *einen* or *keinen*.
+gx: **Es gibt** einen Park. | There is a park.
+gx: **Es gibt** viele Cafés. | There are many cafés.
+gx: **Gibt es** hier eine Post? | Is there a post office here?
+gq: der Markt: Hier gibt es ___ Markt. | einen / ein / der | After *es gibt*, *der Markt* becomes *einen Markt*.
+gr: **es gibt** + einen / eine / ein: there is, there are
+d: Neu im Viertel | Rami has just moved in. He meets his neighbour Mrs Schulz on the stairs.
+> Frau Schulz | Ah, Sie sind neu hier! Gefällt Ihnen die Wohnung? | Ah, you're new here! Do you like the flat?
+> Rami | Ja, sie gefällt mir sehr gut. Aber ich kenne das Viertel noch nicht. | Yes, I like it very much. But I don't know the area yet.
+> Frau Schulz | Kein Problem! Was brauchen Sie denn? | No problem! What do you need?
+> Rami | Gibt es hier einen Supermarkt? | Is there a supermarket here?
+> Frau Schulz | Ja, zwei! Der Supermarkt an der Ecke ist billig. | Yes, two! The supermarket on the corner is cheap.
+> Rami | Und wo kann man gut essen? | And where can you eat well?
+> Frau Schulz | Im „Olivenbaum“. Das Restaurant gehört meinem Sohn. | At the "Olivenbaum". The restaurant belongs to my son.
+> Rami | Oh, interessant! Gibt es auch einen Park? | Oh, interesting! Is there a park too?
+> Frau Schulz | Ja, am Fluss. Dort gibt es auch einen Spielplatz. Haben Sie Kinder? | Yes, by the river. There's a playground there too. Do you have children?
+> Rami | Nein, aber einen Hund. | No, but I have a dog.
+> Frau Schulz | Dann gefällt Ihnen der Park bestimmt! | Then you'll definitely like the park!
+> Rami | Vielen Dank, Frau Schulz. Sie haben mir sehr geholfen. | Thank you very much, Mrs Schulz. You've helped me a lot.
+? Who owns the restaurant? | Mrs Schulz's son / Mrs Schulz / Rami | "Das Restaurant gehört meinem Sohn."
+? Where is the park? | By the river / On the corner / Behind the supermarket | "am Fluss"
+? Why will Rami like the park? | He has a dog / He has children / He likes sports | "Nein, aber einen Hund."
+? How many supermarkets are there? | Two / One / None | "Ja, zwei!"
+r: Mein Stadtviertel: ein Blog | A blogger writes about the area where they live.
+> Seit zwei Jahren wohne ich in Ehrenfeld, in Köln. | I've been living in Ehrenfeld, in Cologne, for two years.
+> Früher gab es hier Fabriken, heute gibt es Cafés, kleine Läden und Theater. | There used to be factories here, today there are cafés, small shops and theatres.
+> Mir gefällt die Venloer Straße. Dort findet man alles: türkisches Gemüse, italienisches Eis, alte Bücher. | I like Venloer Straße. You find everything there: Turkish vegetables, Italian ice cream, old books.
+> Mein Lieblingsort ist ein Café im Hof. Der Kuchen schmeckt mir dort am besten. | My favourite place is a café in a courtyard. I like the cake there best.
+> Leider gibt es wenige Parks und fast keine Parkplätze. | Unfortunately there are few parks and hardly any parking spaces.
+> Am Wochenende ist es laut. Meiner Oma gefällt das nicht, aber mir macht es Spaß. | At the weekend it's loud. My grandma doesn't like that, but I enjoy it.
+> Und ihr? Wie gefällt euch euer Viertel? | And you? How do you like your neighbourhood?
+? What was in Ehrenfeld before? | Factories / Parks / Hotels | "Früher gab es hier Fabriken."
+? What is missing there? | Parking spaces and parks / Shops / Cafés | "wenige Parks und fast keine Parkplätze"
+? Who doesn't like the noise? | The grandma / The blogger / The café owner | "Meiner Oma gefällt das nicht."
+a: Wie gefällt dir dein Viertel? | How do you like your neighbourhood? | gefällt / mir / gut | Es gefällt mir sehr gut. | I like it very much.
+a: Was gibt es in deiner Straße? | What is there in your street? | es gibt / gibt es / ein / eine | In meiner Straße gibt es eine Apotheke und zwei Cafés. | In my street there is a pharmacy and two cafés.
+a: Was gibt es dort leider nicht? | What is unfortunately missing there? | kein / keine / keinen | Es gibt leider keinen Park. | Unfortunately there is no park.
+a: Welcher Ort in der Stadt gefällt dir am besten? | Which place in the city do you like best? | gefällt / der / die / das / mir | Der Park am Fluss gefällt mir am besten. | I like the park by the river best.
+a: Wem hilfst du oft? | Who do you often help? | ich helfe / meinem / meiner / meinen | Ich helfe oft meiner Mutter. | I often help my mother.
+a: Welches Essen schmeckt dir gar nicht? | Which food don't you like at all? | schmeckt / schmecken / mir / nicht | Fisch schmeckt mir gar nicht. | I don't like fish at all.
+f: Record a short tour of your neighbourhood for people who want to move there. | where it is ; what there is: es gibt … ; what is missing ; your favourite place and why ; what you like: gefällt mir ; for whom the area is good | Ich wohne in Neukölln, in Berlin. Hier gibt es viele Restaurants, einen Markt und einen großen Park. Der Markt gefällt mir sehr, denn das Obst ist billig. Mein Lieblingsort ist ein kleines Café an der Ecke. Leider gibt es keinen Parkplatz, und am Abend ist es laut. Studenten gefällt das Viertel, aber für Familien ist es zu laut. | I live in Neukölln, in Berlin. There are many restaurants, a market and a big park here. I like the market very much because fruit is cheap. My favourite place is a small café on the corner. Unfortunately there is no parking, and it's noisy in the evening. Students like the area, but it's too loud for families.
+
+== L16
+v: Empfang ; Rezeption ; Aufenthalt ; funktionieren ; reparieren ; Heizung ; Klimaanlage ; Dusche ; Handtuch ; Seife ; Föhn ; Decke ; Kissen ; Wecker ; Licht ; Mitarbeiter ; kümmern ; Hotel ; Zimmer ; Schlüssel ; Aufzug ; Koffer ; Frühstück ; Termin ; verschieben ; absagen ; vereinbaren ; kaputt ; Problem ; Entschuldigung ; Hilfe ; sofort ; Minute ; Stunde ; Tag ; Woche ; Monat ; vor ; nach ; für ; Internet ; Fernseher ; Rechnung ; warten ; kommen
+v+: das Einzelzimmer | single room
+v+: das Doppelzimmer | double room
+v+: das WLAN | Wi-Fi
+v+: der Techniker | technician
+v+: reservieren | to book, to reserve
+v+: in einer Stunde | in an hour
+v+: Das macht nichts | never mind, it doesn't matter
+s: Guten Tag, ich habe ein Doppelzimmer reserviert. | Hello, I have booked a double room. | Hello, I have reserved a double room. | Hello, I booked a double room.
+s: Der Fernseher in meinem Zimmer ist kaputt. | The TV in my room is broken. | The television in my room is broken.
+s: Oh, das tut mir leid. Ich schicke Ihnen jemanden. | Oh, I'm sorry. I'll send you someone. | Oh, I'm sorry about that. I'll send someone to you.
+s: Kein Problem, das macht nichts. | No problem, never mind. | No problem, it doesn't matter.
+s: Es gibt kein warmes Wasser. | There is no hot water. | There's no hot water. | There is no warm water.
+s: Kann ich Ihnen helfen? | Can I help you? | May I help you?
+s: Wir haben vor einer Stunde angerufen. | We called an hour ago. | We phoned an hour ago. | We rang an hour ago.
+s: In zehn Minuten ist das Zimmer fertig. | The room will be ready in ten minutes. | In ten minutes the room will be ready. | The room is ready in ten minutes.
+s: Nach dem Frühstück fahren wir ab. | After breakfast we're leaving. | We leave after breakfast. | We're leaving after breakfast. | After breakfast we leave.
+s: Können wir den Termin auf Freitag verschieben? | Can we move the appointment to Friday? | Can we postpone the appointment to Friday?
+s: Leider kann ich morgen nicht kommen. | Unfortunately I can't come tomorrow. | I'm afraid I can't come tomorrow.
+s: Ich brauche das Zimmer für zwei Nächte. | I need the room for two nights.
+g: Vor ___ Woche war ich in Rom. | einer / eine / einem | A week ago I was in Rome. | ago = vor + dative: die Woche → einer.
+g: In ___ Monat fliege ich nach Hause. | einem / einen / einer | In a month I'm flying home. | der Monat → in einem Monat.
+g: Nach ___ Arbeit bin ich müde. | der / die / dem | After work I'm tired. | die Arbeit → nach der Arbeit.
+g: Ich habe die Wohnung für ___ Jahr gemietet. | ein / einem / einen | I've rented the flat for a year. | für + accusative: das Jahr → ein.
+g: Der Techniker war ___ zehn Minuten hier. | vor / in / für | The technician was here ten minutes ago. | Past + ago → vor.
+g: Wir kommen ___ einer halben Stunde. | in / vor / nach | We're coming in half an hour. | Future → in.
+g: Kümmern Sie ___ bitte um die Heizung! | sich / Sie / Ihnen | Please take care of the heating! | sich kümmern um = take care of.
+g: Ich möchte den Termin ___. Ich bin krank. | absagen / einladen / anfangen | I'd like to cancel the appointment. I'm ill. | absagen = to cancel.
+k: At reception they say: "Es tut mir sehr leid, Ihr Zimmer ist noch nicht fertig." You are relaxed. | Kein Problem, ich warte gern. / Gute Besserung! / Herzlichen Glückwunsch! | Other friendly answers: Das macht nichts. Schon gut.
+h: When? Four small words
+t: vor | before | vor dem Essen, vor der Arbeit
+t: vor | ago | vor einer Stunde, vor drei Tagen
+t: nach | after | nach dem Kurs, nach der Pause
+t: in | in (from now) | in einer Woche, in zwei Monaten
+t: für | for | für einen Tag, für eine Woche
+n: vor, nach, in + dative. Only für takes the accusative.
+h: Something is wrong
+t: complain | Entschuldigung, die Heizung funktioniert nicht.
+t: ask | Können Sie mir bitte helfen?
+t: they say sorry | Oh, das tut mir leid! Ich kümmere mich sofort darum.
+t: you react | Kein Problem. / Danke, das ist nett.
+h: Moving an appointment by e-mail
+t: start | Sehr geehrte Frau Klein, / Lieber Tom,
+t: reason | leider kann ich am Montag nicht kommen.
+t: ask | Können wir den Termin verschieben?
+t: suggest | Haben Sie am Dienstag um zehn Zeit?
+t: end | Mit freundlichen Grüßen / Liebe Grüße
+d: Ein Problem im Zimmer 214 | Late evening at a hotel. Ms Rossi calls reception.
+> Rezeption | Rezeption, guten Abend. Was kann ich für Sie tun? | Reception, good evening. What can I do for you?
+> Frau Rossi | Guten Abend, hier ist Rossi, Zimmer 214. Die Heizung funktioniert nicht. | Good evening, this is Rossi, room 214. The heating isn't working.
+> Rezeption | Oh, das tut mir leid! Seit wann? | Oh, I'm sorry! Since when?
+> Frau Rossi | Seit heute Morgen. Es ist sehr kalt hier! | Since this morning. It's very cold here!
+> Rezeption | Ich rufe sofort den Techniker an. Er kommt in einer halben Stunde. | I'll call the technician right away. He'll come in half an hour.
+> Frau Rossi | In einer halben Stunde? Aber ich möchte jetzt duschen. | In half an hour? But I'd like to shower now.
+> Rezeption | Ich verstehe. Möchten Sie ein anderes Zimmer? | I understand. Would you like a different room?
+> Frau Rossi | Nein, danke. Aber kann ich noch eine Decke haben? | No, thank you. But can I have another blanket?
+> Rezeption | Natürlich. Ich bringe sie Ihnen in fünf Minuten. | Of course. I'll bring it to you in five minutes.
+> Frau Rossi | Danke, das ist nett. Und bis wann gibt es morgen Frühstück? | Thank you, that's kind. And until when is breakfast tomorrow?
+> Rezeption | Bis halb elf. | Until half past ten.
+> Frau Rossi | Wunderbar. Gute Nacht! | Wonderful. Good night!
+? What is broken? | The heating / The shower / The lamp | "Die Heizung funktioniert nicht."
+? What does she get in five minutes? | A blanket / A new room / The technician | "kann ich noch eine Decke haben?"
+? When does breakfast end? | 10:30 / 11:30 / 10:00 | halb elf = 10:30.
+? When does the technician come? | In 30 minutes / In five minutes / Tomorrow | "in einer halben Stunde"
+r: Der Termin | An e-mail exchange. Read who changes what.
+> Sehr geehrter Herr Aslan, unser Termin ist am Mittwoch um 14 Uhr. | Dear Mr Aslan, our appointment is on Wednesday at 2 pm.
+> Leider kann ich am Mittwoch nicht, denn ich bin in Frankfurt. | Unfortunately I can't on Wednesday because I'm in Frankfurt.
+> Können wir den Termin verschieben? Haben Sie am Donnerstag nach dem Mittagessen Zeit? | Can we move the appointment? Do you have time on Thursday after lunch?
+> Mit freundlichen Grüßen, Petra Klein | Kind regards, Petra Klein
+> Liebe Frau Klein, kein Problem! | Dear Ms Klein, no problem!
+> Am Donnerstag habe ich bis 15 Uhr eine Besprechung. Passt Ihnen halb vier? | On Thursday I have a meeting until 3 pm. Does half past three suit you?
+> Viele Grüße, Cem Aslan | Best wishes, Cem Aslan
+> Lieber Herr Aslan, halb vier passt mir gut. Bis Donnerstag! | Dear Mr Aslan, half past three suits me well. See you on Thursday!
+? When is the new appointment? | Thursday, 3:30 pm / Wednesday, 2 pm / Thursday, 4:30 pm | halb vier = 15:30.
+? Why does Ms Klein change it? | She is in Frankfurt / She is ill / She has a meeting | "denn ich bin in Frankfurt"
+? What does Mr Aslan do until three? | He has a meeting / He has lunch / He travels | "bis 15 Uhr eine Besprechung"
+a: Guten Tag, haben Sie ein Zimmer reserviert? | Hello, have you booked a room? | ja / nein / reserviert / ich brauche / name | Ja, ich habe ein Einzelzimmer für zwei Nächte reserviert. | Yes, I've booked a single room for two nights.
+a: Was ist das Problem in Ihrem Zimmer? | What is the problem in your room? | funktioniert / kaputt / kein / keine / zu / laut / nicht | Die Dusche funktioniert nicht. | The shower isn't working.
+a: Seit wann ist sie kaputt? | Since when has it been broken? | seit | Seit gestern Abend. | Since yesterday evening.
+a: Wann hast du zuletzt Urlaub gemacht? | When did you last go on holiday? | vor | Vor drei Monaten. | Three months ago.
+a: Was machst du nach dem Deutschkurs? | What do you do after your German course? | nach / ich | Nach dem Kurs gehe ich nach Hause. | After the course I go home.
+a: Unser Termin ist morgen um neun. Passt Ihnen das? | Our appointment is tomorrow at nine. Does that suit you? | ja / nein / leider / verschieben / passt | Leider nicht. Können wir den Termin verschieben? | Unfortunately not. Can we move the appointment?
+a: Es tut mir leid, das Zimmer ist noch nicht fertig. | I'm sorry, the room isn't ready yet. | kein problem / macht nichts / warte / wann / schon gut | Kein Problem, ich warte gern. | No problem, I'm happy to wait.
+f: You are at a hotel and two things in your room are wrong. Call reception. Then write an e-mail to move tomorrow's appointment. | who you are and your room number ; the first problem ; the second problem ; ask when somebody is coming ; react in a friendly way ; move the appointment: reason and a new time | Guten Abend, hier ist Haddad, Zimmer 305. Das Licht im Bad ist kaputt, und ich habe kein Handtuch. Wann kommt jemand? In zehn Minuten? Super, vielen Dank! Und jetzt die E-Mail: Sehr geehrte Frau Klein, leider kann ich morgen nicht kommen, denn ich bin krank. Können wir den Termin auf Montag um zehn Uhr verschieben? Mit freundlichen Grüßen, Samir Haddad. | Good evening, this is Haddad, room 305. The light in the bathroom is broken and I have no towel. When is somebody coming? In ten minutes? Great, thank you very much! And now the e-mail: Dear Ms Klein, unfortunately I can't come tomorrow because I'm ill. Can we move the appointment to Monday at ten? Kind regards, Samir Haddad.
+
+== L17
+v: wollen ; Plan ; planen ; Wunsch ; Traum ; träumen ; werden ; heiraten ; Ausland ; Welt ; Politiker ; Sänger ; berühmt ; reich ; arm ; Prüfung ; Abitur ; Führerschein ; mit ; ohne ; für ; gegen ; seit ; Beruf ; Kind ; Haus ; Geld ; Sprache ; Leben ; lernen ; studieren ; reisen ; bleiben ; kaufen ; Jahr ; später ; bald ; vielleicht ; Glück ; Familie ; Schauspieler
+v+: der Star | celebrity
+v+: ein Instrument lernen | to learn an instrument
+v+: ein Buch schreiben | to write a book
+v+: auf keinen Fall | no way, by no means
+v+: unbedingt | absolutely, at all costs
+v+: das Ziel | goal
+v+: die Weltreise | trip around the world
+v+: nächstes Jahr | next year
+s: Nächstes Jahr will ich die Prüfung machen. | Next year I want to take the exam. | I want to take the exam next year.
+s: Meine Schwester will Ärztin werden. | My sister wants to become a doctor. | My sister wants to be a doctor.
+s: Willst du Kinder haben? | Do you want to have children? | Do you want to have kids?
+s: Ja, unbedingt! Am liebsten drei. | Yes, absolutely! Preferably three. | Yes, definitely! Ideally three.
+s: Nein, auf keinen Fall! | No, no way! | No, absolutely not!
+s: Wir wollen ein Haus mit Garten kaufen. | We want to buy a house with a garden.
+s: Er lernt seit einem Jahr Deutsch. | He has been learning German for a year. | He's been learning German for a year. | He's been learning German for one year.
+s: Ich möchte eine Weltreise machen. | I would like to go on a trip around the world. | I'd like to travel around the world. | I'd like to go on a trip around the world.
+s: Mit viel Geld kann man viel machen. | With a lot of money you can do a lot. | You can do a lot with a lot of money.
+s: Sie träumt von einer Karriere als Sängerin. | She dreams of a career as a singer.
+s: Ich will nicht berühmt werden. | I don't want to become famous. | I don't want to be famous.
+s: Ohne dich fahre ich nicht! | I'm not going without you! | I won't go without you!
+g: Mein Bruder ___ Schauspieler werden. | will / willt / wollt | My brother wants to become an actor. | er will: no ending, like kann.
+g: Wir ___ zusammen eine Firma gründen. | wollen / wollt / will | We want to start a company together. | wir → wollen.
+g: Ich will nächstes Jahr in Berlin ___. | studieren / studiere / studiert | I want to study in Berlin next year. | Second verb: basic form, at the end.
+g: Kommst du mit ___? (ich) | mir / mich / ich | Are you coming with me? | mit + dative → mir.
+g: Ich trinke Kaffee ohne ___. | Milch / der Milch / die Milch nicht | I drink coffee without milk. | ohne + noun, usually without an article.
+g: Das ist ein Brief für ___. (du) | dich / dir / du | This is a letter for you. | für + accusative → dich.
+g: Sie fährt mit ___ Freundin in Urlaub. | ihrer / ihre / ihren | She's going on holiday with her friend. | mit + dative: die → ihrer.
+g: Ich lebe seit ___ Jahr in Deutschland. | einem / ein / einen | I've lived in Germany for a year. | seit + dative, and the verb stays in the present.
+k: You are in a shop and want a coffee. Which sounds rude? | Ich will einen Kaffee! / Ich möchte einen Kaffee, bitte. / Einen Kaffee, bitte. | Will is for plans and strong wishes. In a shop only small children say "Ich will".
+h: wollen = to want
+t: ich | will | wir | wollen
+t: du | willst | ihr | wollt
+t: er / sie | will | sie / Sie | wollen
+n: Ich **will** Arzt werden = my plan. Ich **möchte** einen Tee = polite wish.
+h: mit and ohne
+t: | mit + dative | ohne, für + accusative
+t: ich | mit mir | ohne mich
+t: du | mit dir | ohne dich
+t: er | mit ihm | ohne ihn
+t: sie | mit ihr | ohne sie
+t: wir | mit uns | ohne uns
+t: der Freund | mit meinem Freund | ohne meinen Freund
+h: Talk about plans
+t: strong | Ich will unbedingt …
+t: polite, dream | Ich möchte gern … / Mein Traum ist …
+t: unsure | Vielleicht mache ich …
+t: never | Das will ich auf keinen Fall.
+d: Was willst du mal werden? | Two old school friends, Nele and Hamid, meet on a train.
+> Nele | Hamid! Was machst du denn hier? | Hamid! What are you doing here?
+> Hamid | Nele! Ich fahre nach München. Ich habe morgen eine Prüfung. | Nele! I'm going to Munich. I have an exam tomorrow.
+> Nele | Was für eine Prüfung? | What kind of exam?
+> Hamid | Ich will Pilot werden! | I want to become a pilot!
+> Nele | Wirklich? Das war schon in der Schule dein Traum. | Really? That was already your dream at school.
+> Hamid | Ja. Und du? Willst du immer noch Sängerin werden? | Yes. And you? Do you still want to become a singer?
+> Nele | Nein! Ich studiere jetzt Medizin. Aber ich singe noch in einer Band. | No! I'm studying medicine now. But I still sing in a band.
+> Hamid | Und später? Willst du in Deutschland bleiben? | And later? Do you want to stay in Germany?
+> Nele | Zuerst möchte ich mit meinem Freund eine Weltreise machen. | First I'd like to go on a trip around the world with my boyfriend.
+> Hamid | Toll! Und danach heiraten? | Great! And then get married?
+> Nele | Auf keinen Fall! Vielleicht in zehn Jahren. | No way! Maybe in ten years.
+> Hamid | Na dann: viel Glück! | Well then: good luck!
+? Why is Hamid going to Munich? | He has an exam / He lives there / He is on holiday | "Ich habe morgen eine Prüfung."
+? What does Nele study? | Medicine / Music / Nothing | "Ich studiere jetzt Medizin."
+? What does she want to do first? | Travel around the world / Get married / Sing | "Zuerst möchte ich … eine Weltreise machen."
+? When does Nele perhaps want to marry? | In ten years / Next year / Never | "Vielleicht in zehn Jahren."
+r: Fünf Menschen, fünf Pläne | A newspaper asked people in the street: What do you still want to do in your life?
+> Ayşe, 17: Ich will nach dem Abitur ein Jahr ins Ausland gehen, am liebsten nach Kanada. | Ayşe, 17: After my Abitur I want to go abroad for a year, preferably to Canada.
+> Bernd, 68: Ich will endlich Klavier lernen. Meine Frau sagt: „Aber bitte ohne mich!“ | Bernd, 68: I finally want to learn the piano. My wife says: "But without me, please!"
+> Clara, 34: Mein Mann und ich wollen ein altes Haus kaufen und reparieren. | Clara, 34: My husband and I want to buy an old house and repair it.
+> David, 25: Ich will nicht reich werden. Ich will nur gesund bleiben und mehr Zeit haben. | David, 25: I don't want to become rich. I just want to stay healthy and have more time.
+> Emine, 45: Ich möchte den Führerschein machen. Mit dem Auto kann ich meine Kinder besuchen. | Emine, 45: I'd like to get my driving licence. By car I can visit my children.
+> Und Sie? Schreiben Sie uns Ihren Plan! | And you? Write to us about your plan!
+? Who wants to learn an instrument? | Bernd / David / Ayşe | "Ich will endlich Klavier lernen."
+? Why does Emine want a licence? | To visit her children / For her job / To go to Canada | "Mit dem Auto kann ich meine Kinder besuchen."
+? What is not important for David? | Money / Health / Time | "Ich will nicht reich werden."
+a: Was willst du nächstes Jahr machen? | What do you want to do next year? | ich will / ich möchte / nächstes jahr | Nächstes Jahr will ich die B1-Prüfung machen. | Next year I want to take the B1 exam.
+a: Was wolltest du als Kind werden? | What did you want to be as a child? | ich wollte / werden / arzt / pilot / lehrer | Ich wollte Pilot werden. | I wanted to be a pilot.
+a: Was willst du auf keinen Fall? | What do you not want at all? | nicht / kein / keine / keinen / auf keinen fall | Ich will auf keinen Fall in einem Büro arbeiten. | I don't want to work in an office at all.
+a: Mit wem möchtest du gern reisen? | Who would you like to travel with? | mit | Mit meinem besten Freund. | With my best friend.
+a: Ohne was kannst du nicht leben? | What can't you live without? | ohne | Ohne Musik kann ich nicht leben. | I can't live without music.
+a: Seit wann lernst du Deutsch? | How long have you been learning German? | seit | Ich lerne seit einem Jahr Deutsch. | I've been learning German for a year.
+f: Five years from now: tell a friend about your plans and dreams. | one thing you absolutely want to do ; your job: Ich will … werden ; where you want to live and with whom ; something you'd like to learn ; something you don't want ; ask your friend back | Ich habe viele Pläne! Ich will unbedingt gut Deutsch sprechen, und dann will ich in Berlin studieren. Später möchte ich Ingenieur werden. Ich will mit meiner Familie in einem Haus mit Garten leben. Vielleicht lerne ich auch Gitarre. Aber reich und berühmt will ich nicht werden. Und du? Was willst du machen? | I have many plans! I absolutely want to speak German well, and then I want to study in Berlin. Later I'd like to become an engineer. I want to live with my family in a house with a garden. Maybe I'll also learn the guitar. But I don't want to become rich and famous. And you? What do you want to do?
+
+== L18
+v+: die Kopfschmerzen | headache (plural)
+vt: koerper
+v: Arzt ; Ärztin ; Apotheke ; Krankenhaus ; Termin
+v+: Gute Besserung! | get well soon!
+v+: das Rezept | prescription
+v+: die Halsschmerzen | sore throat
+v+: sich ausruhen | to rest
+s: Was fehlt Ihnen denn? | What's wrong with you? | What is wrong with you? | What seems to be the problem?
+s: Mein Bauch tut weh. | My stomach hurts. | My tummy hurts. | My belly hurts.
+s: Ich habe Halsschmerzen und Schnupfen. | I have a sore throat and a cold. | I have a sore throat and a runny nose.
+s: Machen Sie bitte den Mund auf! | Please open your mouth! | Open your mouth, please!
+s: Nehmen Sie die Tropfen vor dem Essen. | Take the drops before meals. | Take the drops before eating. | Take the drops before the meal.
+s: Der Arzt sagt, ich soll nicht rauchen. | The doctor says I shouldn't smoke. | The doctor says I should not smoke. | The doctor says I'm not supposed to smoke.
+s: Du sollst mehr Sport machen. | You should do more sport. | You should do more exercise. | You should exercise more. | You're supposed to do more sport.
+s: Gehen Sie sofort ins Krankenhaus! | Go to hospital immediately! | Go to the hospital immediately! | Go to the hospital right away!
+s: Ich brauche etwas gegen Kopfschmerzen. | I need something for a headache. | I need something for headaches. | I need something against headaches.
+s: Dafür brauchen Sie ein Rezept. | You need a prescription for that.
+s: Mein Kind hat 39 Grad Fieber. | My child has a temperature of 39 degrees. | My child has a fever of 39 degrees.
+s: Bleib im Bett und trink viel! | Stay in bed and drink a lot!
+s: Kann ich heute noch kommen? | Can I still come today? | Can I come today?
+g: Meine Augen ___ weh. | tun / tut / tust | My eyes hurt. | Two eyes → tun weh.
+g: Was tut ___ weh, Frau Bach? | Ihnen / Sie / Ihr | What hurts, Ms Bach? | It hurts to you → dative Ihnen.
+g: ___ Sie bitte langsam ein und aus! | Atmen / Atmet / Atme | Please breathe in and out slowly! | Formal: verb + Sie.
+g: ___ Sie bitte ruhig! | Seien / Sind / Sein | Please be calm! | The one exception: Seien Sie.
+g: Ich ___ dreimal am Tag eine Tablette nehmen, sagt der Arzt. | soll / will / kann | I'm supposed to take a tablet three times a day. | Somebody told me to → sollen.
+g: Wir ___ leise sprechen, sagt die Schwester. | sollen / soll / sollt | The nurse says we should speak quietly. | wir → sollen.
+g: Haben Sie etwas ___ Husten? | gegen / für / mit | Do you have something for a cough? | German fights it: gegen Husten.
+g: Er hat ___ drei Tagen Fieber. | seit / vor / für | He has had a fever for three days. | Started then, still now → seit.
+g: Ich habe mir ___ Bein gebrochen. | das / mein / die | I've broken my leg. | Body parts: das Bein, with mir.
+k: Your colleague is ill at home. What do you write? | Gute Besserung! / Guten Appetit! / Viel Spaß! | Always write it on cards and in chats. And if you are ill: call your boss before work starts.
+h: Tell someone formally: imperative with Sie
+t: normal | Sie trinken viel Tee.
+t: order | Trinken Sie viel Tee!
+t: split verb | Machen Sie den Mund auf!
+t: exception | Seien Sie ruhig!
+n: bitte makes it friendly: Kommen Sie bitte rein!
+h: sollen: someone else says so
+t: ich | soll | wir | sollen
+t: du | sollst | ihr | sollt
+t: er / sie | soll | sie / Sie | sollen
+h: What hurts?
+t: one thing | Mein Kopf tut weh. | Mir tut der Kopf weh.
+t: two things | Meine Füße tun weh. | Mir tun die Füße weh.
+t: with Schmerzen | Ich habe Kopfschmerzen. | Rückenschmerzen, Bauchschmerzen
+d: In der Arztpraxis | Mr Farouk feels bad. He is at Doctor Weiß's practice.
+> Dr. Weiß | Guten Morgen, Herr Farouk. Was fehlt Ihnen? | Good morning, Mr Farouk. What's wrong?
+> Herr Farouk | Guten Morgen. Ich habe Halsschmerzen und Husten. | Good morning. I have a sore throat and a cough.
+> Dr. Weiß | Seit wann haben Sie das? | How long have you had that?
+> Herr Farouk | Seit drei Tagen. Und mein Kopf tut auch weh. | For three days. And my head hurts too.
+> Dr. Weiß | Haben Sie Fieber? | Do you have a fever?
+> Herr Farouk | Gestern hatte ich 38,5. | Yesterday I had 38.5.
+> Dr. Weiß | Machen Sie bitte den Mund auf und sagen Sie „Ah“. | Please open your mouth and say "ah".
+> Herr Farouk | Aaaah. | Aaaah.
+> Dr. Weiß | Ja, Ihr Hals ist sehr rot. Sie haben eine Grippe. | Yes, your throat is very red. You have the flu.
+> Herr Farouk | Oh nein! Kann ich morgen arbeiten? | Oh no! Can I work tomorrow?
+> Dr. Weiß | Nein. Bleiben Sie bis Freitag zu Hause und schlafen Sie viel. | No. Stay at home until Friday and sleep a lot.
+> Herr Farouk | Bekomme ich ein Medikament? | Do I get any medicine?
+> Dr. Weiß | Ja, nehmen Sie diese Tabletten, dreimal am Tag nach dem Essen. Gute Besserung! | Yes, take these tablets, three times a day after meals. Get well soon!
+? How long has he been ill? | Three days / Since yesterday / A week | "Seit drei Tagen."
+? When does he take the tablets? | After meals / Before meals / At night | "dreimal am Tag nach dem Essen"
+? What must he not do? | Go to work / Sleep / Eat | "Bleiben Sie bis Freitag zu Hause."
+? What does the doctor find? | A flu / A broken arm / Nothing | "Sie haben eine Grippe."
+r: Doktor Netz antwortet | Letters to a health column, with answers.
+> Mein Rücken tut immer weh. Ich sitze acht Stunden am Computer. Was soll ich tun? Anna, 29 | My back always hurts. I sit at the computer for eight hours. What should I do? Anna, 29
+> Liebe Anna, stehen Sie jede Stunde einmal auf und gehen Sie fünf Minuten. | Dear Anna, get up once every hour and walk for five minutes.
+> Schwimmen Sie zweimal pro Woche. Das ist gut für den Rücken. | Swim twice a week. That's good for the back.
+> Ich kann nicht schlafen. Ich trinke am Abend Tee und lese Nachrichten auf dem Handy. Jörg, 41 | I can't sleep. In the evening I drink tea and read news on my phone. Jörg, 41
+> Lieber Jörg, legen Sie das Handy eine Stunde vor dem Schlafen weg. | Dear Jörg, put the phone away an hour before going to sleep.
+> Trinken Sie am Abend keinen schwarzen Tee und keinen Kaffee. | Don't drink black tea or coffee in the evening.
+> Gehen Sie immer zur gleichen Zeit ins Bett. | Always go to bed at the same time.
+? What is Anna's problem? | Her back hurts / She can't sleep / She has a fever | "Mein Rücken tut immer weh."
+? What should she do twice a week? | Swim / Walk for an hour / See a doctor | "Schwimmen Sie zweimal pro Woche."
+? What should Jörg not do at night? | Use his phone / Read a book / Drink water | "legen Sie das Handy … weg"
+a: Was fehlt Ihnen? | What's wrong with you? | ich habe / weh / mir / mein / krank | Ich habe Kopfschmerzen und Fieber. | I have a headache and a fever.
+a: Seit wann haben Sie das? | Since when have you had that? | seit | Seit zwei Tagen. | For two days.
+a: Nehmen Sie Medikamente? | Do you take any medicine? | ja / nein / ich nehme | Nein, ich nehme keine Medikamente. | No, I don't take any medicine.
+a: Dein Freund hat Rückenschmerzen. Was soll er tun? | Your friend has back pain. What should he do? | er soll / geh / mach / schwimm / sport / arzt | Er soll zum Arzt gehen und viel schwimmen. | He should go to the doctor and swim a lot.
+a: Was machst du gegen eine Erkältung? | What do you do about a cold? | ich / trinke / tee / schlafe / nehme | Ich trinke Tee mit Honig und schlafe viel. | I drink tea with honey and sleep a lot.
+a: Was sagt der Arzt? Was sollst du machen? | What does the doctor say? What are you supposed to do? | ich soll | Ich soll drei Tage im Bett bleiben. | I'm supposed to stay in bed for three days.
+a: Praxis Doktor Weiß, guten Tag! | Doctor Weiß's practice, hello! | termin / ich brauche / ich habe / guten tag | Guten Tag, ich brauche einen Termin. Ich habe starke Schmerzen. | Hello, I need an appointment. I'm in a lot of pain.
+f: You are ill. Play three scenes: call the practice, talk to the doctor, tell a friend what the doctor said. | ask for an appointment ; say what hurts ; since when ; the doctor gives three pieces of advice: Trinken Sie …! ; tell your friend: Ich soll … ; your friend says get well soon | Guten Tag, ich brauche heute einen Termin. Mein Hals tut weh, und ich habe Fieber, seit gestern. – Bleiben Sie zu Hause, trinken Sie viel Tee und nehmen Sie diese Tabletten! – Hallo Leo, ich war beim Arzt. Ich habe eine Grippe. Ich soll zu Hause bleiben, viel Tee trinken und Tabletten nehmen. – Oh je, gute Besserung! | Hello, I need an appointment today. My throat hurts and I've had a fever since yesterday. – Stay at home, drink lots of tea and take these tablets! – Hi Leo, I was at the doctor's. I have the flu. I'm supposed to stay at home, drink lots of tea and take tablets. – Oh dear, get well soon!
+
+== L19
+vt: aussehen
+v: Haar ; Auge ; groß ; klein ; jung ; alt ; schön ; hässlich ; lang ; kurz ; intelligent ; früher ; vergessen ; besuchen ; erzählen ; bekommen
+v+: die Glatze | bald head
+v+: schüchtern | shy
+v+: Ach was! | you don't say!
+v+: Wahnsinn! | wow, that's crazy!
+s: Mein Bruder ist groß und schlank. | My brother is tall and slim. | My brother is tall and thin.
+s: Sie hat lange, blonde Haare. | She has long blonde hair. | She has long, blond hair.
+s: Mein Opa hat eine Glatze und einen Bart. | My grandpa is bald and has a beard. | My grandfather is bald and has a beard. | My grandpa has a bald head and a beard.
+s: Ach was! Das bist du? | You don't say! That's you? | No way! That's you?
+s: Früher war ich dick, heute bin ich schlank. | I used to be fat, today I'm slim. | In the past I was fat, today I am slim. | I used to be fat, now I'm slim.
+s: Wir hatten viel Spaß zusammen. | We had a lot of fun together. | We had lots of fun together.
+s: Wart ihr schon einmal in Wien? | Have you ever been to Vienna? | Have you been to Vienna before?
+s: Ich habe ihn auf dem Foto nicht erkannt. | I didn't recognise him in the photo. | I didn't recognize him in the photo. | I did not recognise him in the photo.
+s: Was ist passiert? Du siehst traurig aus. | What happened? You look sad. | What's happened? You look sad.
+s: Er hat mir eine lustige Geschichte erzählt. | He told me a funny story.
+s: Die Prüfung war leicht, ich hatte Glück. | The exam was easy, I was lucky. | The exam was easy. I was lucky.
+s: Sie ist ihrer Mutter sehr ähnlich. | She is very similar to her mother. | She's very similar to her mother. | She is very like her mother.
+g: Als Kind ___ ich blonde Haare. | hatte / war / habte | As a child I had blonde hair. | haben → hatte.
+g: Der Film ___ langweilig. | war / hatte / wart | The film was boring. | sein → war.
+g: ___ Sie gestern im Büro? | Waren / Wart / War | Were you in the office yesterday? | Sie → waren.
+g: ___ du früher einen Hund? | Hattest / Hattet / Warst | Did you use to have a dog? | du → hattest.
+g: Ihr ___ gestern sehr laut! | wart / waren / war | You were very loud yesterday! | ihr → wart.
+g: Er hat das Auto ___. | verkauft / geverkauft / verkaufen | He sold the car. | ver- → no ge.
+g: Hast du die E-Mail ___? | bekommen / gebekommen / bekommt | Did you get the e-mail? | be- → no ge: bekommen.
+g: Wann hast du Deutsch ___? | studiert / gestudiert / studieren | When did you study German? | -ieren → no ge, just -t.
+g: Sie sieht ___ aus. Sie lacht viel. | fröhlich / traurig / streng | She looks cheerful. She laughs a lot. | fröhlich = cheerful.
+k: Your friend shows you a photo from 1995 with crazy hair. | Wahnsinn! Bist du das wirklich? / Du warst hässlich. / Gute Besserung! | To show surprise: Ach was! Echt? Wahnsinn! Das gibt's doch nicht!
+h: war and hatte
+t: | sein | haben
+t: ich | war | hatte
+t: du | warst | hattest
+t: er / sie | war | hatte
+t: wir | waren | hatten
+t: ihr | wart | hattet
+t: sie / Sie | waren | hatten
+n: Germans always use these two instead of *ich bin gewesen* and *ich habe gehabt*.
+h: Past without ge
+t: be- | bekommen, besucht, bezahlt
+t: er- | erzählt, erkannt, erklärt
+t: ver- | vergessen, verstanden, verkauft, verloren
+t: ge- | gefallen, gehört
+t: -ieren | studiert, telefoniert, passiert
+h: Describe a person
+t: height, shape | groß, klein, schlank, dick
+t: hair | lange, kurze, blonde, braune, graue Haare, Locken, eine Glatze
+t: face | blaue Augen, einen Bart, eine Brille
+t: character | nett, lustig, ernst, streng, schüchtern, fröhlich
+d: Das Klassentreffen | Twenty years after school. Sabine and Murat look at the old class photo.
+> Sabine | Murat? Bist du das? Du siehst ja toll aus! | Murat? Is that you? You look great!
+> Murat | Sabine! Danke, du auch. Schau mal, hier ist unser Klassenfoto. | Sabine! Thanks, you too. Look, here's our class photo.
+> Sabine | Oh nein! Ich hatte so kurze Haare! | Oh no! I had such short hair!
+> Murat | Und ich hatte Locken und eine große Brille. | And I had curls and big glasses.
+> Sabine | Wer ist der dünne Junge hier links? | Who is the thin boy here on the left?
+> Murat | Das ist Oliver. Er war immer sehr schüchtern. | That's Oliver. He was always very shy.
+> Sabine | Ach ja! Und was macht er heute? | Oh yes! And what does he do today?
+> Murat | Er ist Schauspieler. Ich habe ihn im Fernsehen gesehen! | He's an actor. I saw him on TV!
+> Sabine | Wahnsinn! Oliver? Ein Schauspieler? | Wow! Oliver? An actor?
+> Murat | Ja! Er hat jetzt eine Glatze und einen Bart. Ich habe ihn fast nicht erkannt. | Yes! He's bald now and has a beard. I almost didn't recognise him.
+> Sabine | Und erinnerst du dich an Frau Lang? Sie war so streng! | And do you remember Ms Lang? She was so strict!
+> Murat | Streng, aber nett. Schau, da kommt sie! | Strict but nice. Look, here she comes!
+? What did Murat look like at school? | Curls and glasses / Bald / Short hair | "ich hatte Locken und eine große Brille"
+? What is Oliver's job now? | Actor / Teacher / Photographer | "Er ist Schauspieler."
+? What was Oliver like at school? | Shy / Strict / Loud | "Er war immer sehr schüchtern."
+? Who comes at the end? | The teacher / Oliver / Sabine's husband | Ms Lang: "Schau, da kommt sie!"
+r: Wer war das? | A riddle about a famous person. Read and guess before the last line.
+> Er war nicht sehr groß und hatte im Alter weiße, wilde Haare. | He was not very tall and in old age he had white, wild hair.
+> Auf vielen Fotos sieht er freundlich und ein bisschen verrückt aus. | In many photos he looks friendly and a little crazy.
+> Er hat 1879 in Ulm das Licht der Welt gesehen, später hat er in der Schweiz studiert. | He was born in Ulm in 1879, later he studied in Switzerland.
+> Als Kind hat er spät sprechen gelernt. | As a child he learned to speak late.
+> Er hatte eine Geige und hat gern Musik gemacht. | He had a violin and liked to make music.
+> 1921 hat er den Nobelpreis bekommen. | In 1921 he received the Nobel Prize.
+> Er hat sehr selten Socken getragen! | He very rarely wore socks!
+> Wer war das? Natürlich: Albert Einstein. | Who was it? Of course: Albert Einstein.
+? What did his hair look like when he was old? | White and wild / Short and black / He was bald | "weiße, wilde Haare"
+? What did he learn late as a child? | To speak / To read / To play music | "hat er spät sprechen gelernt"
+? What did he hardly ever wear? | Socks / Glasses / A hat | "sehr selten Socken"
+a: Wie siehst du aus? | What do you look like? | ich bin / ich habe / haare / augen | Ich bin groß und habe schwarze Haare. | I'm tall and have black hair.
+a: Wie sieht dein bester Freund oder deine beste Freundin aus? | What does your best friend look like? | er / sie / hat / ist | Sie ist klein, hat Locken und trägt eine Brille. | She is small, has curls and wears glasses.
+a: Wie ist sein oder ihr Charakter? | What is his or her character like? | er ist / sie ist / nett / lustig / ruhig / freundlich | Er ist lustig und sehr ehrlich. | He is funny and very honest.
+a: Wie warst du als Kind? | What were you like as a child? | ich war / ich hatte / als kind | Als Kind war ich sehr schüchtern. | As a child I was very shy.
+a: Wo warst du gestern? | Where were you yesterday? | ich war / gestern | Ich war gestern in der Uni und dann zu Hause. | Yesterday I was at university and then at home.
+a: Was hast du in der letzten Woche vergessen? | What did you forget last week? | vergessen / nichts / ich habe | Ich habe den Geburtstag von meiner Tante vergessen. | I forgot my aunt's birthday.
+a: Ich habe im Lotto gewonnen! | I've won the lottery! | wahnsinn / echt / wirklich / toll / ach was / super / glückwunsch | Wahnsinn! Echt? Herzlichen Glückwunsch! | Wow! Really? Congratulations!
+f: Take an old photo of yourself and a new one. Compare: then and now. | when the photo was taken ; hair, face, clothes then: Ich hatte … ; what you were like: Ich war … ; what you look like today ; one other person in the photo: looks and character ; something funny that happened | Auf dem Foto war ich zehn Jahre alt. Ich hatte lange Haare und eine große Brille. Ich war klein, dünn und sehr schüchtern. Heute bin ich groß, habe kurze Haare und einen Bart. Der Junge neben mir ist mein Freund Karim. Er war immer lustig. An dem Tag haben wir unsere Taschen im Bus vergessen. Unsere Lehrerin war sehr böse! | In the photo I was ten years old. I had long hair and big glasses. I was small, thin and very shy. Today I'm tall, have short hair and a beard. The boy next to me is my friend Karim. He was always funny. That day we forgot our bags on the bus. Our teacher was very angry!
+
+== L20
+v: Haushalt ; Geschirr ; spülen ; abtrocknen ; Spülmaschine ; Waschmaschine ; staubsaugen ; Staubsauger ; wischen ; bügeln ; Müll ; rausbringen ; Kühlschrank ; Herd ; Backofen ; Topf ; Pfanne ; Teller ; Tasse ; Messer ; Gabel ; Löffel ; aufräumen ; putzen ; waschen ; Wäsche ; Küche ; Bad ; Boden ; Fenster ; sauber ; schmutzig ; Ordnung ; helfen ; vergessen ; mitbringen ; wecken ; zumachen ; Hausaufgabe
+v+: den Tisch decken | to lay the table
+v+: das Bett machen | to make the bed
+v+: mich | me
+v+: dich | you
+v+: ihn | him, it
+v+: euch | you all
+v+: der Mitbewohner | flatmate
+v+: aufmachen | to open
+v+: der Zettel | note, piece of paper
+s: Mach bitte das Fenster zu! | Please close the window! | Close the window, please!
+s: Wasch bitte die Wäsche! | Please do the laundry! | Please wash the laundry! | Do the washing, please!
+s: Kinder, deckt bitte den Tisch! | Children, please lay the table! | Children, please set the table! | Kids, please set the table!
+s: Lies den Text noch einmal! | Read the text again! | Read the text once more!
+s: Hast du den Schlüssel? – Ja, ich habe ihn. | Do you have the key? – Yes, I have it. | Do you have the key? Yes, I've got it.
+s: Die Fenster sind schmutzig. Kannst du sie putzen? | The windows are dirty. Can you clean them?
+s: Ich hole euch um acht ab. | I'll pick you up at eight. | I will pick you up at eight. | I'll pick you all up at eight.
+s: Seid bitte pünktlich! | Please be on time! | Please be punctual!
+s: Nimm die Gläser aus der Spülmaschine! | Take the glasses out of the dishwasher!
+s: Ich hasse Bügeln, aber ich koche gern. | I hate ironing, but I like cooking. | I hate ironing but I like to cook.
+s: Hör mal, wir müssen reden. | Listen, we have to talk. | Listen, we need to talk.
+s: Fahr nicht so schnell! | Don't drive so fast!
+s: Deine Mutter hat angerufen. Ruf sie bitte an! | Your mother called. Please call her! | Your mother called. Call her, please!
+g: ___ bitte langsam! (du, sprechen) | Sprich / Sprech / Sprichst | Please speak slowly! | du sprichst minus -st → Sprich!
+g: ___ nicht so schnell! (du, fahren) | Fahr / Fähr / Fährst | Don't drive so fast! | The dots disappear: Fahr!
+g: ___ mir bitte das Salz! (du, geben) | Gib / Geb / Gibst | Give me the salt, please! | du gibst → Gib!
+g: ___ bitte ruhig! (ihr, sein) | Seid / Sind / Sei | Please be quiet, all of you! | ihr seid → Seid!
+g: ___ doch rein! (ihr, kommen) | Kommt / Komm / Kommen | Come in, all of you! | ihr-form without ihr.
+g: Wo ist der Teller? – Ich habe ___ gespült. | ihn / er / es | Where is the plate? – I washed it. | der Teller gets it → ihn.
+g: Das Hemd ist schmutzig. Wasch ___ bitte! | es / ihn / sie | The shirt is dirty. Please wash it! | das Hemd → es.
+g: Verstehst du ___? (ich) | mich / mir / ich | Do you understand me? | verstehen + accusative → mich.
+g: Ich besuche ___ am Sonntag. (ihr) | euch / ihr / eure | I'm visiting you on Sunday. | ihr → euch.
+k: Your flatmate never washes up. How do you ask nicely? | Spülst du bitte heute mal das Geschirr? / Spülen Sie das Geschirr! / Du bist schmutzig! | mal, doch and bitte make a request soft. A question is even softer.
+h: Orders to friends
+t: | du | ihr
+t: machen | Mach! | Macht!
+t: aufräumen | Räum auf! | Räumt auf!
+t: nehmen | Nimm! | Nehmt!
+t: lesen | Lies! | Lest!
+t: fahren | Fahr! | Fahrt!
+t: sein | Sei leise! | Seid leise!
+h: Who gets it? The accusative persons
+t: ich | mich | wir | uns
+t: du | dich | ihr | euch
+t: er | ihn | sie (they) | sie
+t: sie (she) | sie | Sie | Sie
+t: es | es | |
+n: der Müll → Bring **ihn** raus! die Tasse → Spül **sie**! das Bett → Mach **es**!
+h: Make it friendly
+t: hard | Räum auf!
+t: friendly | Räum doch bitte mal auf.
+t: very friendly | Kannst du bitte aufräumen?
+d: Der Putzplan | Sunday morning in a shared flat. Mira has had enough.
+> Mira | Jungs, steht auf! Die Küche ist total schmutzig! | Boys, get up! The kitchen is totally dirty!
+> Ben | Sei doch nicht so laut … Es ist erst neun. | Don't be so loud … It's only nine.
+> Mira | Ben, bring bitte den Müll raus. Er steht hier seit Mittwoch! | Ben, please take the rubbish out. It's been here since Wednesday!
+> Ben | Okay, okay. Ich bringe ihn gleich raus. | Okay, okay. I'll take it out in a minute.
+> Mira | Und Ali, spül bitte das Geschirr. | And Ali, please do the dishes.
+> Ali | Aber ich habe es gestern gespült! | But I did them yesterday!
+> Mira | Hm, stimmt. Dann saug bitte das Wohnzimmer. | Hm, that's true. Then please vacuum the living room.
+> Ali | Und was machst du? | And what do you do?
+> Mira | Ich putze das Bad, und danach koche ich für euch. | I'll clean the bathroom, and after that I'll cook for you.
+> Ben | Du kochst? Super! Wir lieben dich, Mira! | You're cooking? Great! We love you, Mira!
+> Mira | Ja, ja. Ali, vergiss die Fenster nicht! | Yeah, yeah. Ali, don't forget the windows!
+> Ali | Die Fenster? Ich habe sie doch im Mai geputzt! | The windows? I cleaned them in May!
+? What does Ben have to do? | Take out the rubbish / Wash the dishes / Clean the bathroom | "bring bitte den Müll raus"
+? Why doesn't Ali wash up? | He did it yesterday / He is ill / He is cooking | "Ich habe es gestern gespült!"
+? What does Mira do after the bathroom? | She cooks / She sleeps / She cleans the windows | "danach koche ich für euch"
+? How long has the rubbish been there? | Since Wednesday / Since nine o'clock / Since May | "seit Mittwoch"
+r: Zettel am Kühlschrank | Notes in a family kitchen. Who should do what?
+> Hallo Tim, ich komme heute erst um sieben. Mach bitte zuerst deine Hausaufgaben! | Hi Tim, I won't be home until seven today. Please do your homework first!
+> Das Essen steht im Kühlschrank. Mach es in der Mikrowelle warm. Mama | The food is in the fridge. Warm it up in the microwave. Mum
+> Lena und Tim, vergesst den Hund nicht! Geht mit ihm in den Park. | Lena and Tim, don't forget the dog! Go to the park with him.
+> Papa, ich brauche zehn Euro für die Schule. Leg sie bitte auf den Tisch! Lena | Dad, I need ten euros for school. Please put them on the table! Lena
+> Schatz, das Auto ist kaputt. Ruf bitte in der Werkstatt an. | Darling, the car is broken. Please call the garage.
+> Wer hat meine Schokolade gegessen? Kauf mir sofort eine neue! Tim | Who ate my chocolate? Buy me a new one right now! Tim
+? What should Tim do first? | His homework / Walk the dog / Eat | "Mach bitte zuerst deine Hausaufgaben!"
+? Where does Lena want the money? | On the table / In the fridge / In her bag | "Leg sie bitte auf den Tisch!"
+? Who goes out with the dog? | Lena and Tim / Mum / Dad | "vergesst den Hund nicht!" – ihr.
+a: Wer putzt bei dir zu Hause? | Who cleans at your place? | ich / wir / mein / meine / putze / putzt | Ich putze am Samstag, mein Mitbewohner kocht. | I clean on Saturdays, my flatmate cooks.
+a: Welche Hausarbeit machst du gern? | Which housework do you like? | ich / gern / keine | Ich koche gern, und ich wasche gern. | I like cooking and I like doing the laundry.
+a: Was hasst du im Haushalt? | What do you hate in the household? | ich hasse / nicht gern / bügeln / putzen / ich | Ich hasse Bügeln. | I hate ironing.
+a: Dein Mitbewohner ist zu laut. Was sagst du? | Your flatmate is too loud. What do you say? | sei / bitte / leise / laut / mach | Sei bitte ein bisschen leiser, ich muss schlafen. | Please be a bit quieter, I have to sleep.
+a: Der Müll ist voll. Was sagst du? | The bin is full. What do you say? | bring / bringst / ihn / rausbringen / kannst | Bring ihn bitte raus! | Please take it out!
+a: Wann hast du zuletzt dein Zimmer aufgeräumt? | When did you last tidy your room? | aufgeräumt / gestern / vor / am / heute | Ich habe es gestern aufgeräumt. | I tidied it yesterday.
+f: Your friends are staying in your flat while you are away. Leave them a voice message. | say hello to two people: ihr ; where the key is ; three things to do: Macht …, Bringt … ; one thing they mustn't forget: Vergesst … nicht! ; one friendly offer ; how they can reach you: Ruft mich an | Hallo Sara, hallo Leo! Willkommen in meiner Wohnung! Der Schlüssel liegt bei der Nachbarin. Holt ihn bitte bis sechs Uhr ab. Bringt am Dienstag den Müll raus und macht abends die Fenster zu. Vergesst die Blumen nicht! Im Kühlschrank ist Pizza, nehmt sie einfach. Und ruft mich an, wenn es Probleme gibt. Viel Spaß! | Hi Sara, hi Leo! Welcome to my flat! The key is at the neighbour's. Please pick it up by six. Take out the rubbish on Tuesday and close the windows in the evening. Don't forget the flowers! There's pizza in the fridge, just take it. And call me if there are problems. Have fun!
+
+== L21
+v: Regel ; verboten ; erlaubt ; erlauben ; leise ; laut ; dürfen ; müssen ; man ; parken ; Helm ; tragen ; Hund ; Katze ; Tier ; Vogel ; Pferd ; Schuld ; stören ; Lärm ; grillen ; rauchen ; Umwelt ; Verkehr ; Auto ; Fahrrad ; Rad fahren ; Ampel ; Straße ; Park ; Fahrer ; Fußgänger ; langsam ; schnell ; Polizei ; Meinung ; falsch ; finden ; warten ; Strafe ; Plastik ; Müll ; gefährlich ; Schild
+v+: richtig | right, correct
+v+: Das ist mir egal | I don't mind, I don't care
+v+: den Müll trennen | to sort the rubbish
+v+: über die Straße gehen | to cross the street
+v+: der Radweg | cycle path
+v+: bei Rot | when the light is red
+v+: meiner Meinung nach | in my opinion
+v+: das Pfand | deposit on bottles
+s: Bei Rot muss man stehen bleiben. | You have to stop at red. | At red you have to stop. | You have to stop when it's red.
+s: Darf man hier mit dem Handy telefonieren? | Are you allowed to use your phone here? | Can you use your phone here? | May one make calls here?
+s: Auf dem Fahrrad darf man nicht telefonieren. | You are not allowed to phone on a bike. | You're not allowed to use your phone on a bike. | You must not use your phone on a bicycle.
+s: Müssen Kinder einen Helm tragen? | Do children have to wear a helmet?
+s: Hier muss man langsam fahren. | You have to drive slowly here. | Here you have to drive slowly.
+s: Du darfst mein Fahrrad nehmen. | You may take my bike. | You can take my bike. | You're allowed to take my bike.
+s: Ich finde das nicht richtig. | I don't think that's right. | I don't think that is right. | I don't find that right.
+s: Meiner Meinung nach ist das falsch. | In my opinion that's wrong. | In my opinion that is wrong.
+s: Das finde ich auch. | I think so too. | I agree.
+s: Man darf Batterien nicht in den Müll werfen. | You are not allowed to throw batteries in the rubbish. | You must not throw batteries in the bin. | You're not allowed to throw batteries in the trash.
+s: Wir müssen heute nicht kochen, es gibt Pizza. | We don't have to cook today, there's pizza. | We don't have to cook today, there is pizza.
+s: Der Hund darf nicht auf den Spielplatz. | The dog is not allowed on the playground. | The dog isn't allowed on the playground. | Dogs aren't allowed on the playground.
+g: Kinder ___ hier nicht spielen. Das ist zu gefährlich. | dürfen / müssen / darf | Children are not allowed to play here. It's too dangerous. | Forbidden → nicht dürfen.
+g: Morgen ist frei. Du ___ nicht früh aufstehen. | musst / darfst / kannst | Tomorrow's a day off. You don't have to get up early. | Not necessary → nicht müssen.
+g: ___ wir hier grillen? | Dürfen / Darf / Müsst | Are we allowed to barbecue here? | wir → dürfen.
+g: Er ___ heute lange arbeiten. | muss / musst / müss | He has to work late today. | er muss: no ending.
+g: Hier muss man leise ___. | sein / ist / sind | You have to be quiet here. | Modal → basic form at the end.
+g: In Deutschland ___ man mit 18 Auto fahren. | darf / dürft / durft | In Germany you're allowed to drive at 18. | man → er-form: darf.
+g: ___ ihr am Samstag arbeiten? | Müsst / Müssen / Musst | Do you have to work on Saturday? | ihr → müsst.
+g: Rauchen ist hier ___. | verboten / verbieten / verbot | Smoking is forbidden here. | ist verboten = is forbidden.
+k: A sign says: "Betreten verboten". What does it mean? | Don't go in / Please come in / Take off your shoes | verboten always means no. Betreten = to step on, to enter.
+k: It's Sunday and you want to hang a picture with a drill. In Germany: | Better wait until Monday. / Sunday is perfect for that. / Do it at 6 am. | On Sundays and after 10 pm it is quiet time (Ruhezeit). Neighbours will ring the bell!
+h: müssen and dürfen
+t: | müssen = have to | dürfen = be allowed to
+t: ich | muss | darf
+t: du | musst | darfst
+t: er / sie / man | muss | darf
+t: wir | müssen | dürfen
+t: ihr | müsst | dürft
+t: sie / Sie | müssen | dürfen
+h: The big trap
+t: must not | Du **darfst nicht** rauchen. | It is forbidden.
+t: don't have to | Du **musst nicht** kochen. | It isn't necessary.
+h: Say what you think
+t: for it | Das finde ich gut. / Das finde ich auch.
+t: against it | Das finde ich nicht richtig. / Das stimmt nicht.
+t: don't care | Das ist mir egal.
+t: start | Ich finde, … / Meiner Meinung nach …
+d: Halt, Polizei! | Emre is cycling through the park. A police officer stops him.
+> Polizistin | Guten Tag! Halten Sie bitte an. | Hello! Please stop.
+> Emre | Guten Tag. Ist etwas nicht in Ordnung? | Hello. Is something wrong?
+> Polizistin | Sie dürfen hier nicht Rad fahren. Das ist ein Weg für Fußgänger. | You're not allowed to cycle here. This is a path for pedestrians.
+> Emre | Oh, das habe ich nicht gewusst. Wo ist das Schild? | Oh, I didn't know. Where is the sign?
+> Polizistin | Dort, hinter dem Baum. Und Sie haben telefoniert! | There, behind the tree. And you were on the phone!
+> Emre | Darf man das auch nicht? | Isn't that allowed either?
+> Polizistin | Nein, auf dem Rad ist das Handy verboten. Das kostet 55 Euro. | No, using a phone on a bike is forbidden. That costs 55 euros.
+> Emre | Was? 55 Euro? Muss ich das sofort bezahlen? | What? 55 euros? Do I have to pay right away?
+> Polizistin | Nein, Sie bekommen einen Brief. | No, you'll get a letter.
+> Emre | Und muss ich auch einen Helm tragen? | And do I have to wear a helmet too?
+> Polizistin | Nein, das müssen Sie nicht. Aber ich finde es besser. | No, you don't have to. But I think it's better.
+> Emre | Okay. Dann schiebe ich jetzt mein Rad. | Okay. Then I'll push my bike now.
+? What did Emre do wrong? | He cycled on a footpath and phoned / He had no helmet / He went through a red light | "Weg für Fußgänger" and "Sie haben telefoniert!"
+? How much does it cost? | 55 euros / 5 euros / 50 euros | "Das kostet 55 Euro."
+? Must you wear a helmet on a bike? | No, but it is a good idea / Yes, always / Only children | "das müssen Sie nicht"
+? When does he have to pay? | After he gets a letter / Immediately / Never | "Sie bekommen einen Brief."
+r: Was nervt Sie? | A newspaper column about rules in the city. Two opinions.
+> Regina, 61: In meinem Park grillen jeden Sommer hundert Leute. Danach liegt überall Müll. | Regina, 61: In my park a hundred people barbecue every summer. Afterwards there's rubbish everywhere.
+> Man darf dort grillen, aber man muss den Müll mitnehmen. Das ist doch nicht schwer! | You are allowed to barbecue there, but you have to take the rubbish with you. That isn't hard!
+> Meiner Meinung nach muss die Stadt das Grillen verbieten. | In my opinion the city has to ban barbecues.
+> Nico, 24: Das finde ich nicht richtig. Viele Leute haben keinen Garten. | Nico, 24: I don't think that's right. Many people don't have a garden.
+> Wir brauchen nicht mehr Verbote, wir brauchen mehr Mülleimer. | We don't need more bans, we need more bins.
+> Mich stören die Autos! Sie parken auf dem Radweg, und niemand sagt etwas. | It's the cars that bother me! They park on the cycle path and nobody says anything.
+> Und was finden Sie? | And what do you think?
+? What does Regina want? | A ban on barbecues / More bins / More parks | "muss die Stadt das Grillen verbieten"
+? What is Nico's idea? | More bins / More bans / More gardens | "wir brauchen mehr Mülleimer"
+? What annoys Nico? | Cars on the cycle path / Dogs / Loud music | "Sie parken auf dem Radweg."
+a: Was darf man in deinem Kurs nicht machen? | What are you not allowed to do in your course? | man darf / darf / nicht / kein | Man darf nicht mit dem Handy telefonieren. | You're not allowed to use your phone.
+a: Was musst du morgen machen? | What do you have to do tomorrow? | ich muss / morgen / nichts | Morgen muss ich arbeiten und einkaufen. | Tomorrow I have to work and do the shopping.
+a: Was musst du am Sonntag nicht machen? | What don't you have to do on Sunday? | nicht / muss | Am Sonntag muss ich nicht arbeiten. | On Sunday I don't have to work.
+a: Darf man in deiner Wohnung Haustiere haben? | Are pets allowed in your flat? | ja / nein / darf / verboten / erlaubt | Ja, Katzen sind erlaubt, aber Hunde nicht. | Yes, cats are allowed, but dogs aren't.
+a: Wie findest du ein Handyverbot in der Schule? | What do you think of banning phones at school? | ich finde / gut / nicht / richtig / meinung / egal | Ich finde das gut, denn Handys stören. | I think it's good because phones are distracting.
+a: Welche Regel in Deutschland ist komisch für dich? | Which rule in Germany is strange to you? | man / muss / darf / regel / am sonntag | Man darf am Sonntag keinen Lärm machen. | You're not allowed to make noise on Sundays.
+f: A friend from your country is moving to Germany. Explain the most important rules. | traffic: red light, bike ; rubbish and bottles ; Sundays and evenings ; one thing you must do: man muss ; one thing you don't have to do: man muss nicht ; which rule you like or don't like | In Deutschland gibt es viele Regeln! Bei Rot darf man nicht über die Straße gehen. Man muss den Müll trennen, und Flaschen bringt man zum Supermarkt zurück. Dafür bekommt man Geld! Am Sonntag darf man nicht laut sein. Auf dem Fahrrad muss man keinen Helm tragen, aber das ist besser. Ich finde die Regel mit den Flaschen super. Aber am Sonntag sind alle Geschäfte zu, das finde ich nicht gut. | There are many rules in Germany! You're not allowed to cross the street at red. You have to sort the rubbish, and you take bottles back to the supermarket. You get money for that! On Sundays you're not allowed to be loud. On a bike you don't have to wear a helmet, but it's better. I think the bottle rule is great. But on Sundays all shops are closed, I don't like that.
+
+== L22
+vt: kleidung
+v: teuer ; billig ; Farbe ; rot ; blau ; schwarz ; weiß ; groß ; klein ; lang ; kurz ; eng ; gern ; viel ; tragen ; schön
+v+: der Lieblingspullover | favourite sweater
+v+: total | totally
+v+: ziemlich | quite, rather
+v+: die Verkäuferin | shop assistant (woman)
+v+: Das steht dir gut | that suits you
+v+: weit | loose, wide
+s: Wie findest du mein neues Hemd? | What do you think of my new shirt? | How do you like my new shirt?
+s: Es ist total schön, aber zu groß. | It's really beautiful, but too big. | It is totally beautiful but too big. | It's really nice but too big.
+s: Dieser Rock ist kürzer als der andere. | This skirt is shorter than the other one. | This skirt is shorter than the other.
+s: Im Winter trage ich Mütze, Schal und Handschuhe. | In winter I wear a hat, scarf and gloves. | In winter I wear a cap, a scarf and gloves.
+s: Dein Mantel ist genauso teuer wie meiner. | Your coat is just as expensive as mine. | Your coat is as expensive as mine.
+s: Ich ziehe die nassen Socken aus. | I'm taking off the wet socks. | I take off the wet socks.
+s: Schuhe kaufe ich am liebsten im Internet. | I like buying shoes online best. | I prefer to buy shoes online. | I like to buy shoes on the internet best.
+s: Wo bezahle ich? – Dort an der Kasse. | Where do I pay? – There at the checkout. | Where do I pay? – Over there at the till. | Where do I pay? – There at the cash desk.
+s: Welche Jacke ist wärmer? | Which jacket is warmer?
+s: Diese hier ist am wärmsten. | This one here is the warmest. | This one is the warmest.
+s: Ich mag Jeans mehr als Kleider. | I like jeans more than dresses.
+s: Kann ich die Hose umtauschen? | Can I exchange the trousers? | Can I exchange these trousers? | Can I exchange the pants?
+g: Mein Koffer ist ___ als dein Koffer. | schwerer / schwer / am schwersten | My suitcase is heavier than yours. | Comparing two → -er + als.
+g: Der Sommer ist ___ als der Winter. | wärmer / warmer / mehr warm | Summer is warmer than winter. | warm → wärmer: short adjectives often get dots.
+g: Dein Deutsch ist ___ als mein Englisch. | besser / guter / gutter | Your German is better than my English. | gut → besser.
+g: Der Zug ist schnell, das Flugzeug ist am ___. | schnellsten / schneller / schnellste | The train is fast, the plane is fastest. | am …sten.
+g: Ich esse ___ Fisch als Fleisch. | lieber / gern / am liebsten | I prefer fish to meat. | gern → lieber → am liebsten.
+g: Welches Kleid gefällt dir ___: das rote oder das blaue? | besser / gut / als | Which dress do you like better: the red or the blue one? | Two things → besser.
+g: Meine Schwester ist genauso alt ___ ich. | wie / als / so | My sister is just as old as me. | The same → wie.
+g: Er hat ___ Schuhe als seine Frau. | mehr / viele / am meisten | He has more shoes than his wife. | viel → mehr → am meisten.
+g: ___ Pullover möchtest du? Den grünen? | Welchen / Welcher / Welche | Which sweater would you like? | der Pullover gets it → welchen.
+k: Your friend asks "Steht mir das?" but the jacket looks bad. | Die blaue Jacke steht dir besser. / Du bist hässlich. / Ja, ich stehe. | Praise the alternative. Germans are honest, but friendly helps.
+h: Good, better, best
+t: klein | kleiner | am kleinsten
+t: schön | schöner | am schönsten
+t: alt | älter | am ältesten
+t: groß | größer | am größten
+t: teuer | teurer | am teuersten
+t: hoch | höher | am höchsten
+t: gut | besser | am besten
+t: viel | mehr | am meisten
+t: gern | lieber | am liebsten
+h: als or wie?
+t: different | größer **als**
+t: the same | so groß **wie**, genauso groß **wie**
+t: not the same | nicht so groß **wie**
+h: Stronger, weaker
+t: +++ | total schön, sehr schön
+t: ++ | wirklich schön
+t: + | ziemlich schön, ganz schön
+t: – | nicht so schön, gar nicht schön
+d: Im Kaufhaus | Yasmin needs something for a wedding. Her friend Paul comes along.
+> Yasmin | Wie findest du das grüne Kleid? | What do you think of the green dress?
+> Paul | Ganz schön. Aber das blaue ist schöner. | Quite nice. But the blue one is nicer.
+> Yasmin | Ja, aber es ist auch viel teurer! | Yes, but it's also much more expensive!
+> Verkäuferin | Kann ich Ihnen helfen? | Can I help you?
+> Yasmin | Ja, haben Sie das blaue Kleid in Größe 38? | Yes, do you have the blue dress in size 38?
+> Verkäuferin | Einen Moment … Hier, bitte. Die Umkleidekabine ist dort hinten. | One moment … Here you are. The changing room is back there.
+> Paul | Wow! Das steht dir total gut! | Wow! That really suits you!
+> Yasmin | Findest du? Ist es nicht ein bisschen zu kurz? | Do you think so? Isn't it a bit too short?
+> Paul | Nein, es passt perfekt. Du siehst super aus. | No, it fits perfectly. You look great.
+> Yasmin | Und was ziehst du an? | And what are you going to wear?
+> Paul | Ich? Jeans und T-Shirt. Das ist am bequemsten. | Me? Jeans and a T-shirt. That's most comfortable.
+> Yasmin | Auf einer Hochzeit? Auf keinen Fall! Komm, wir kaufen dir einen Anzug. | At a wedding? No way! Come on, we'll buy you a suit.
+? Which dress does Yasmin try on? | The blue one / The green one / Both | "haben Sie das blaue Kleid in Größe 38?"
+? What is better about the green one? | It is cheaper / It is nicer / It is longer | The blue one is "viel teurer".
+? What does Paul want to wear? | Jeans and a T-shirt / A suit / A coat | "Das ist am bequemsten."
+? What are they buying next? | A suit / Shoes / Another dress | "wir kaufen dir einen Anzug"
+r: Mein Lieblingsstück | Posts in a fashion forum: Which piece of clothing do you love most?
+> Kaya: Mein Lieblingsstück ist eine alte Lederjacke. Sie hat meinem Vater gehört. | Kaya: My favourite piece is an old leather jacket. It belonged to my father.
+> Sie ist älter als ich und passt mir besser als jede neue Jacke! | It's older than me and fits me better than any new jacket!
+> Moni: Ich liebe Schuhe. Ich habe 43 Paar, mehr als meine drei Schwestern zusammen. | Moni: I love shoes. I have 43 pairs, more than my three sisters together.
+> Am liebsten trage ich aber meine alten Turnschuhe. | But what I like wearing best is my old trainers.
+> Jan: Mode ist mir egal. Meine Mütze ist am wichtigsten, denn ich habe keine Haare. | Jan: I don't care about fashion. My cap is most important because I have no hair.
+> Im Winter trage ich sie sogar im Bett. | In winter I even wear it in bed.
+? What is special about Kaya's jacket? | It is older than Kaya / It was very expensive / It is new | "Sie ist älter als ich."
+? What does Moni like wearing most? | Old trainers / New boots / Her sisters' shoes | "Am liebsten trage ich … meine alten Turnschuhe."
+? Why does Jan need his cap? | He has no hair / He loves fashion / It was a present | "denn ich habe keine Haare"
+a: Was trägst du heute? | What are you wearing today? | ich trage / einen / eine / ein / hose / t shirt | Ich trage eine Jeans und einen schwarzen Pullover. | I'm wearing jeans and a black sweater.
+a: Was ziehst du im Winter an? | What do you wear in winter? | mantel / jacke / schal / mütze / stiefel / ich / einen / eine | Im Winter ziehe ich einen Mantel und Stiefel an. | In winter I put on a coat and boots.
+a: Was trägst du lieber: Hemden oder T-Shirts? | What do you prefer wearing: shirts or T-shirts? | lieber | Ich trage lieber T-Shirts. | I prefer wearing T-shirts.
+a: Was ist teurer: Kleidung in deinem Land oder in Deutschland? | What is more expensive: clothes in your country or in Germany? | teurer / billiger / als / wie | In Deutschland ist Kleidung teurer als in Ägypten. | In Germany clothes are more expensive than in Egypt.
+a: Bist du größer als dein Vater? | Are you taller than your father? | ja / nein / größer / kleiner / als / wie | Ja, ich bin größer als mein Vater. | Yes, I'm taller than my father.
+a: Kann ich Ihnen helfen? | Can I help you? | ich suche / haben sie / ja / nein / größe | Ja, ich suche eine Jacke in Größe M. | Yes, I'm looking for a jacket in size M.
+a: Wie gefällt dir meine neue Mütze? | How do you like my new cap? | schön / gefällt / steht / gut / ich finde / super | Sie steht dir total gut! | It really suits you!
+f: Go shopping with a friend. Compare two things and decide. | what you are looking for and for what occasion ; compare two pieces: schöner, teurer, bequemer als ; ask for your size ; does it fit? does it suit you? ; what you like best and why ; pay | Ich suche eine Jacke für den Winter. Die schwarze Jacke ist schöner als die braune, aber sie ist auch teurer. Haben Sie die schwarze in Größe L? Kann ich sie anprobieren? – Und, wie findest du sie? – Sie steht dir super! – Aber sie ist ein bisschen zu eng. Die braune ist bequemer, und sie ist genauso warm wie die schwarze. Ich nehme die braune. Wo ist die Kasse, bitte? | I'm looking for a jacket for the winter. The black jacket is nicer than the brown one, but it's also more expensive. Do you have the black one in size L? Can I try it on? – And, what do you think? – It suits you really well! – But it's a bit too tight. The brown one is more comfortable, and it's just as warm as the black one. I'll take the brown one. Where's the till, please?
+
+== L23
+v: Wetter ; Sonne ; scheinen ; Regen ; regnen ; Schnee ; schneien ; Wind ; windig ; Wolke ; bewölkt ; Nebel ; Gewitter ; Grad ; Himmel ; Norden ; Süden ; Westen ; Osten ; Meer ; See ; Strand ; Berg ; Insel ; Dorf ; wandern ; denn ; warum ; Grund ; Angst ; hoffen ; hoffentlich ; trocken ; nass ; schlimm ; kalt ; warm ; heiß ; draußen ; überall ; ganz ; Sommerferien ; Urlaub ; Natur ; Regenschirm ; arbeitslos ; kostenlos
+v+: die Temperatur | temperature
+v+: der Wetterbericht | weather forecast
+v+: sonnig | sunny
+v+: neblig | foggy
+v+: wolkenlos | cloudless
+v+: die Postkarte | postcard
+v+: minus | minus
+s: In Hamburg ist es windig und bewölkt. | In Hamburg it is windy and cloudy. | It's windy and cloudy in Hamburg. | It is windy and cloudy in Hamburg.
+s: Heute sind es dreißig Grad. | It is thirty degrees today. | It's thirty degrees today. | Today it's thirty degrees.
+s: Gestern hat es den ganzen Tag geschneit. | It snowed all day yesterday. | Yesterday it snowed all day.
+s: Im Osten gibt es am Abend Gewitter. | In the east there will be thunderstorms in the evening. | In the east there are thunderstorms in the evening. | There will be thunderstorms in the east in the evening.
+s: Warum kommst du nicht mit? | Why aren't you coming along? | Why don't you come along? | Why aren't you coming with us?
+s: Ich komme nicht mit, denn ich habe keine Lust. | I'm not coming along because I don't feel like it. | I'm not coming because I don't feel like it.
+s: Wir machen Urlaub auf einer Insel im Norden. | We're on holiday on an island in the north. | We are spending our holiday on an island in the north. | We're going on holiday to an island in the north.
+s: Hoffentlich regnet es morgen nicht! | Hopefully it won't rain tomorrow! | I hope it doesn't rain tomorrow! | Hopefully it doesn't rain tomorrow!
+s: Der Himmel ist blau und wolkenlos. | The sky is blue and cloudless.
+s: Wir sind in den Bergen gewandert. | We went hiking in the mountains. | We hiked in the mountains.
+s: Die Kinder spielen draußen im Schnee. | The children are playing outside in the snow. | The kids are playing outside in the snow.
+s: Bei Nebel muss man langsam fahren. | In fog you have to drive slowly. | You have to drive slowly in fog.
+g: Ich bleibe im Bett, denn ich ___ müde. | bin / müde bin / sein | I'm staying in bed because I'm tired. | After denn: normal order, ich bin müde.
+g: ___ lernst du Deutsch? – Denn ich will hier arbeiten. | Warum / Wann / Wie | Why are you learning German? | warum = why.
+g: Die ___ scheint. | Sonne / Regen / Wind | The sun is shining. | die Sonne scheint.
+g: Hier ___ es im Winter viel. | schneit / Schnee / schneien | It snows a lot here in winter. | es schneit = verb.
+g: Nimm den Schirm mit, es ist ___! | regnerisch / Regen / regnet | Take the umbrella, it's rainy! | After ist → adjective.
+g: Die Landschaft war ___, ohne einen Baum. | baumlos / baumig / unbaum | The landscape was treeless. | -los = without.
+g: Italien liegt ___ Süden von Deutschland. | im / am / in | Italy is to the south of Germany. | im Norden, im Süden, im Osten, im Westen.
+g: Es ist ___ zehn Grad: sehr kalt! | minus / plus / unter | It's minus ten degrees: very cold! | minus = below zero.
+g: Wir fahren nicht ans Meer, denn das Wetter ist ___. | schlecht / gut / toll | We're not going to the sea because the weather is bad. | The reason must fit.
+k: You stand in the lift with a neighbour and nobody talks. | So ein Wetter heute, was? / Wie viel verdienen Sie? / Warum sind Sie so still? | The weather always works. Typical answers: Ja, furchtbar! Aber morgen soll es besser werden.
+h: How is the weather?
+t: es + verb | es regnet | es schneit | es ist kalt
+t: es ist + adjective | sonnig | windig | neblig
+t: es gibt + noun | Regen | Gewitter | Nebel
+t: die Sonne | scheint | |
+t: Es sind | 20 Grad | minus 5 Grad |
+h: denn: the reason
+t: sentence 1 | denn | sentence 2
+t: Ich bleibe zu Hause, | denn | es regnet.
+t: Sie lernt viel, | denn | sie hat eine Prüfung.
+n: denn takes no seat: the verb stays right after the person, like in a normal sentence.
+h: The four directions
+t: im Norden | in the north | am Meer: Hamburg, Kiel
+t: im Süden | in the south | in den Bergen: München
+t: im Osten | in the east | Berlin, Dresden, Leipzig
+t: im Westen | in the west | Köln, Düsseldorf
+d: Urlaub bei Regen | Kim calls Ada, who is on holiday on the island of Rügen.
+> Kim | Hallo Ada! Na, wie ist das Wetter auf Rügen? | Hi Ada! So, what's the weather like on Rügen?
+> Ada | Furchtbar! Es regnet seit drei Tagen, und es ist windig. | Awful! It's been raining for three days, and it's windy.
+> Kim | Oh nein! Wie warm ist es denn? | Oh no! How warm is it?
+> Ada | Nur zwölf Grad. Und das im Juli! | Only twelve degrees. And that in July!
+> Kim | Hier in München scheint die Sonne. Es sind dreißig Grad. | Here in Munich the sun is shining. It's thirty degrees.
+> Ada | Das ist nicht lustig, Kim! | That's not funny, Kim!
+> Kim | Und was macht ihr den ganzen Tag? | And what do you do all day?
+> Ada | Gestern waren wir im Museum. Heute bleiben wir im Hotel, denn Tom ist krank. | Yesterday we were at the museum. Today we're staying at the hotel because Tom is ill.
+> Kim | Der arme Tom! Wart ihr schon am Strand? | Poor Tom! Have you been to the beach yet?
+> Ada | Ja, einmal. Mit Mütze und Regenjacke! | Yes, once. With a cap and rain jacket!
+> Kim | Vielleicht wird es am Wochenende besser. | Maybe it will get better at the weekend.
+> Ada | Hoffentlich! Der Wetterbericht sagt: sonnig und trocken. | Hopefully! The forecast says: sunny and dry.
+? How is the weather on Rügen? | Rainy and windy / Sunny / Snowy | "Es regnet seit drei Tagen, und es ist windig."
+? Where is Kim? | In Munich / On Rügen / At a museum | "Hier in München scheint die Sonne."
+? Why do they stay at the hotel today? | Tom is ill / They have no money / The museum is closed | "denn Tom ist krank"
+? What does the forecast say for the weekend? | Sunny and dry / Rain / Fog | "sonnig und trocken"
+r: Wetterbericht und Postkarte | First the forecast for tomorrow, then a card from the mountains.
+> Das Wetter für morgen: Im Norden ist es bewölkt, am Meer gibt es starken Wind. | The weather for tomorrow: in the north it's cloudy, by the sea there is strong wind.
+> Im Westen regnet es am Vormittag, am Nachmittag wird es trocken. | In the west it rains in the morning, in the afternoon it gets dry.
+> Im Osten gibt es Nebel, bei nur vier Grad. Im Süden scheint die Sonne bei fünfzehn Grad. | In the east there is fog, with only four degrees. In the south the sun shines at fifteen degrees.
+> Lieber Opa, viele Grüße aus den Alpen! | Dear Grandpa, greetings from the Alps!
+> Es ist kalt, aber der Himmel ist wolkenlos und überall liegt Schnee. | It's cold, but the sky is cloudless and there's snow everywhere.
+> Gestern sind wir gewandert, und ich bin zweimal gefallen! | Yesterday we went hiking, and I fell twice!
+> Morgen fahren wir Ski. Ich habe ein bisschen Angst, denn der Berg ist sehr hoch. Deine Emma | Tomorrow we're going skiing. I'm a bit scared because the mountain is very high. Your Emma
+? You live in Cologne, in the west. When do you need an umbrella? | In the morning / In the afternoon / All day | "Im Westen regnet es am Vormittag."
+? Where is it warmest tomorrow? | In the south / In the east / By the sea | "Im Süden … bei fünfzehn Grad"
+? Why is Emma scared? | The mountain is high / It is snowing / She is alone | "denn der Berg ist sehr hoch"
+a: Wie ist das Wetter heute bei dir? | What's the weather like where you are today? | es ist / es regnet / die sonne / es schneit / grad / kalt / warm | Es ist kalt und bewölkt. | It's cold and cloudy.
+a: Wie ist das Wetter in deinem Land im Sommer? | What is the weather like in your country in summer? | heiß / warm / sonne / grad / es ist / es regnet | Im Sommer ist es sehr heiß, oft vierzig Grad. | In summer it's very hot, often forty degrees.
+a: Warum lernst du Deutsch? | Why are you learning German? | denn / ich will / ich möchte / weil | Ich lerne Deutsch, denn ich will hier studieren. | I'm learning German because I want to study here.
+a: Was machst du bei Regen? | What do you do when it rains? | ich / bei regen / zu hause | Bei Regen bleibe ich zu Hause und lese. | When it rains I stay at home and read.
+a: Kommst du heute mit in den Park? | Are you coming to the park today? | ja / nein / denn / leider / gern | Nein, denn ich muss lernen. | No, because I have to study.
+a: Wo möchtest du lieber Urlaub machen: am Meer oder in den Bergen? | Where would you rather go on holiday: by the sea or in the mountains? | meer / bergen / lieber | Lieber am Meer, denn ich schwimme gern. | By the sea, because I like swimming.
+a: Wo liegt deine Stadt: im Norden, Süden, Osten oder Westen? | Where is your city: in the north, south, east or west? | im / norden / süden / osten / westen | Meine Stadt liegt im Norden. | My city is in the north.
+f: Send a voice message from your holiday, a good one or a terrible one. | where you are: im Norden, am Meer, in den Bergen ; the weather and the temperature ; what you did yesterday ; what you can't do and why: denn ; the forecast ; greetings | Hallo Mama! Viele Grüße aus Österreich! Wir sind in den Bergen. Das Wetter ist nicht so gut: Es ist neblig, und es sind nur acht Grad. Gestern sind wir gewandert und waren ganz nass, denn es hat stark geregnet. Heute bleiben wir im Hotel. Aber morgen scheint hoffentlich die Sonne. Bis Sonntag! | Hi Mum! Greetings from Austria! We're in the mountains. The weather isn't so good: it's foggy and only eight degrees. Yesterday we went hiking and got completely wet because it rained heavily. Today we're staying at the hotel. But tomorrow the sun will hopefully shine. See you on Sunday!
+
+== L24
+v: Fest ; Party ; feiern ; Geburtstag ; Weihnachten ; Ostern ; Silvester ; Karneval ; Hochzeit ; Geschenk ; schenken ; gratulieren ; Glückwunsch ; Glück ; Einladung ; einladen ; Wunsch ; Datum ; Januar ; Februar ; März ; April ; Mai ; Juni ; Juli ; August ; September ; Oktober ; November ; Dezember ; erste ; zweite ; dritte ; nächst ; letzt ; Kuchen ; tanzen ; Musik ; Gast ; bekommen ; heiraten ; mitbringen
+v+: wünschen | to wish
+v+: würde gern | would like to
+v+: die Torte | layer cake, gateau
+v+: die Kerze | candle
+v+: Prost! | cheers!
+v+: Viel Spaß! | have fun!
+v+: Alles Gute! | all the best!
+v+: Frohes neues Jahr! | happy New Year!
+v+: der siebte | the seventh
+v+: der zwanzigste | the twentieth
+s: Der Wievielte ist heute? | What's the date today? | What is the date today? | What is today's date?
+s: Heute ist der siebte April. | Today is the seventh of April. | Today is April seventh. | Today is April 7th.
+s: Die Party ist am zwölften Juni. | The party is on the twelfth of June. | The party is on June twelfth. | The party is on June 12th.
+s: Alles Gute zum neuen Jahr! | All the best for the new year! | Happy New Year!
+s: Ich wünsche euch frohe Weihnachten. | I wish you a merry Christmas. | I wish you all a merry Christmas. | Merry Christmas to you all.
+s: Was wünschst du dir zum Geburtstag? | What do you want for your birthday? | What would you like for your birthday?
+s: Meine Eltern haben am dritten August geheiratet. | My parents got married on the third of August. | My parents got married on August third. | My parents married on August 3rd.
+s: Ich würde lieber zu Hause feiern. | I would rather celebrate at home. | I'd rather celebrate at home. | I would prefer to celebrate at home.
+s: Würden Sie gern mitkommen? | Would you like to come along? | Would you like to come with us?
+s: Bringt bitte gute Laune und einen Salat mit! | Please bring a good mood and a salad! | Please bring good spirits and a salad!
+s: Bitte sagt bis zum ersten März Bescheid. | Please let us know by the first of March. | Please let me know by the first of March. | Please let us know by March first.
+s: Wir haben bis fünf Uhr morgens getanzt. | We danced until five in the morning. | We danced until five a.m.
+g: Heute ist der ___ Februar. (14.) | vierzehnte / vierzehnten / vierzehnste | Today is the fourteenth of February. | der + -te.
+g: Ich komme am ___ Juli. (1.) | ersten / erste / einsten | I'm coming on the first of July. | am + -ten: am ersten.
+g: Weihnachten ist am ___ Dezember. (25.) | fünfundzwanzigsten / fünfundzwanzigten / fünfundzwanzig | Christmas is on 25 December. | From 20 on: -sten.
+g: Heute ist der ___ März. (3.) | dritte / dreite / dritten | Today is the third of March. | drei → dritte.
+g: Wir ___ gern eine große Hochzeit feiern. | würden / würdet / werden | We'd like to have a big wedding. | wir → würden.
+g: Ich würde gern ein Jahr ___. | reisen / reise / gereist | I'd like to travel for a year. | würde + basic form at the end.
+g: Was würdest du am ___ machen? | liebsten / lieber / gern | What would you like to do most? | am liebsten.
+g: Ich wünsche ___ viel Glück, Frau Kaya! | Ihnen / Sie / Ihr | I wish you good luck, Ms Kaya! | wünschen + dative → Ihnen.
+g: Wir gratulieren ___ zum Geburtstag! (du) | dir / dich / du | Happy birthday from all of us! | gratulieren + dative.
+k: Your friend's birthday is tomorrow. When do you say "Alles Gute"? | On the day or later, never before / Today, to be the first / A week before | In Germany, congratulating early means bad luck!
+h: First, second, third
+t: 1. | der erste | am ersten
+t: 2. | der zweite | am zweiten
+t: 3. | der dritte | am dritten
+t: 7. | der siebte | am siebten
+t: 8. | der achte | am achten
+t: 12. | der zwölfte | am zwölften
+t: 20. | der zwanzigste | am zwanzigsten
+t: 31. | der einunddreißigste | am einunddreißigsten
+n: Up to 19: -te. From 20: -ste. Heute ist **der** erste. Ich komme **am** ersten.
+h: würde: dreams and wishes
+t: ich | würde | wir | würden
+t: du | würdest | ihr | würdet
+t: er / sie | würde | sie / Sie | würden
+n: Ich **würde gern** reisen = I'd like to travel. Ich **würde lieber** schlafen = I'd rather sleep. Am liebsten **würde** ich feiern!
+h: What do you say?
+t: birthday | Alles Gute zum Geburtstag!
+t: wedding | Herzlichen Glückwunsch zur Hochzeit!
+t: exam before | Viel Glück! Viel Erfolg!
+t: exam after | Glückwunsch zur Prüfung!
+t: Christmas | Frohe Weihnachten!
+t: 31 December | Guten Rutsch!
+t: 1 January | Frohes neues Jahr!
+d: Dreißig! | Samira will be thirty soon. She plans with her brother Adam.
+> Adam | Samira, du wirst bald dreißig! Wie würdest du gern feiern? | Samira, you'll be thirty soon! How would you like to celebrate?
+> Samira | Am liebsten würde ich mit zehn Freunden ans Meer fahren. | Most of all I'd like to go to the sea with ten friends.
+> Adam | Schön! Aber das ist teuer. | Nice! But that's expensive.
+> Samira | Stimmt. Dann feiern wir hier. Aber nicht am achten Mai, da arbeite ich. | True. Then let's celebrate here. But not on the eighth of May, I'm working then.
+> Adam | Und am zehnten? Das ist ein Samstag. | And on the tenth? That's a Saturday.
+> Samira | Perfekt! Würdest du die Musik machen? | Perfect! Would you do the music?
+> Adam | Klar! Und wen lädst du ein? | Sure! And who are you inviting?
+> Samira | Alle Freunde und die Familie, ungefähr vierzig Leute. | All my friends and the family, about forty people.
+> Adam | Vierzig? In deiner kleinen Wohnung? | Forty? In your small flat?
+> Samira | Nein, im Garten von Oma. | No, in grandma's garden.
+> Adam | Gute Idee. Und was wünschst du dir von mir? | Good idea. And what would you like from me?
+> Samira | Einen Kuchen. Aber bitte nicht mit dreißig Kerzen! | A cake. But please not with thirty candles!
+? When is the party? | 10 May / 8 May / 18 May | "am zehnten … ein Samstag"
+? Where is it? | In grandma's garden / In Samira's flat / By the sea | "im Garten von Oma"
+? What would Samira like most of all? | A trip to the sea with friends / A big party / To work | "Am liebsten würde ich … ans Meer fahren."
+? What does she want from Adam? | A cake and music / Money / Candles | "Würdest du die Musik machen?" and "Einen Kuchen."
+r: Einladungen | Three invitations for you. Read the important details.
+> Wir heiraten! Am 22. August um elf Uhr im Rathaus, danach feiern wir im Restaurant „Seeblick“. | We're getting married! On 22 August at eleven at the town hall, afterwards we celebrate at the restaurant "Seeblick".
+> Bitte sagt uns bis zum 1. Juli Bescheid. Wir freuen uns auf euch! Nina und Omar | Please let us know by 1 July. We're looking forward to seeing you! Nina and Omar
+> Hurra, ich habe die Prüfung bestanden! Das möchte ich am Freitag mit euch feiern. | Hooray, I passed the exam! I'd like to celebrate that with you on Friday.
+> Getränke habe ich. Bringt bitte etwas zu essen mit! Dilan | I have drinks. Please bring something to eat! Dilan
+> Liebe Kolleginnen und Kollegen, am 12. Dezember ist unsere Weihnachtsfeier. | Dear colleagues, our Christmas party is on 12 December.
+> Wir treffen uns um 18 Uhr vor dem Büro und fahren zusammen auf den Weihnachtsmarkt. | We meet at 6 pm in front of the office and go to the Christmas market together.
+> Jeder bringt ein kleines Geschenk mit, nicht teurer als fünf Euro. | Everyone brings a small present, not more expensive than five euros.
+? By when do you have to answer Nina and Omar? | 1 July / 22 August / 11 July | "bis zum 1. Juli"
+? What do you bring to Dilan's party? | Food / Drinks / A present | "Bringt bitte etwas zu essen mit!"
+? How much should the present for the office party cost? | Five euros at most / More than five euros / Nothing | "nicht teurer als fünf Euro"
+a: Der Wievielte ist heute? | What's the date today? | heute ist / der | Heute ist der einunddreißigste Dezember. | Today is the thirty-first of December.
+a: Wann genau hast du Geburtstag? | When exactly is your birthday? | am | Am zwölften August. | On the twelfth of August.
+a: Was würdest du gern im Sommer machen? | What would you like to do in summer? | ich würde / würde | Ich würde gern ans Meer fahren. | I'd like to go to the sea.
+a: Was würdest du mit einer Million Euro machen? | What would you do with a million euros? | ich würde / würde | Ich würde ein Haus für meine Eltern kaufen. | I'd buy a house for my parents.
+a: Was wünschst du dir zum Geburtstag? | What would you like for your birthday? | ich wünsche / ein / eine / einen / nichts | Ich wünsche mir ein neues Fahrrad. | I'd like a new bike.
+a: Ich habe gestern geheiratet! | I got married yesterday! | glückwunsch / alles gute / gratuliere | Herzlichen Glückwunsch! Alles Gute für euch! | Congratulations! All the best to you both!
+a: Meine Party ist am zehnten Mai. Kommst du? | My party is on the tenth of May. Are you coming? | ja / gern / leider / nein / danke | Ja, gern! Danke für die Einladung. Was soll ich mitbringen? | Yes, I'd love to! Thanks for the invitation. What should I bring?
+f: Congratulations, this is the last lesson of A1! Invite everyone to your party and give a short speech. | what you are celebrating ; the date and time: am … ; where ; what the guests should bring ; what you would like to do next year: Ich würde gern … ; thank everyone and make a wish | Liebe Freunde, ich habe A1 geschafft, und das möchte ich mit euch feiern! Die Party ist am zweiundzwanzigsten Januar um sieben Uhr bei mir zu Hause. Bringt bitte Musik und gute Laune mit! Nächstes Jahr würde ich gern die B1-Prüfung machen, und ich würde gern mehr reisen. Vielen Dank für eure Hilfe. Ich wünsche euch alles Gute. Prost! | Dear friends, I've finished A1 and I'd like to celebrate that with you! The party is on the twenty-second of January at seven at my place. Please bring music and a good mood! Next year I'd like to take the B1 exam, and I'd like to travel more. Thank you very much for your help. I wish you all the best. Cheers!

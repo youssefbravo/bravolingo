@@ -37,6 +37,33 @@ export interface EchtPick {
   note: string;
 }
 
+/** A conversation to hear or a text to read, with questions about it. */
+export interface Story {
+  title: string;
+  /** who, where: one English sentence */
+  intro: string;
+  lines: { who?: string; de: string; en: string }[];
+  questions: { q: string; options: string[]; why: string }[];
+}
+
+/** Bravo asks, the learner answers about themself. */
+export interface Ask {
+  q: string;
+  en: string;
+  /** an answer holding any of these is on topic */
+  need: string[];
+  model: string;
+  modelEn: string;
+}
+
+/** The talk at the end of a lesson: everything together, no help. */
+export interface Talk {
+  task: string;
+  points: string[];
+  model: string;
+  modelEn: string;
+}
+
 export interface Roleplay {
   who: string;
   scene: string;
@@ -72,8 +99,12 @@ export interface Lektion {
   title: string;
   topic: string;
   vocab: Pair[];
-  /** unit teaches numbers 0–20 (adds listen-to-number exercises) */
-  numbers?: boolean;
+  /** unit teaches numbers up to this one (adds listen-to-number exercises) */
+  numbers?: number;
+  dialog?: Story;
+  read?: Story;
+  asks?: Ask[];
+  talk?: Talk;
   sentences: Sentence[];
   gaps: Gap[];
   /** indexes into sentences used for word-order drills */

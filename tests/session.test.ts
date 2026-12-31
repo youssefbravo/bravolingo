@@ -3,28 +3,29 @@ import { lektionen } from "../src/content";
 import { grade } from "../src/engine/check";
 import type { Exercise } from "../src/engine/exercises";
 import {
-  accuracy, answer, buildSpeakDrill, buildStation, isDone, orderHint, startSession, STATIONS
+  accuracy, answer, buildSpeakDrill, buildStation, isDone, orderHint, startSession, stationsOf, wordPacks
 } from "../src/engine/session";
 
 /** The answer a perfect learner would give. */
 function perfect(ex: Exercise): string {
   switch (ex.kind) {
     case "match": return "ok";
-    case "echtCard": case "wordCard": return "";
-    case "choice": case "listenPick": case "gap": case "echtPick":
+    case "echtCard": case "wordCard": case "story": case "talk": return "";
+    case "question": case "choice": case "listenPick": case "gap": case "echtPick":
     case "article": case "dictation": case "cloze": return ex.answer;
     case "listenNumber": return String(ex.n);
     case "tiles": case "type": case "order": return ex.answer;
     case "speak": return ex.de;
+    case "answer": return ex.model;
   }
 }
 
 describe("buildStation", () => {
   for (const l of lektionen) {
-    for (const st of STATIONS) {
-      it(`${l.id} ${st.name}: about 10 exercises, all solvable`, () => {
+    for (const st of stationsOf(l)) {
+      it(`${l.id} ${st.name}: a good length, all solvable`, () => {
         const exs = buildStation(l, st.kind, 42);
-        const expected = st.kind === "test" ? [12, 12] : st.kind === "echt" ? [5, 14] : [9, 12];
+        const expected = { test: [12, 26], echt: [5, 18], answer: [7, 14], dialog: [5, 12], read: [5, 12] }[st.kind as string] ?? [9, 26];
         expect(exs.length).toBeGreaterThanOrEqual(expected[0]);
         expect(exs.length).toBeLessThanOrEqual(expected[1]);
         for (const ex of exs) {
@@ -39,7 +40,7 @@ describe("buildStation", () => {
   });
 
   it("options always contain the answer, without duplicates", () => {
-    for (const l of lektionen) for (const st of STATIONS) for (let seed = 1; seed < 6; seed++) {
+    for (const l of lektionen) for (const st of stationsOf(l)) for (let seed = 1; seed < 6; seed++) {
       for (const ex of buildStation(l, st.kind, seed)) {
         if ("options" in ex) {
           expect(ex.options).toContain(ex.answer);
@@ -54,7 +55,7 @@ describe("buildStation", () => {
       for (const ex of buildStation(l, "sentences", seed)) {
         if (ex.kind !== "tiles") continue;
         const pool = [...ex.tiles];
-        for (const w of ex.answer.replace(/[.,!?]/g, "").split(/\s+/)) {
+        for (const w of ex.answer.replace(/[.,!?]/g, "").replace(/ – /g, " ").split(/\s+/)) {
           const i = pool.indexOf(w);
           expect(i, `${w} in ${ex.key}`).toBeGreaterThanOrEqual(0);
           pool.splice(i, 1);
@@ -70,8 +71,16 @@ describe("buildStation", () => {
     for (const ex of exs) if (ex.kind === "order") expect(ex.tiles.slice().sort()).toEqual(ex.answer.replace(/[.,!?]/g, "").split(" ").sort());
   });
 
+  it("every word, gap and question of a lesson gets its turn", () => {
+    for (const l of lektionen) {
+      expect(wordPacks(l).flat().sort((a, b) => a - b)).toEqual(l.vocab.map((_, i) => i));
+      const met = new Set(stationsOf(l).filter((s) => s.kind.startsWith("words")).flatMap((s) => buildStation(l, s.kind, 3)).flatMap((e) => (e.kind === "match" ? e.pairs.map((p) => p[0]) : [])));
+      for (const v of l.vocab) expect(met.has(v[0]), `${l.id}: ${v[0]}`).toBe(true);
+    }
+  });
+
   it("L2 words station has number listening, L1 does not", () => {
-    expect(buildStation(lektionen[1], "words", 1).some((e) => e.kind === "listenNumber")).toBe(true);
+    expect(buildStation(lektionen[1], stationsOf(lektionen[1]).filter((s) => s.kind.startsWith("words")).at(-1)!.kind, 1).some((e) => e.kind === "listenNumber")).toBe(true);
     expect(buildStation(lektionen[0], "words", 1).some((e) => e.kind === "listenNumber")).toBe(false);
   });
 

@@ -669,3 +669,25 @@ details summary { min-height: var(--tap); display: flex; align-items: center; fo
 @media (max-width: 359px) {
   .brand span { display: none; }
 }
+
+/* conversations, texts and the talk at the end of a lesson */
+.story { display: grid; gap: 14px; }
+.story h3 { margin: 0; font-size: 21px; }
+.story .lead { margin: 0; }
+.story-tools { display: flex; gap: 10px; flex-wrap: wrap; }
+.story-tools .btn { display: inline-flex; align-items: center; gap: 8px; }
+.story-lines { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.story-lines li { position: relative; padding: 10px 44px 10px 14px; border-radius: 14px; background: var(--card); font-size: 17px; line-height: 1.45; }
+.story-lines li b { display: block; font-size: 13px; opacity: .75; }
+.story-lines li small { display: block; margin-top: 3px; opacity: .8; }
+.story-lines li .audio-inline { position: absolute; right: 6px; top: 6px; }
+.story-lines li.on { background: color-mix(in srgb, var(--der) 14%, var(--card)); }
+.story-lines.talk li { max-width: 88%; }
+.story-lines.talk li.b { justify-self: end; background: color-mix(in srgb, var(--ok) 12%, var(--card)); }
+.talk-points { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.talk-points label { display: flex; align-items: center; gap: 12px; min-height: 44px; font-size: 17px; }
+.talk-points input { width: 22px; height: 22px; flex: none; accent-color: var(--ok); }
+.talk-model { display: grid; gap: 8px; padding: 14px; border-radius: 14px; background: var(--card); }
+.talk-model p { margin: 0; font-size: 18px; line-height: 1.5; }
+.talk-model .on { background: color-mix(in srgb, var(--der) 18%, transparent); border-radius: 6px; }
+.talk-model .btn { justify-self: start; display: inline-flex; align-items: center; gap: 8px; }

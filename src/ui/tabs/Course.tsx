@@ -1,11 +1,11 @@
 /* The course: every unit has a picture, a plain title and what you will be
-   able to do. The unit you are in is open, with its six steps. */
+   able to do. The unit you are in is open, with its steps. */
 import { useEffect, useRef, useState } from "react";
 import { LEVELS, unitsOf } from "../../content";
 import { unitName } from "../../content/names";
 import type { Level } from "../../content/types";
 import { currentRef, currentUnit, isOpen, unitDone, unitRounds, type StationRef } from "../../engine/course";
-import { STATIONS, stationId } from "../../engine/session";
+import { stationsOf, stationId } from "../../engine/session";
 import { useProgress } from "../../state/store";
 import { IconCheck, IconLock } from "../common/Icons";
 
@@ -53,13 +53,13 @@ export function Course({ onStart }: { onStart: (s: StationRef) => void }) {
                   <b>{n.en}</b>
                   <small>You can {n.can}</small>
                 </span>
-                {rounds > 0 ? <Pips n={rounds} label={n.en} /> : done > 0 && <span className="unit-n">{done}/6</span>}
+                {rounds > 0 ? <Pips n={rounds} label={n.en} /> : done > 0 && <span className="unit-n">{done}/{stationsOf(l).length}</span>}
               </button>
               {isUnitOpen && (
                 <>
                   <p className="unit-de"><span lang="de">{l.title}</span> · {l.label.replace("Lektion", "Lesson")}</p>
                   <ol className="steps">
-                    {STATIONS.map((s, i) => {
+                    {stationsOf(l).map((s, i) => {
                       const id = stationId(l.id, s.kind);
                       const d = p.done[id];
                       const open = isOpen(p, id);

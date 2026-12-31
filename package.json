@@ -11,7 +11,8 @@
     "icons": "node scripts/make-icons.mjs",
     "words": "node scripts/build-words.mjs",
     "units": "node scripts/build-units.mjs",
-    "lessons": "node scripts/build-lessons.mjs"
+    "lessons": "node scripts/build-lessons.mjs",
+    "deep": "node scripts/build-deep.mjs"
   },
   "dependencies": {
     "@anthropic-ai/sdk": "^1.25.0",

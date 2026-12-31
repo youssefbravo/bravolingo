@@ -61,6 +61,8 @@ export function courseWords(lang: Lang, content: Lektion[] = lektionen): Set<str
       for (const g of l.gaps) addAll("de", g.text.replace("___", " "), ...g.options);
       for (const c of l.echt) addAll("de", c.book, ...c.real);
       for (const p of l.picks) addAll("de", ...p.options);
+      for (const s of [l.dialog, l.read]) for (const x of s?.lines ?? []) addAll("de", x.de);
+      for (const a of l.asks ?? []) addAll("de", a.q, a.model);
     }
     builtFor = content;
   }
@@ -147,6 +149,8 @@ export function grade(ex: Exercise, value: string): Result {
       return { ok: value === "ok", verdict: value === "ok" ? "correct" : "wrong", correct: "" };
     case "echtCard":
     case "wordCard":
+    case "story":
+    case "talk":
       return { ok: true, verdict: "correct", correct: "" };
     case "choice":
     case "listenPick":
@@ -165,6 +169,14 @@ export function grade(ex: Exercise, value: string): Result {
     }
     case "echtPick":
       return { ...pick(value, ex.answer), why: ex.note };
+    case "question":
+      return { ...pick(value, ex.answer), why: ex.why };
+    case "answer": {
+      // Any answer that is on topic counts; the model shows how else to say it.
+      const said = ` ${foldUmlauts(normalize(value))} `;
+      const ok = !ex.need.length || ex.need.some((x) => said.includes(` ${foldUmlauts(normalize(x))} `));
+      return { ok, verdict: ok ? "correct" : "wrong", correct: ex.model, why: ok ? undefined : `Start like this: ${ex.need[0]} …` };
+    }
     case "listenNumber": {
       const digits = value.replace(/\D/g, "");
       const ok = digits !== "" && Number(digits) === ex.n;

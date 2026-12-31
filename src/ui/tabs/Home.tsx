@@ -6,7 +6,7 @@ import { levelSize, TOTAL_WORDS, useBank } from "../../content/bank";
 import { unitName } from "../../content/names";
 import { TIPS } from "../../content/tips";
 import { currentRef, currentUnit, STARTS } from "../../engine/course";
-import { STATIONS } from "../../engine/session";
+import { stationsOf } from "../../engine/session";
 import { currentRound, dayNumber, dueIds, roundCounts, wordStats } from "../../engine/words";
 import { currentStreak, localDay, planDone, todayXp } from "../../state/game";
 import { useProgress, type Task } from "../../state/store";
@@ -35,7 +35,8 @@ export function Home({ go, onPlace, onPractice, onWords }: HomeProps) {
   const unit = currentUnit(p);
   const un = unitName(unit);
   const ref = currentRef(p);
-  const at = ref ? STATIONS.findIndex((s) => s.kind === ref.kind) : -1;
+  const stations = stationsOf(unit);
+  const at = ref ? stations.findIndex((s) => s.kind === ref.kind) : -1;
   const lv = LEVELS.find((l) => l.id === unit.level)!;
   const words = bank?.level[lv.bank] ?? [];
   const round = bank ? currentRound(words, p.words) : 1;
@@ -44,7 +45,7 @@ export function Home({ go, onPlace, onPractice, onWords }: HomeProps) {
   const n = p.settings.perSession;
 
   const steps: Step[] = [
-    { task: "course", pic: un.pic, name: un.en, info: ref ? `Step ${at + 1} of 6: ${STATIONS[at].name.toLowerCase()}` : "Whole course done", min: 5, done: !!did.course || !ref, button: "Start the lesson" },
+    { task: "course", pic: un.pic, name: un.en, info: ref ? `Step ${at + 1} of ${stations.length}: ${stations[at].name.toLowerCase()}` : "Whole course done", min: 5, done: !!did.course || !ref, button: "Start the lesson" },
     { task: "words", pic: "🧠", name: round === 2 ? "Remember your words" : round === 3 ? "Use your words" : `${n} new words`, info: round === 2 ? "Second time: write them yourself" : round === 3 ? "Third time: say them in a sentence" : "See them, hear them, recognise them", min: Math.round(n * 0.6), done: !!did.words || !round, button: "Learn the words" },
     { task: "speak", pic: "💬", name: hasCoach() ? "Talk with Bravo" : "Say it out loud", info: hasCoach() ? `A short chat: ${un.en.toLowerCase()}` : `8 sentences about ${un.en.toLowerCase()}`, min: 5, done: !!did.speak, button: "Start talking" },
     { task: "review", pic: "🔁", name: "Don't forget", info: due ? `${due} ${due === 1 ? "word is" : "words are"} waiting to be repeated` : "Nothing to repeat today", min: Math.max(1, Math.ceil(Math.min(due, 20) / 5)), done: due === 0 || !!did.review, button: "Repeat old words" }

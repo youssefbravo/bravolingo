@@ -5,7 +5,7 @@ import { unitName } from "../src/content/names";
 import { guides } from "../src/content/lessons";
 import { GuideView } from "../src/ui/lesson/GuideView";
 import { ALL_KINDS, type Exercise } from "../src/engine/exercises";
-import { buildEchtDrill, buildSpeakDrill, buildStation, STATIONS } from "../src/engine/session";
+import { buildEchtDrill, buildSpeakDrill, buildStation, stationsOf } from "../src/engine/session";
 import { ExerciseView } from "../src/ui/lesson/Exercises";
 import { LessonScreen } from "../src/ui/lesson/LessonScreen";
 import App from "../src/ui/App";
@@ -15,7 +15,7 @@ import { getProgress, resetProgress, setProgress } from "../src/state/store";
 
 function everyExercise(): Exercise[] {
   return lektionen.flatMap((l) => [
-    ...STATIONS.flatMap((s) => buildStation(l, s.kind, 11)),
+    ...stationsOf(l).flatMap((s) => buildStation(l, s.kind, 11)),
     ...buildSpeakDrill(l, 1)
   ]).concat(buildEchtDrill(lektionen, 2));
 }
@@ -41,7 +41,7 @@ describe("every exercise type renders", () => {
   it("the first and last unit of each level render completely", () => {
     for (const id of ["L1", "L4", "L24", "A2.1", "A2.14", "B1.1", "B1.14", "B2.1", "B2.10"]) {
       const l = lektionen.find((x) => x.id === id)!;
-      for (const s of STATIONS) for (const ex of buildStation(l, s.kind, 11)) draw(ex).unmount();
+      for (const s of stationsOf(l)) for (const ex of buildStation(l, s.kind, 11)) draw(ex).unmount();
     }
   });
 });
