@@ -1,7 +1,7 @@
 /* The course: every unit has a picture, a plain title and what you will be
    able to do. The unit you are in is open, with its steps. */
 import { useEffect, useRef, useState } from "react";
-import { LEVELS, unitsOf } from "../../content";
+import { LEVELS, lektionen, unitsOf } from "../../content";
 import { unitName } from "../../content/names";
 import type { Level } from "../../content/types";
 import { currentRef, currentUnit, isOpen, unitDone, unitRounds, type StationRef } from "../../engine/course";
@@ -14,15 +14,20 @@ export function Pips({ n, label }: { n: number; label: string }) {
   return <span className="pips" aria-label={`${label}: ${n} of 3 rounds`}>{[1, 2, 3].map((i) => <i key={i} className={i <= n ? "on" : ""} />)}</span>;
 }
 
+/** The unit a step was last started from: closing the step comes back to it. */
+let cameFrom: string | null = null;
+
 export function Course({ onStart }: { onStart: (s: StationRef) => void }) {
   const p = useProgress();
   const cur = currentRef(p)?.id ?? null;
   const unit = currentUnit(p);
-  const [level, setLevel] = useState<Level>(unit.level);
-  const [openId, setOpenId] = useState<string | null>(unit.id);
+  const [first] = useState(() => lektionen.find((l) => l.id === cameFrom) ?? unit);
+  const [level, setLevel] = useState<Level>(first.level);
+  const [openId, setOpenId] = useState<string | null>(first.id);
   const root = useRef<HTMLDivElement>(null);
   useEffect(() => {
-    if (unitsOf(unit.level)[0].id !== unit.id) root.current?.querySelector<HTMLElement>(`[data-unit="${unit.id}"]`)?.scrollIntoView?.({ block: "start" });
+    cameFrom = null;
+    if (unitsOf(first.level)[0].id !== first.id) root.current?.querySelector<HTMLElement>(`[data-unit="${first.id}"]`)?.scrollIntoView?.({ block: "start" });
   }, []); // eslint-disable-line react-hooks/exhaustive-deps
 
   const lv = LEVELS.find((l) => l.id === level)!;
@@ -65,7 +70,7 @@ export function Course({ onStart }: { onStart: (s: StationRef) => void }) {
                       const open = isOpen(p, id);
                       return (
                         <li key={id} className={`${d ? "done" : ""} ${id === cur ? "cur" : ""}`}>
-                          <button disabled={!open} onClick={() => onStart({ lektion: l, kind: s.kind, id })} aria-label={`${s.name}${d ? ", done" : open ? "" : ", locked"}`}>
+                          <button disabled={!open} onClick={() => { cameFrom = l.id; onStart({ lektion: l, kind: s.kind, id }); }} aria-label={`${s.name}${d ? ", done" : open ? "" : ", locked"}`}>
                             <span className="step-n">{d ? <IconCheck size={18} /> : open ? i + 1 : <IconLock size={15} />}</span>
                             <span className="step-text"><b>{s.name}</b><small>{s.desc}</small></span>
                             {id === cur ? <span className="step-go">Start</span> : d && <small className="step-best">{Math.round(d.best * 100)}%</small>}

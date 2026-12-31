@@ -9,8 +9,8 @@ exec(src[:src.index("for group in batches(todo,96):")])
 
 SAME=[("einhundert","hundert"),("eintausend","tausend"),("co₂","co2"),("tōkyōter","tokioter"),("tōkyō","tokio"),("photo","foto"),
       ("studier'","studiere"),("ich hab ","ich habe "),("seh ich","sehe ich"),("versteh ich","verstehe ich"),("hat grad ","hat gerade "),("ich komm'","ich komme"),
-      ("den zeh ","den c "),("mary","marie"),("würgt","würkt")]
-WORD={"der Zeh":["der c"],"leihen":["laien"],"nah":["na"],"ob":["opp"],"sie":["sieh"],"Seh ich anders.":["sehe ich anders"]}
+      ("den zeh ","den c "),("mary","marie"),("würgt","würkt"),("sophia","sofia")]
+WORD={"A, B, C, D, E, F, G":["abcdefg"],"H, I, J, K, L, M, N":["hijklmn"],"O, P, Q, R, S, T, U":["opqrstu"],"V, W, X, Y, Z":["vwxyz"],"der Zeh":["der c"],"leihen":["laien"],"nah":["na"],"ob":["opp"],"sie":["sieh"],"Seh ich anders.":["sehe ich anders"]}
 def plain(t):
     t=words(t.lower())
     for a,b in SAME: t=t.replace(a,b)

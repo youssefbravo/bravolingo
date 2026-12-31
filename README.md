@@ -5,7 +5,9 @@ My personal German teacher as a phone app, A1 to B2: 62 units and a bank of abou
 All lessons are original.
 
 - **Home:** today's plan, one big button for the next step
-- **Course:** picture units with six steps each, from the rule to the test
+- **Course:** picture units, from the rule to the test. Every A1 lesson is a full course
+  lesson with 14 steps or so: all topic words in packs, a conversation to listen to, a
+  text to read, questions you answer about yourself and a talk at the end
 - **Grammar:** 62 guided lessons. One idea at a time, examples, a quick check, then
   the rules to say from memory
 - **Talk:** spoken or typed sessions with an AI partner that corrects you and tells
@@ -38,6 +40,8 @@ sent only to the service they belong to. Use a key with a spending limit.
 
 - Grammar lessons: edit `content-src/lessons/*.txt`, then `npm run lessons`
 - Units: edit `content-src/units/*.txt`, then `npm run units`
+- Full lessons: edit `content-src/deep/*.txt`, then `npm run deep` (format at the top of
+  `scripts/build-deep.mjs`; it says what a lesson is still missing)
 - Words: edit `content-src/words/*.txt`, then `npm run words -- <folder>`, where the
   folder holds `deu.txt` and `de_50k.txt` from the sources below
 - Run `npm test`: it sends every word, unit and lesson through every exercise
