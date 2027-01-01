@@ -1,0 +1,1160 @@
+// B2, lessons 1 to 13. Topics follow the course book; every text is our own.
+
+== B2.2
+vt: charakter4 | 1-56
+v+: der Freundeskreis | circle of friends
+v+: die Gemeinsamkeit | thing in common
+v+: die Vertrautheit | familiarity, closeness
+v+: sich anfreunden | to make friends
+v+: auf jemanden zugehen | to approach somebody
+v+: befreundet | friends (with)
+s: Er ist nicht nur charmant, sondern auch zuverlässig. | He's not only charming but also reliable. | He is not only charming, he's also reliable.
+s: Je besser ich sie kenne, desto mehr schätze ich sie. | The better I know her, the more I appreciate her. | The better I get to know her, the more I value her.
+s: Sie ist zwar launisch, aber ein herzensguter Mensch. | She may be moody, but she's a kind-hearted person. | She is moody but a very kind person.
+s: Die in der Kindheit entstandene Freundschaft hielt ein Leben lang. | The friendship formed in childhood lasted a lifetime.
+s: Wir haben uns aus den Augen verloren. | We've lost touch. | We lost touch with each other. | We lost sight of each other.
+s: Mit ihrer aufgeschlossenen Art findet sie schnell Anschluss. | With her open manner she makes friends quickly. | With her open-minded manner she quickly makes friends.
+s: Auf seine Verschwiegenheit ist Verlass. | You can rely on his discretion. | You can count on his discretion.
+s: Er hat mir gestern nach langem Zögern alles erzählt. | After long hesitation he told me everything yesterday. | Yesterday, after hesitating for a long time, he told me everything.
+s: Wahre Freunde erkennt man in der Not. | You recognise true friends in times of need. | A friend in need is a friend indeed.
+s: Wir haben uns auf Anhieb verstanden. | We got on right away. | We hit it off immediately.
+g: Die ___ ist ihre größte Stärke. (ehrlich) | Ehrlichkeit / Ehrlichung / Ehrlichheit | Honesty is her greatest strength. | Words in -lich, -ig take -keit.
+g: Seine ___ nervt alle. (faul) | Faulheit / Faulkeit / Faulschaft | His laziness annoys everyone. | Short adjectives mostly take -heit.
+g: Aus einer ___ wurde Liebe. (bekannt) | Bekanntschaft / Bekanntheit / Bekanntung | An acquaintance turned into love. | People and bonds: -schaft. Bekanntheit would be fame.
+g: Das seit Jahren ___ Haus gehört ihm. (empty for years) | leerstehende / leergestandenen / leerstehen | The house, which has been empty for years, is his. | Still standing empty → leerstehend-e.
+g: Ich habe ___ gestern im Park getroffen. | ihn zufällig / zufällig ihn / zufällig er | I met him by chance in the park yesterday. | Little pronouns come first.
+g: Er ist zwar eitel, ___ sehr hilfsbereit. | aber / sondern / als | He's vain but very helpful. | zwar … aber.
+g: Ich kann mich weder an ihn ___ an sie erinnern. | noch / oder / und | I can remember neither him nor her. | weder … noch.
+g: Man erkennt ihn ___ seiner Stimme. | an / auf / über | You recognise him by his voice. | erkennen an + dative.
+k: A friend tells a colleague your secret. You want to stay friends. | Das hat mich verletzt. Warum hast du das weitererzählt? / Du bist ein Verräter! / Ist mir egal. | Say what it did to you (mich), not what the other person is (du bist).
+h: Build nouns for character
+t: -heit | frei, faul, schön | die Freiheit, die Faulheit, die Schönheit
+t: -keit | ehrlich, traurig, dankbar | die Ehrlichkeit, die Traurigkeit, die Dankbarkeit
+t: -igkeit | hilflos, genau | die Hilflosigkeit, die Genauigkeit
+t: -schaft | Freund, bekannt | die Freundschaft, die Bekanntschaft
+t: -ung | begeistern, erfahren | die Begeisterung, die Erfahrung
+n: All of these are die words. Five endings, zero exceptions.
+h: What goes where in the middle of the sentence
+t: 1 | little pronouns | ihn, es, mir
+t: 2 | when | gestern
+t: 3 | why | aus Versehen
+t: 4 | how | ganz freundlich
+t: 5 | where | im Park
+d: Zwölf Jahre Funkstille | Marek meets his former best friend Jonte by accident on a train.
+> Marek | Entschuldigung, ist hier noch … Jonte? | Excuse me, is this seat … Jonte?
+> Jonte | Marek! Das gibt es doch nicht. Setz dich! | Marek! I don't believe it. Sit down!
+> Marek | Wie lange ist das her? Zwölf Jahre? | How long has it been? Twelve years?
+> Jonte | Dreizehn. Ich habe mich oft gefragt, was aus dir geworden ist. | Thirteen. I've often wondered what became of you.
+> Marek | Ehrlich gesagt, ich war damals ziemlich gekränkt. Du bist einfach weggezogen, ohne ein Wort. | To be honest, I was quite hurt back then. You just moved away without a word.
+> Jonte | Ich weiß. Ich war zu feige, mich zu verabschieden. Das bereue ich bis heute. | I know. I was too much of a coward to say goodbye. I regret it to this day.
+> Marek | Und ich war zu stolz, um dich anzurufen. Zwei Dickköpfe! | And I was too proud to call you. Two stubborn mules!
+> Jonte | Spielst du eigentlich noch Schach? | Do you still play chess, actually?
+> Marek | Sowohl Schach als auch Gitarre. Letztere immer noch schlecht. | Both chess and the guitar. The latter still badly.
+> Jonte | Und immer noch derselbe trockene Humor! Weißt du was? Ich steige in Kassel aus. Komm mit, meine Frau kocht für zehn. | And still the same dry humour! You know what? I'm getting off in Kassel. Come along, my wife cooks for ten.
+> Marek | Ich habe um vier einen Termin in Frankfurt. | I have an appointment in Frankfurt at four.
+> Jonte | Zwar hast du einen Termin, aber keine Ausrede! | You may have an appointment, but no excuse!
+> Marek | Na schön. Diesmal rufe ich wenigstens an, bevor ich verschwinde. | All right. This time at least I'll call before I disappear.
+? Why did the friendship end? | One left without saying goodbye / They fought about money / They loved the same woman | "Du bist einfach weggezogen, ohne ein Wort."
+? What does Jonte regret? | That he was too cowardly to say goodbye / That he moved / That he plays chess | "Ich war zu feige, mich zu verabschieden."
+? What does Marek decide? | To go along to Kassel / To go to his appointment / To think about it | "Na schön. Diesmal rufe ich wenigstens an …" He'll call to cancel.
+r: Brauchen Freundschaften einen Vertrag? | A columnist tries something unusual.
+> Wir kündigen Handyverträge, Fitnessstudios und Wohnungen. Nur für Freundschaften, die längst keine mehr sind, gibt es keine Frist. | We cancel phone contracts, gyms and flats. Only for friendships that have long since stopped being friendships is there no notice period.
+> Man schreibt sich noch zum Geburtstag, verspricht ein baldiges Treffen und ist erleichtert, wenn nichts daraus wird. | You still write on birthdays, promise to meet soon and are relieved when nothing comes of it.
+> Vor einem Jahr habe ich deshalb meine in Jahrzehnten gewachsene Kontaktliste durchgesehen und jedem Namen eine einzige Frage gestellt: Würde ich dich heute noch kennenlernen wollen? | So a year ago I went through my contact list, grown over decades, and asked each name a single question: would I still want to get to know you today?
+> Das Ergebnis war ernüchternd. Von 312 Namen blieben neun übrig. | The result was sobering. Of 312 names nine were left.
+> Diesen neun habe ich einen Brief geschrieben, von Hand. Zwei antworteten nicht, drei riefen sofort an, und eine stand eine Woche später mit einem Koffer vor meiner Tür. | I wrote those nine a letter, by hand. Two didn't reply, three called at once, and one was standing at my door with a suitcase a week later.
+> Seither weiß ich: Nicht die Zahl der Freunde zählt, sondern die Bereitschaft, sich gegenseitig zur Last zu fallen. | Since then I've known: it's not the number of friends that counts but the willingness to be a burden to each other.
+> Übrigens, der Koffer steht immer noch hier. Wir haben im Mai geheiratet. | By the way, the suitcase is still here. We got married in May.
+? What did the writer ask about each contact? | Would I want to meet you today? / Do you owe me money? / When did we last meet? | "Würde ich dich heute noch kennenlernen wollen?"
+? What counts in a friendship, according to the text? | Being willing to be a burden to each other / A large number of friends / Birthday wishes | "die Bereitschaft, sich gegenseitig zur Last zu fallen"
+? What happened with the person with the suitcase? | They got married / She left again / She didn't answer | "Wir haben im Mai geheiratet."
+a: Woran erkennst du einen wahren Freund? | How do you recognise a true friend? | daran / dass / an | Daran, dass er mir auch unangenehme Dinge sagt. | By the fact that he also tells me unpleasant things.
+a: Mit welcher Eigenschaft kommst du schlecht zurecht? | Which quality do you find hard to deal with? | mit | Mit Arroganz. Überhebliche Menschen rauben mir die Kraft. | Arrogance. Arrogant people drain my energy.
+a: Welche Freundschaft hast du verloren, und warum? | Which friendship have you lost, and why? | ich habe / wir haben / weil / aus den augen | Wir haben uns nach der Schule aus den Augen verloren, weil ich umgezogen bin. | We lost touch after school because I moved.
+a: Kann man im Internet echte Freunde finden? | Can you find real friends online? | ja / nein / zwar / einerseits / meiner / kommt | Zwar ist es möglich, aber irgendwann muss man sich gegenübersitzen. | It's possible, but at some point you have to sit opposite each other.
+a: Wie würden deine Kollegen dich beschreiben? | How would your colleagues describe you? | sie würden / als / vermutlich / wahrscheinlich | Vermutlich als zurückhaltend, aber verlässlich. | Presumably as reserved but reliable.
+a: Gegensätze ziehen sich an. Stimmst du zu? | Opposites attract. Do you agree? | ja / nein / nicht / meiner / teilweise / stimme | Nur teilweise. Am Anfang ist es spannend, auf Dauer braucht man Gemeinsamkeiten. | Only partly. At first it's exciting, but in the long run you need things in common.
+f: Describe a person who shaped you, so precisely that a stranger would recognise them. | how you met ; appearance and manner, with a long adjective: mit ihrer … Art ; two qualities and a weakness: zwar …, aber … ; one scene that shows it ; what you learned from them ; where you stand today | Herr Nasser war mein Mathelehrer, ein hagerer Mann mit stets schief sitzender Brille. Mit seiner trockenen Art brachte er uns ständig zum Lachen. Er war zwar streng, aber nie ungerecht. Einmal hat er mir eine Sechs gegeben und danach drei Wochen lang jeden Nachmittag mit mir geübt, ohne dafür etwas zu verlangen. Von ihm habe ich gelernt, dass Strenge auch eine Form von Zuneigung sein kann. Wir schreiben uns bis heute, er immer noch mit Füller. | Mr Nasser was my maths teacher, a gaunt man whose glasses always sat crooked. With his dry manner he constantly made us laugh. He was strict but never unfair. Once he gave me the worst mark and then practised with me every afternoon for three weeks without asking anything for it. From him I learned that strictness can also be a form of affection. We still write to each other today, he still with a fountain pen.
+
+== B2.6
+vt: arbeit4 | 1-34
+vt: wirtschaft4 | 1-30
+v+: das Betriebsklima | working atmosphere
+v+: die Geschäftsreise | business trip
+v+: der Arbeitsablauf | workflow
+v+: die Einarbeitung | training period (for a new job)
+v+: die Abmahnung | written warning
+v+: der Betriebsrat | works council
+s: Die Stelle ist bereits besetzt. | The position is already filled. | The position has already been filled.
+s: Das Werk ist seit zwei Wochen geschlossen. | The factory has been closed for two weeks. | The plant has been closed for two weeks.
+s: Durch die Fusion wurden viele Stellen gestrichen. | Many jobs were cut as a result of the merger. | Because of the merger many jobs were cut.
+s: Indem wir Aufgaben zuteilen, sparen wir Zeit. | By assigning tasks we save time. | We save time by assigning tasks.
+s: Aus Angst vor Kritik schwieg er. | He kept quiet for fear of criticism. | Out of fear of criticism he remained silent.
+s: Vor Aufregung vergaß sie ihren eigenen Namen. | She was so excited that she forgot her own name. | From excitement she forgot her own name.
+s: Dank ihrer Erfahrung bewältigt sie jede Krise. | Thanks to her experience she copes with every crisis. | Thanks to her experience she manages any crisis.
+s: Der Betriebsrat vertritt die Interessen der Angestellten. | The works council represents the employees' interests. | The works council represents the interests of the employees.
+s: Die eingegangenen Bewerbungen werden diese Woche gesichtet. | The applications received will be reviewed this week.
+s: Hätten Sie einen Moment Zeit für mich? | Would you have a moment for me? | Do you have a moment for me?
+g: Die Rechnung ist schon ___. (result: done) | bezahlt / bezahlen / bezahlt worden ist | The bill is already paid. | Result, not action: ist + participle.
+g: Das Büro ___ gerade renoviert. (happening now) | wird / ist / hat | The office is being renovated right now. | Action in progress → wird.
+g: ___ Freude sprang sie auf. | Vor / Aus / Durch | She jumped up for joy. | Uncontrolled reaction → vor.
+g: Er half uns ___ Mitleid. | aus / vor / wegen dem | He helped us out of pity. | Deliberate motive → aus.
+g: ___ seiner Hilfe wurden wir fertig. | Dank / Trotz / Statt | Thanks to his help we finished. | Good cause → dank.
+g: Die Firma wurde 1920 ___ zwei Brüdern gegründet. | von / durch / mit | The company was founded by two brothers in 1920. | Who did it → von.
+g: Der Fehler wurde ___ einen Zufall entdeckt. | durch / von / bei | The mistake was discovered by chance. | Means or event → durch + accusative.
+g: Die gestern ___ Mitarbeiterin kommt aus Polen. (hired) | eingestellte / einstellende / eingestellt | The employee hired yesterday is from Poland. | Done to her → participle + e.
+k: You want to criticise your boss's plan in a meeting. | Der Ansatz gefällt mir. Ich sehe allerdings ein Risiko: … / Das ist Unsinn. / Machen Sie, was Sie wollen. | First what's good, then allerdings, then the point.
+h: Action or result?
+t: action (is being done) | Die Tür **wird** geöffnet.
+t: result (is done) | Die Tür **ist** geöffnet.
+t: action, past | Die Tür **wurde** geöffnet.
+t: result, past | Die Tür **war** geöffnet.
+h: Because, in one preposition
+t: aus + plan, motive | aus Liebe, aus Neugier, aus Versehen
+t: vor + body reacts | vor Kälte zittern, vor Wut schreien
+t: wegen, aufgrund | wegen des Streiks, aufgrund der Kosten
+t: dank + something good | dank deiner Hilfe
+t: durch + means | durch Zufall, durch harte Arbeit
+d: Das Gespräch im Aufzug | Mrs Adler, head of department, and Deniz, two weeks in the job, are stuck between two floors.
+> Frau Adler | Nicht schon wieder. Der wurde doch erst letzte Woche repariert! | Not again. It was only repaired last week!
+> Deniz | Auf dem Schild steht: „geprüft und gewartet“. Das beruhigt mich jetzt ungemein. | The sign says: "inspected and serviced". I find that incredibly reassuring right now.
+> Frau Adler | Sie sind der Neue aus dem Vertrieb, oder? Wie läuft die Einarbeitung? | You're the new one from sales, aren't you? How's the training going?
+> Deniz | Darf ich ehrlich sein? | May I be honest?
+> Frau Adler | Wir haben offensichtlich Zeit. | We obviously have time.
+> Deniz | Mein Computer ist seit dem ersten Tag gesperrt. Ich lerne den Betrieb kennen, indem ich Kaffee koche. | My computer has been locked since day one. I'm getting to know the business by making coffee.
+> Frau Adler | Zwei Wochen ohne Zugang? Das darf nicht wahr sein. Warum haben Sie sich nicht gemeldet? | Two weeks without access? That can't be true. Why didn't you say anything?
+> Deniz | Habe ich. Dreimal. Mir wurde gesagt, der Antrag sei „in Bearbeitung“. | I did. Three times. I was told the request was "being processed".
+> Frau Adler | Und bei wem liegt er? | And who has it?
+> Deniz | Bei Ihnen, Frau Adler. Seit dem Dritten. | You do, Mrs Adler. Since the third.
+> Frau Adler | Oh. Das ist mir jetzt äußerst unangenehm. | Oh. Now that is extremely embarrassing.
+> Deniz | Dafür ist mein Kaffee inzwischen ausgezeichnet. | On the bright side, my coffee is excellent by now.
+> Frau Adler | Sobald wir hier raus sind, unterschreibe ich. Und dann erzählen Sie mir, was Ihnen sonst noch aufgefallen ist. Frische Augen sehen mehr. | As soon as we're out of here I'll sign it. And then you'll tell me what else you've noticed. Fresh eyes see more.
+? What is Deniz's problem? | He has no access to his computer / He hates coffee / He is always late | "Mein Computer ist seit dem ersten Tag gesperrt."
+? Who is responsible for the delay? | Mrs Adler herself / The IT department / Deniz | "Bei Ihnen, Frau Adler."
+? What does Mrs Adler want from Deniz? | His observations about the company / An apology / More coffee | "was Ihnen sonst noch aufgefallen ist"
+r: Die Firma ohne Chefs | A report from a company with an unusual structure.
+> Wer bei der Softwarefirma Quersumme anruft und „den Chef“ verlangt, sorgt für Heiterkeit. Seit 2017 sind dort alle Führungspositionen abgeschafft. | Anyone who calls the software company Quersumme and asks for "the boss" causes amusement. Since 2017 all management positions there have been abolished.
+> Die 48 Beschäftigten entscheiden gemeinsam, wer eingestellt wird, welche Aufträge angenommen werden und wie viel jeder verdient. | The 48 employees decide together who is hired, which orders are accepted and how much everyone earns.
+> Die Gehälter sind im Intranet für alle einsehbar. „In den ersten Wochen herrschte eisiges Schweigen in der Küche“, erinnert sich Entwicklerin Frauke Lenz. | Salaries are visible to everyone on the intranet. "In the first weeks there was icy silence in the kitchen," recalls developer Frauke Lenz.
+> Dank klarer Regeln funktioniere das System inzwischen, sagt sie: Wer eine Entscheidung treffen will, muss vorher alle fragen, die davon betroffen sind. | Thanks to clear rules the system now works, she says: anyone who wants to make a decision must first ask everyone affected by it.
+> Nicht jeder kommt damit zurecht. Etwa ein Drittel der Belegschaft kündigte im ersten Jahr, manche aus Überforderung, andere vor lauter Besprechungen. | Not everyone can cope. About a third of the staff resigned in the first year, some because they were overwhelmed, others because of all the meetings.
+> Der Umsatz allerdings ist seither um vierzig Prozent gestiegen, und krank meldet sich kaum noch jemand. | Turnover, however, has risen by forty percent since then, and hardly anyone calls in sick any more.
+> Ob das Modell auch mit tausend Leuten funktionieren würde? „Keine Ahnung“, sagt Lenz. „Darüber müssten wir erst abstimmen.“ | Would the model work with a thousand people too? "No idea," says Lenz. "We'd have to vote on that first."
+? What is public inside the company? | Everyone's salary / Everyone's sick days / Customers' names | "Die Gehälter sind im Intranet für alle einsehbar."
+? What must you do before a decision? | Ask those affected / Ask the boss / Write a report | "vorher alle fragen, die davon betroffen sind"
+? What happened in the first year? | A third of the staff left / Turnover fell / Everyone was ill | "Etwa ein Drittel der Belegschaft kündigte"
+a: Was macht für dich ein gutes Betriebsklima aus? | What makes a good working atmosphere for you? | dass / wenn / ein / vertrauen | Dass man Fehler zugeben darf, ohne Angst haben zu müssen. | That you can admit mistakes without having to be afraid.
+a: Würdest du in einer Firma ohne Chefs arbeiten wollen? | Would you want to work in a company without bosses? | ja / nein / ich würde / einerseits / vielleicht | Einerseits reizt mich die Freiheit, andererseits hasse ich endlose Besprechungen. | On the one hand the freedom appeals to me, on the other I hate endless meetings.
+a: Sollten Gehälter öffentlich sein? | Should salaries be public? | ja / nein / meiner / dadurch / ich | Ja, dadurch würden Ungerechtigkeiten schneller sichtbar. | Yes, that would make injustices visible faster.
+a: Wie gehst du damit um, wenn du überfordert bist? | How do you deal with being overwhelmed? | ich / indem | Indem ich Prioritäten setze und rechtzeitig um Hilfe bitte. | By setting priorities and asking for help in time.
+a: Hätten Sie kurz Zeit? Es geht um Ihren Bericht. | Would you have a moment? It's about your report. | natürlich / gern / leider / selbstverständlich / ja / worum / stimmt | Selbstverständlich. Stimmt etwas nicht damit? | Of course. Is something wrong with it?
+a: Was hast du schon einmal aus reiner Neugier gemacht? | What have you done out of pure curiosity? | aus / ich habe / ich bin | Aus Neugier habe ich eine Woche lang ohne Handy gelebt. | Out of curiosity I lived without a phone for a week.
+f: You have an appointment with your boss: you want more money or other working hours. Prepare and hold the talk, including the reply. | open politely: Hätten Sie …? ; what you have achieved, with numbers ; your request, clearly ; your boss hesitates: you give a reason (aufgrund, dank) ; offer a compromise ; fix the next step | Danke, dass Sie sich Zeit nehmen. Ich bin jetzt seit zwei Jahren im Team, und dank der neuen Abläufe, die ich eingeführt habe, sparen wir rund zehn Stunden pro Woche. Ich würde mein Gehalt gern an diese Verantwortung anpassen und stelle mir acht Prozent mehr vor. – Das Budget ist knapp. – Das verstehe ich. Aufgrund der guten Zahlen halte ich es trotzdem für angemessen. Denkbar wäre auch ein Tag Homeoffice und die Erhöhung ab Juli. – Darüber lässt sich reden. – Wunderbar. Darf ich Ihnen das bis morgen schriftlich schicken? | Thank you for taking the time. I've been in the team for two years now, and thanks to the new workflows I introduced we save around ten hours a week. I'd like to adjust my salary to this responsibility and have eight percent more in mind. – The budget is tight. – I understand. Given the good figures I still consider it appropriate. One day working from home and the raise from July would also be conceivable. – We can talk about that. – Wonderful. May I send you that in writing by tomorrow?
+
+== B2.1
+vt: diskutieren4 | 1-52
+v: glaubwürdig ; Meldung ; abonnieren ; Zensur
+v+: die Falschmeldung | false report, hoax
+v+: die Quelle | source
+v+: die Schlagzeile | headline
+v+: der Nutzer | user
+v+: die Reichweite | reach
+v+: seriös | reputable
+v+: die Öffentlichkeit | the public
+v+: die Meinungsfreiheit | freedom of opinion
+s: Hätte ich die Quelle geprüft, wäre mir das nicht passiert. | Had I checked the source, that wouldn't have happened to me. | If I had checked the source, this wouldn't have happened to me.
+s: Dem Bericht zufolge wurde niemand verletzt. | According to the report nobody was injured.
+s: Bei genauerem Hinsehen erweist sich die Meldung als falsch. | On closer inspection the report turns out to be false. | On closer inspection the news proves to be false.
+s: Es ist umstritten, ob soziale Medien süchtig machen. | It's disputed whether social media are addictive. | It is controversial whether social media is addictive.
+s: Die Verbreitung von Falschmeldungen nimmt zu. | The spread of false reports is increasing. | The spread of fake news is increasing.
+s: Inwiefern betrifft uns das persönlich? | To what extent does that affect us personally? | In what way does this affect us personally?
+s: Dieser Behauptung möchte ich entschieden widersprechen. | I'd like to firmly contradict this claim. | I would strongly like to contradict this claim.
+s: Nach Angaben der Polizei gab es keine Zeugen. | According to the police there were no witnesses.
+s: Nicht jede Schlagzeile hält, was sie verspricht. | Not every headline delivers what it promises. | Not every headline keeps its promise.
+s: Sollten Sie Zweifel haben, fragen Sie nach. | Should you have doubts, ask. | If you have any doubts, ask.
+g: ___ es stimmen, wäre das ein Skandal. | Sollte / Wenn / Ob | Should it be true, that would be a scandal. | No wenn: the verb takes its place.
+g: ___ ich das gewusst, hätte ich geschwiegen. | Hätte / Wenn / Wäre | Had I known that, I would have kept quiet. | wenn disappears, hätte goes first.
+g: Der Zeitung ___ steigt die Zahl der Abonnenten. | zufolge / laut / gemäßigt | According to the newspaper the number of subscribers is rising. | zufolge stands behind its noun, laut in front.
+g: ___ der Veröffentlichung gab es heftige Kritik. | Nach / Nachdem / Danach | After publication there was fierce criticism. | + noun → nach.
+g: Unsere Autorin war vor Ort. Ihr ___ liegt uns vor. (berichten) | Bericht / Berichtung / Berichten | Our author was there. We have her report. | berichten → der Bericht.
+g: Ich gehe davon ___, dass die Zahlen stimmen. | aus / ab / an | I assume the figures are correct. | davon ausgehen, dass.
+g: Es lässt sich nicht leugnen, ___ Medien Macht haben. | dass / ob / was | It can't be denied that the media have power. | leugnen, dass.
+g: Der Artikel, ___ ich mich beziehe, ist von 2019. | auf den / auf dem / den | The article I'm referring to is from 2019. | sich beziehen auf + accusative.
+k: In a discussion someone claims something without proof. | Worauf stützen Sie diese Behauptung? / Sie lügen doch! / Das weiß doch jeder. | Asking for the source is the strongest and calmest counter.
+h: If, without wenn
+t: **Wenn** es **regnet**, bleiben wir hier. | **Regnet** es, bleiben wir hier.
+t: **Wenn** ich Zeit **hätte**, käme ich. | **Hätte** ich Zeit, käme ich.
+t: **Wenn** Sie Fragen haben **sollten**, … | **Sollten** Sie Fragen haben, …
+h: Name your source
+t: laut + dative, in front | laut einer Studie
+t: zufolge + dative, behind | einer Studie zufolge
+t: nach Angaben + genitive | nach Angaben der Polizei
+t: wie … berichtet | Wie die Zeitung berichtet, …
+h: From sentence to noun
+t: weil die Preise steigen | wegen der steigenden Preise
+t: nachdem er angekommen war | nach seiner Ankunft
+t: obwohl es regnet | trotz des Regens
+t: wenn man liest | beim Lesen
+d: Der Faktencheck | Redaktion, half past five. Trainee Ruslan has a great story.
+> Ruslan | Chefin, das müssen wir sofort bringen! Der Bürgermeister hat seinen Dienstwagen gegen ein Pferd getauscht! | Boss, we have to run this right away! The mayor has swapped his company car for a horse!
+> Frau Evers | Aha. Und woher haben Sie das? | I see. And where did you get that?
+> Ruslan | Es gibt ein Foto. Zwölftausendmal geteilt! | There's a photo. Shared twelve thousand times!
+> Frau Evers | Zwölftausend Menschen können sich irren. Wer hat es aufgenommen, und wann? | Twelve thousand people can be wrong. Who took it, and when?
+> Ruslan | Das … steht da nicht. | That … it doesn't say.
+> Frau Evers | Dann suchen Sie das Bild einmal rückwärts im Netz. | Then run a reverse search for the picture online.
+> Ruslan | Moment … Oh. Es stammt von 2014. Vom Karneval. | One moment … Oh. It's from 2014. From carnival.
+> Frau Evers | Hätten wir das gedruckt, wären wir morgen das Gespött der Stadt. | Had we printed that, we'd be the laughing stock of the town tomorrow.
+> Ruslan | Es tut mir leid. Es klang einfach zu gut. | I'm sorry. It just sounded too good.
+> Frau Evers | Merken Sie sich das: Klingt etwas zu gut, um wahr zu sein, rufen wir erst an. | Remember this: if something sounds too good to be true, we call first.
+> Ruslan | Ich habe übrigens gerade sein Büro am Apparat. | By the way, I have his office on the line right now.
+> Frau Evers | Und? | And?
+> Ruslan | Er wurde heute Morgen tatsächlich auf einem Pferd gesehen. Sein Auto ist kaputt. | He really was seen on a horse this morning. His car has broken down.
+> Frau Evers | Worauf warten Sie noch? Nehmen Sie den Fotografen mit! | What are you waiting for? Take the photographer with you!
+? What was wrong with the photo? | It was years old / It showed someone else / It was a drawing | "Es stammt von 2014."
+? What is Mrs Evers's rule? | If it sounds too good, call first / Print fast / Trust big numbers | "rufen wir erst an"
+? What is the twist? | The mayor really did ride a horse / The mayor resigned / The photo was Ruslan's | "tatsächlich auf einem Pferd gesehen"
+r: Eine Woche ohne Nachrichten | A self-experiment by a man who used to check the news eighty times a day.
+> Montag: Meine Hand greift alle zehn Minuten nach dem Telefon. Lediglich das Wetter ist erlaubt. Es regnet. Habe ich etwas verpasst? | Monday: my hand reaches for the phone every ten minutes. Only the weather is allowed. It's raining. Have I missed something?
+> Dienstag: In der Kantine reden alle über „die Sache in Brüssel“. Ich nicke bedeutungsvoll. Letztendlich merkt niemand, dass ich ahnungslos bin. | Tuesday: in the canteen everyone's talking about "the thing in Brussels". I nod meaningfully. In the end nobody notices that I have no idea.
+> Donnerstag: Ich habe beim Frühstück mit meiner Tochter gesprochen, und zwar vierzig Minuten lang. Sie will Imkerin werden. Seit wann? „Seit zwei Jahren, Papa.“ | Thursday: I talked to my daughter at breakfast, for forty minutes. She wants to be a beekeeper. Since when? "For two years, Dad."
+> Samstag: Zum ersten Mal seit Langem lese ich eine Wochenzeitung, und zwar von vorne bis hinten. Zusammenhänge statt Alarm. | Saturday: for the first time in ages I read a weekly paper, from front to back. Connections instead of alarm.
+> Sonntag: Wäre etwas wirklich Wichtiges geschehen, hätte es mir jemand gesagt. | Sunday: had anything really important happened, somebody would have told me.
+> Fazit: Informiert zu sein ist eine Pflicht. Aber ständig aufgeregt zu sein ist etwas völlig anderes. | Conclusion: being informed is a duty. But being constantly agitated is something completely different.
+> Seit Montag lese ich wieder Nachrichten, einmal am Tag, um sechs. Das Bienenhaus steht übrigens schon im Garten. | Since Monday I've been reading the news again, once a day, at six. The beehive is already in the garden, by the way.
+? What does he discover on Thursday? | That his daughter wants to be a beekeeper / That it's raining / That nobody talks to him | "Sie will Imkerin werden."
+? Why does he like the weekly paper? | It explains connections / It's cheap / It's short | "Zusammenhänge statt Alarm."
+? What has changed since then? | He reads the news once a day / He never reads news / He writes for a paper | "einmal am Tag, um sechs"
+a: Woher beziehst du deine Nachrichten? | Where do you get your news from? | aus / ich lese / ich höre / über / von | Hauptsächlich aus zwei Zeitungen, die ich abonniert habe. | Mainly from two newspapers I subscribe to.
+a: Woran erkennst du eine seriöse Quelle? | How do you recognise a reputable source? | daran / dass / an | Daran, dass sie ihre Belege nennt und Fehler korrigiert. | By the fact that it names its evidence and corrects mistakes.
+a: Bist du schon einmal auf eine Falschmeldung hereingefallen? | Have you ever fallen for a false report? | ja / nein / einmal / zum glück / ich habe / ich bin | Ja, ich habe ein Foto weitergeleitet, das drei Jahre alt war. | Yes, I forwarded a photo that was three years old.
+a: Sollten soziale Medien für Kinder verboten werden? | Should social media be banned for children? | ja / nein / einerseits / meiner / ein verbot / zwar | Ein Verbot halte ich für kaum umsetzbar. Sinnvoller wäre Medienkunde in der Schule. | I consider a ban hardly feasible. Media education at school would be more sensible.
+a: Was wäre, wenn das Internet einen Monat lang ausfiele? | What if the internet went down for a month? | dann / es / ich / wir / wäre / würde | Zuerst gäbe es Panik, und dann würden wir wieder an Türen klingeln. | First there'd be panic, and then we'd ring doorbells again.
+a: Die Medien übertreiben doch immer! | The media always exaggerate! | das / nicht / ich / worauf / verallgemeinerung / teilweise | Das ist eine Verallgemeinerung. Es gibt durchaus sorgfältig arbeitende Redaktionen. | That's a generalisation. There certainly are editorial teams that work carefully.
+f: Give a short comment for the radio: does constant news make us wiser or just more nervous? | hook: an everyday scene ; the question ; an argument with a source: laut …, … zufolge ; the counterargument: Zwar … / Es lässt sich nicht leugnen, dass … ; a sentence without wenn: Hätte … / Sollte … ; your conclusion | Guten Morgen! Haben Sie heute schon aufs Handy geschaut? Einer Umfrage zufolge tun das die meisten, noch bevor sie aufstehen. Macht uns das klüger? Es lässt sich nicht leugnen, dass eine Demokratie informierte Bürger braucht. Doch wer alle fünf Minuten eine Meldung liest, weiß am Abend viel und versteht wenig. Hätte ich gestern nur einmal Nachrichten gelesen, wäre mir nichts Wesentliches entgangen. Mein Vorschlag: einmal am Tag, dafür gründlich. Sollte die Welt untergehen, erfahren Sie es ohnehin von Ihrem Nachbarn. | Good morning! Have you looked at your phone yet today? According to a survey most people do so before they even get up. Does that make us wiser? It can't be denied that a democracy needs informed citizens. But anyone who reads a news item every five minutes knows a lot in the evening and understands little. Had I read the news only once yesterday, I would have missed nothing essential. My suggestion: once a day, but thoroughly. Should the world end, you'll hear about it from your neighbour anyway.
+
+== B2.11
+new: Nach der Schule | When exactly? Time connectors | 🎒 | What comes after school | tell the story of a big decision in the right order | a friend who wants to travel for a year before studying
+card: sobald, solange, sooft, seitdem, bis, ehe
+e: Ich möchte mir erst einmal eine Auszeit nehmen. | Ich will erst mal raus und was sehen. | eine Auszeit nehmen = take time out. Friends just say: Ich bin dann mal weg.
+e: Normalerweise beginnt das Studium im Herbst. | Normalerweise geht's im Herbst los. | es geht los = it starts. Useful a hundred times a day.
+role: Schulfreundin vor dem Abflug | She leaves for Chile next week. You are not sure what to do | Compare your plans and give each other advice
+trick: solange lasts, sobald snaps. solange = as long as it goes on. sobald = the very moment it happens.
+vt: substantive4 | 1-36
+v+: das Abitur | school-leaving exam for university
+v+: das Auslandsjahr | year abroad
+v+: der Freiwilligendienst | voluntary service
+v+: die Auszeit | time out
+v+: das Stipendium | scholarship
+v+: sich bewähren | to prove oneself
+v+: aufbrechen | to set off
+v+: die Unabhängigkeit | independence
+v+: das Heimweh | homesickness
+v+: das Fernweh | longing to travel
+v+: möglicherweise | possibly
+v+: ehe | before (formal)
+s: Sobald ich das Abitur habe, breche ich auf. | As soon as I have my Abitur I'll set off. | As soon as I have my school leaving exam, I'm setting off.
+s: Solange du hier wohnst, hilfst du im Haushalt. | As long as you live here you'll help around the house. | As long as you live here, you help with the housework.
+s: Seitdem ich allein lebe, koche ich jeden Tag. | Since I've been living alone I cook every day. | Ever since I've lived alone I've cooked every day.
+s: Sooft ich an Peru denke, bekomme ich Fernweh. | Whenever I think of Peru I long to travel. | Every time I think of Peru I get the travel bug.
+s: Ehe du dich entscheidest, sprich mit jemandem, der es gemacht hat. | Before you decide, talk to someone who has done it.
+s: Bis der Bescheid kam, vergingen sechs Wochen. | It took six weeks until the notification came. | Six weeks passed until the decision came.
+s: Nachdem sie zurückgekehrt war, sah sie ihre Heimat mit anderen Augen. | After she had returned she saw her home country with different eyes.
+s: Normalerweise hätte ich sofort zugesagt. | Normally I would have accepted immediately. | Normally I would have said yes at once.
+s: Glücklicherweise bekam ich ein Stipendium. | Fortunately I got a scholarship. | Luckily I received a scholarship.
+s: Während meines Freiwilligendienstes habe ich viel über mich gelernt. | During my voluntary service I learned a lot about myself.
+s: Meine Eltern waren anfangs dagegen. | My parents were against it at first. | At first my parents were against it.
+s: Man bereut meistens das, was man nicht getan hat. | You mostly regret what you didn't do. | People usually regret the things they didn't do.
+s: Im Nachhinein war es die beste Entscheidung. | In hindsight it was the best decision. | In retrospect it was the best decision.
+s: Er zögerte so lange, bis die Frist abgelaufen war. | He hesitated until the deadline had passed. | He hesitated so long that the deadline expired.
+s: Mit achtzehn weiß kaum jemand, was er werden will. | At eighteen hardly anyone knows what they want to be. | At eighteen hardly anybody knows what he wants to become.
+s: Das Jahr im Ausland hat mich selbstständig gemacht. | The year abroad made me independent.
+g: ___ es klingelt, rennen alle raus. | Sobald / Solange / Bis | As soon as the bell rings, everyone runs out. | The very moment → sobald.
+g: ___ ich lerne, bleibt das Handy aus. | Solange / Sobald / Ehe | As long as I'm studying the phone stays off. | The whole time → solange.
+g: ___ ich in Chile war, liebe ich die Berge. | Seitdem / Solange / Bevor | Ever since I was in Chile I've loved mountains. | From then until now → seitdem.
+g: ___ ich sie treffe, lacht sie. | Sooft / Bis / Ehe | Every time I meet her she's laughing. | every time → sooft.
+g: Warte, ___ du die Antwort hast. | bis / sobald / solange | Wait until you have the answer. | up to that point → bis.
+g: ___ man kündigt, sollte man rechnen. | Ehe / Sooft / Bis | Before you quit you should do the sums. | ehe = bevor.
+g: Nachdem er die Prüfung bestanden ___, feierte er. | hatte / hat / war | After he had passed the exam he celebrated. | One step back: hatte + participle.
+g: ___ der Reise schrieb sie Tagebuch. | Während / Solange / Sobald | During the journey she kept a diary. | + noun → während.
+g: Sie hat die Stelle ___ bekommen. (luckily) | glücklicherweise / glücklich / glücksweise | She luckily got the job. | Comment on the whole sentence: -erweise.
+g: Er kommt ___ später. (possibly) | möglicherweise / möglich / mögliche | He'll possibly come later. | möglich + erweise.
+g: Seit ___ Abitur habe ich ihn nicht gesehen. | dem / das / des | I haven't seen him since the exams. | seit + dative.
+g: ___ ich klein war, wollte ich Pilotin werden. | Als / Wenn / Sobald | When I was little I wanted to be a pilot. | One period in the past → als.
+k: Your parents want you to study law. You want to travel first. What works best? | Ich verstehe eure Sorge. Lasst mich erklären, was ich vorhabe. / Ihr versteht gar nichts! / Okay, dann studiere ich eben. | Show you heard them first. Then the plan, with a date.
+h: Six small clocks
+t: sobald | the moment it happens | Sobald ich da bin, rufe ich an.
+t: solange | the whole time | Solange es regnet, bleiben wir.
+t: sooft | every time | Sooft ich kann, besuche ich sie.
+t: seit, seitdem | from then till now | Seitdem ich hier bin, …
+t: bis | up to that point | Warte, bis ich komme.
+t: bevor, ehe | earlier than | Ehe du gehst, …
+h: Comment on the whole sentence: -erweise
+t: glücklich | glücklicherweise | fortunately
+t: normal | normalerweise | normally
+t: möglich | möglicherweise | possibly
+t: dumm | dummerweise | stupidly
+t: überraschend | überraschenderweise | surprisingly
+gs: The moment or the whole time? | *sobald* is the moment something happens. *solange* is the whole time it goes on. Both send the verb to the end.
+gx: **Sobald** der Film **anfängt**, bin ich still. | As soon as the film starts, I'll be quiet.
+gx: **Solange** der Film **läuft**, bin ich still. | As long as the film is on, I'm quiet.
+gq: ___ du Fieber hast, bleibst du im Bett. | Solange / Sobald / Ehe | The whole time: *solange*.
+gs: Every time and ever since | *sooft* means every time. *seitdem* means ever since. With *seitdem* and something that still goes on, German uses the present.
+gx: **Sooft** ich das Lied höre, weine ich. | Every time I hear the song, I cry.
+gx: **Seitdem** ich hier **wohne**, bin ich glücklich. | Ever since I've lived here, I've been happy.
+gq: I've been studying here since I passed the exam. Which word? | Seitdem / Sooft / Bis | From then until now: *seitdem*.
+gs: One word for the whole sentence | Take an adjective, add *erweise*, and you comment on the whole sentence: happily, normally, possibly.
+gx: **Glücklicherweise** war niemand da. | Fortunately nobody was there.
+gx: **Dummerweise** habe ich es vergessen. | Stupidly, I forgot it.
+gq: Ich stehe ___ um sieben auf. (normally) | normalerweise / normal / normales | It comments on the sentence: *normalerweise*.
+gr: **sobald** = the moment, **solange** = the whole time, **sooft** = every time
+gr: adjective + **erweise** comments on the **whole sentence**
+d: Erst mal weg | Two friends sit on the school roof on the last day.
+> Thea | So, das war's. Dreizehn Jahre. Und jetzt? | So, that's it. Thirteen years. And now?
+> Milan | Sobald ich das Zeugnis habe, fahre ich los. Ein Jahr Bolivien, in einer Werkstatt für Solaranlagen. | As soon as I have my certificate I'm off. A year in Bolivia, in a workshop for solar systems.
+> Thea | Du hast es gut. Ich sitze zwischen drei Zusagen und kann mich nicht entscheiden. | You've got it good. I'm stuck between three acceptances and can't decide.
+> Milan | Drei Zusagen sind doch kein Problem, das ist Luxus! | Three acceptances aren't a problem, they're a luxury!
+> Thea | Medizin, weil meine Mutter Ärztin ist. Jura, weil mein Opa es wollte. Und Geigenbau, weil … na ja. | Medicine because my mother's a doctor. Law because my grandpa wanted it. And violin making because … well.
+> Milan | Sooft du „Geigenbau“ sagst, lächelst du. | Every time you say "violin making", you smile.
+> Thea | Davon kann man doch nicht leben. | But you can't live on that.
+> Milan | Hast du jemanden gefragt, der davon lebt? | Have you asked anyone who does?
+> Thea | Nein. Dummerweise nicht. | No. Stupidly, I haven't.
+> Milan | Ehe du für sechs Jahre ins Krankenhaus gehst, geh doch für sechs Tage in eine Werkstatt. | Before you go into a hospital for six years, go into a workshop for six days.
+> Thea | Und wenn meine Mutter ausflippt? | And if my mother freaks out?
+> Milan | Das tut sie, solange sie glaubt, dass du keinen Plan hast. Also mach einen. | She will as long as she thinks you have no plan. So make one.
+> Thea | Seit wann bist du eigentlich so vernünftig? | Since when have you been so sensible?
+> Milan | Seitdem ich weiß, dass ich nächste Woche zum ersten Mal selbst Wäsche waschen muss. | Ever since I realised that next week I'll have to do my own laundry for the first time.
+? What does Thea really want to do? | Build violins / Study medicine / Go to Bolivia | "Sooft du „Geigenbau“ sagst, lächelst du."
+? What does Milan suggest? | Trying it for six days / Studying law / Asking her mother | "geh doch für sechs Tage in eine Werkstatt"
+? What will Milan do in Bolivia? | Work on solar systems / Teach German / Make violins | "in einer Werkstatt für Solaranlagen"
+r: Umweg mit Aussicht | Three people tell how their path after school really went.
+> Nach dem Abitur habe ich Betriebswirtschaft studiert, weil mir nichts Besseres einfiel. Im fünften Semester bekam ich während einer Vorlesung Herzrasen und ging einfach hinaus. | After my Abitur I studied business because I couldn't think of anything better. In my fifth semester my heart started racing during a lecture and I simply walked out.
+> Heute bin ich Lokführer. Solange der Zug fährt, bin ich der ruhigste Mensch der Welt. Vincent, 33 | Today I'm a train driver. As long as the train is moving I'm the calmest person in the world. Vincent, 33
+> Ich wollte nur drei Monate als Freiwillige auf einer Hallig Vögel zählen. Das war vor elf Jahren. Sobald der letzte Tourist abends das Schiff nimmt, gehört die Insel mir. Wiebke, 30 | I only wanted to count birds as a volunteer on a tiny island for three months. That was eleven years ago. As soon as the last tourist takes the boat in the evening, the island is mine. Wiebke, 30
+> Meine Eltern haben ihr Geschäft verkauft, damit ich studieren konnte. Seitdem ich selbst Kinder habe, verstehe ich erst, was das bedeutete. | My parents sold their shop so that I could study. Only since I've had children myself do I understand what that meant.
+> Das Studium brach ich trotzdem ab. Drei Jahre lang traute ich mich nicht, es ihnen zu sagen. Farid, 47 | I dropped out anyway. For three years I didn't dare tell them. Farid, 47
+> Als ich es endlich tat, sagte mein Vater nur: „Wir haben es am ersten Tag gewusst. Wann eröffnest du endlich dein Restaurant?“ | When I finally did, my father only said: "We knew it on the first day. When are you finally going to open your restaurant?"
+> Die Redaktion dankt allen, die uns geschrieben haben. Möglicherweise ist der gerade Weg ja der seltenste. | The editors thank everyone who wrote to us. Possibly the straight path is the rarest one.
+? Why did Vincent leave university? | He had a panic reaction in a lecture / He failed an exam / He had no money | "bekam ich während einer Vorlesung Herzrasen"
+? How long did Wiebke plan to stay? | Three months / Eleven years / One evening | "Ich wollte nur drei Monate …"
+? How did Farid's father react? | He had known all along / He was furious / He sold the shop | "Wir haben es am ersten Tag gewusst."
+a: Was wolltest du werden, als du klein warst? | What did you want to be when you were little? | als / ich wollte / werden | Als ich klein war, wollte ich Astronaut werden, dann Bäcker. | When I was little I wanted to be an astronaut, then a baker.
+a: Was hast du direkt nach der Schule gemacht? | What did you do right after school? | nach / ich habe / ich bin / zuerst / nachdem | Nachdem ich die Schule abgeschlossen hatte, habe ich in einem Hotel gearbeitet. | After I had finished school I worked in a hotel.
+a: Was hältst du von einem Auslandsjahr? | What do you think of a year abroad? | ich / viel / wenig / solange / ein / sinnvoll | Viel, solange man sich wirklich auf das Land einlässt. | A lot, as long as you really engage with the country.
+a: Was machst du, sobald du B2 bestanden hast? | What will you do as soon as you've passed B2? | sobald / ich / dann | Sobald ich B2 bestanden habe, bewerbe ich mich an einer deutschen Universität. | As soon as I've passed B2 I'll apply to a German university.
+a: Welche Entscheidung würdest du im Nachhinein anders treffen? | Which decision would you make differently in hindsight? | ich würde / ich hätte / keine / im nachhinein | Im Nachhinein hätte ich früher angefangen, Deutsch zu lernen. | In hindsight I would have started learning German earlier.
+a: Meine Tochter will nach dem Abitur nur reisen. Was raten Sie mir? | My daughter only wants to travel after school. What do you advise? | ich / lassen sie / sie / solange / ehe / vielleicht | Lassen Sie sie ruhig gehen, solange sie einen groben Plan hat. | Just let her go, as long as she has a rough plan.
+f: Tell the story of a turning point in your life, in order and with precise time words. | the situation before: Solange … ; the moment it changed: Sobald / Als … ; doubts and other people's opinions ; the decision: Ehe … ; a comment: glücklicherweise, dummerweise ; what has been different ever since: Seitdem … | Solange ich zu Hause wohnte, entschied mein Vater alles. Als ich neunzehn war, sah ich an der Universität einen Aushang: ein Stipendium für einen Sommerkurs in Leipzig. Dummerweise war die Frist schon fast abgelaufen. Ehe ich lange nachdenken konnte, hatte ich die Bewerbung abgeschickt. Meine Familie war anfangs dagegen. Glücklicherweise überzeugte meine Großmutter sie alle mit einem Satz: „Lasst ihn gehen, sonst geht er später und kommt nicht zurück.“ Seitdem ich dort war, weiß ich, was ich will. | As long as I lived at home, my father decided everything. When I was nineteen I saw a notice at the university: a scholarship for a summer course in Leipzig. Stupidly the deadline had almost passed. Before I could think for long I had sent the application. My family was against it at first. Fortunately my grandmother convinced them all with one sentence: "Let him go, or he'll go later and not come back." Ever since I was there I've known what I want.
+
+== B2.3
+vt: gefuehl4 | 1-52
+v+: die Körpersprache | body language
+v+: das Körperbewusstsein | body awareness
+v+: die Haltung | posture; attitude
+v+: das Schönheitsideal | ideal of beauty
+v+: die Verspannung | muscle tension
+v+: atmen | to breathe
+v+: die Selbstzweifel | self-doubt
+s: Sie wird den Zug wohl verpasst haben. | She has probably missed the train. | She'll probably have missed the train.
+s: Ich lasse mir von niemandem vorschreiben, wie ich auszusehen habe. | I don't let anyone dictate how I should look. | I won't let anybody tell me how I have to look.
+s: Seine verschränkten Arme verrieten Unbehagen. | His crossed arms betrayed unease. | His crossed arms revealed discomfort.
+s: Lass den Kopf nicht hängen! | Don't be discouraged! | Keep your chin up! | Don't hang your head!
+s: Er dürfte um die vierzig sein. | He's probably about forty. | He is probably around forty.
+s: Ich habe mir die Haare schneiden lassen. | I had my hair cut. | I've had my hair cut.
+s: Ihr Lächeln kam mir aufgesetzt vor. | Her smile seemed fake to me. | Her smile struck me as forced.
+s: Man sieht ihm seine Gefühle sofort an. | You can see his feelings immediately. | You can immediately tell what he's feeling.
+s: Atmen Sie tief ein und langsam wieder aus. | Breathe in deeply and slowly out again. | Breathe in deeply and breathe out slowly.
+s: Das kann unmöglich stimmen. | That can't possibly be right. | That cannot possibly be true.
+g: Er ___ schon gegangen sein. (probably) | wird / hat / lässt | He's probably already gone. | werden + perfect infinitive = a guess about the past.
+g: Sie wird es ___ haben. | vergessen / vergaß / zu vergessen | She'll have forgotten it. | Participle + haben.
+g: Ich habe mein Rad reparieren ___. | lassen / gelassen / gelasst | I had my bike repaired. | Two verbs: lassen keeps its basic form.
+g: ___ mich bitte ausreden! | Lass / Lasse es / Gelassen | Let me finish, please! | du lässt → Lass!
+g: Das lässt sich nicht ___. | ändern / geändert / zu ändern | That can't be changed. | sich lassen + basic form = can be done.
+g: Er ___ angeblich drei Häuser besitzen. (people say) | soll / will / dürfte nicht | He's said to own three houses. | Rumour → soll.
+g: Man sollte auf seine ___ achten. (ernähren) | Ernährung / Ernähren / Ernährheit | You should pay attention to your diet. | -ung nouns from verbs.
+g: Sie zitterte ___ Angst. | vor / aus / mit der | She was trembling with fear. | Body reaction → vor.
+k: A friend looks awful today. What do you say? | Du wirkst ein bisschen müde. Ist alles in Ordnung? / Wie siehst du denn aus! / Du solltest dich schminken. | wirken is gentler than aussehen.
+h: How sure are you? About the past
+t: 99 % | Sie **muss** es vergessen **haben**.
+t: 75 % | Sie **wird** es (wohl) vergessen **haben**.
+t: 70 % | Sie **dürfte** es vergessen **haben**.
+t: 50 % | Sie **könnte** es vergessen **haben**.
+t: 0 % | Sie **kann** es **nicht** vergessen **haben**.
+h: The four faces of lassen
+t: allow | Ich **lasse** ihn gehen.
+t: have it done | Ich **lasse** mir die Haare **schneiden**.
+t: can be done | Das **lässt sich** erklären.
+t: leave | Ich **lasse** das Auto stehen.
+t: perfect | Ich **habe** ihn gehen **lassen**.
+d: Was der Körper verrät | Nika has a first date behind her. Her flatmate Ole, a drama student, analyses it.
+> Ole | Und? Erzähl! Wie hat er gesessen? | So? Tell me! How was he sitting?
+> Nika | Wie er gesessen hat? Auf einem Stuhl, Ole. | How was he sitting? On a chair, Ole.
+> Ole | Nach vorn gebeugt oder zurückgelehnt? Das ist entscheidend! | Leaning forward or leaning back? That's crucial!
+> Nika | Eher zurückgelehnt. Mit verschränkten Armen. | Rather leaning back. With crossed arms.
+> Ole | Oh. Dann wird er sich wohl unwohl gefühlt haben. | Oh. Then he probably felt uncomfortable.
+> Nika | Oder ihm war kalt. Die hatten die Klimaanlage auf Arktis gestellt. | Or he was cold. They had the air conditioning set to Arctic.
+> Ole | Hm. Hat er auf die Uhr geschaut? | Hm. Did he look at his watch?
+> Nika | Dreimal. | Three times.
+> Ole | Das kann nichts Gutes bedeuten. Er muss sich gelangweilt haben. | That can't mean anything good. He must have been bored.
+> Nika | Er hat auf die Uhr geschaut, weil er seine Mutter vom Bahnhof abholen musste. Und trotzdem ist er eine Stunde länger geblieben. | He looked at his watch because he had to pick up his mother at the station. And still he stayed an hour longer.
+> Ole | Er hat seine Mutter warten lassen? Deinetwegen? | He kept his mother waiting? Because of you?
+> Nika | Und er hat gerade geschrieben. Sie lässt mich grüßen. | And he's just written. She sends me her regards.
+> Ole | Na gut. Möglicherweise lässt sich nicht alles an den Armen ablesen. | All right. Possibly not everything can be read from the arms.
+? Why did the man cross his arms, according to Nika? | He was cold / He was bored / He was angry | "Oder ihm war kalt."
+? Why did he look at his watch? | His mother was waiting at the station / He wanted to leave / It was broken | "weil er seine Mutter vom Bahnhof abholen musste"
+? What does Ole have to admit? | Body language doesn't explain everything / He is jealous / Nika is wrong | "lässt sich nicht alles an den Armen ablesen"
+r: Mein Körper und ich: ein Briefwechsel | From a magazine competition: "Write to your body."
+> Lieber Rücken, ich weiß, wir haben uns lange nicht gemeldet. Ehrlich gesagt bemerke ich dich nur, wenn du schmerzt. | Dear back, I know we haven't been in touch for a long time. Honestly, I only notice you when you hurt.
+> Zwanzig Jahre lang habe ich dich über Schreibtische gebeugt, in Flugzeugsitze gequetscht und dir abends ein zu weiches Sofa zugemutet. | For twenty years I've bent you over desks, squeezed you into plane seats and inflicted a too-soft sofa on you in the evening.
+> Du wirst dir in dieser Zeit einiges über mich gedacht haben. | You'll have thought a thing or two about me in that time.
+> Gestern habe ich mich massieren lassen. Die Dame fragte: „Was tragen Sie eigentlich alles mit sich herum?“ Mir kamen die Tränen, und ich wusste nicht, warum. | Yesterday I had a massage. The lady asked: "What are you actually carrying around with you?" Tears came to my eyes, and I didn't know why.
+> Liebe Besitzerin, antwortete der Rücken, schön, dass du fragst. Ich will keine Wellness. Ich will, dass du öfter aufstehst und seltener Ja sagst. | Dear owner, answered the back, nice of you to ask. I don't want wellness. I want you to stand up more often and say yes less often.
+> Und lass bitte die Bilder von diesen Leuten aus dem Internet weg. Die haben alle auch einen Rücken. Man sieht ihn nur nicht. | And please do away with the pictures of those people on the internet. They all have a back too. You just don't see it.
+> Mit freundlichem Knacken, dein Rücken. | With a friendly crack, your back.
+? When does the writer notice her back? | Only when it hurts / Every morning / While travelling | "ich bemerke dich nur, wenn du schmerzt"
+? What does the back want? | That she says yes less often / More massages / A softer sofa | "dass du öfter aufstehst und seltener Ja sagst"
+? What does it think of pictures online? | They hide the truth / They are motivating / They are beautiful | "Man sieht ihn nur nicht."
+a: Woran merkt man, dass du nervös bist? | How can people tell you're nervous? | daran / ich / an / dass | Daran, dass ich zu schnell rede und mit meinem Stift spiele. | By the fact that I talk too fast and play with my pen.
+a: Dein Freund geht seit Stunden nicht ans Telefon. Was vermutest du? | Your friend hasn't answered the phone for hours. What do you suspect? | er wird / er muss / er könnte / er dürfte / wahrscheinlich / vielleicht / vermutlich | Er wird sein Handy wohl im Büro vergessen haben. | He'll probably have left his phone at the office.
+a: Was lässt du lieber andere machen? | What do you prefer to have others do? | ich lasse / lassen | Ich lasse mein Auto reparieren, denn ich habe zwei linke Hände. | I have my car repaired because I'm all thumbs.
+a: Welchen Einfluss haben Schönheitsideale auf junge Leute? | What influence do beauty ideals have on young people? | sie / viele / einen / druck / jugendliche / junge | Sie setzen viele Jugendliche unter Druck und führen zu Selbstzweifeln. | They put many teenagers under pressure and lead to self-doubt.
+a: Was hilft dir, wenn du gereizt bist? | What helps you when you're irritable? | mir / ich / wenn / am besten | Mir hilft es, zehn Minuten allein spazieren zu gehen. | It helps me to go for a ten-minute walk alone.
+a: Welche Geste bedeutet in deinem Land etwas anderes als in Deutschland? | Which gesture means something different in your country than in Germany? | wenn / bei uns / die / das / man | Wenn man bei uns die Finger zusammenlegt und nach oben hält, heißt das „Warte kurz“. | When we put our fingertips together and hold them up, it means "wait a moment".
+f: Describe a picture or a scene with a stranger, and guess: what has happened to this person? | what you see: posture, hands, face ; what it could mean: Er dürfte … / Sie muss … haben ; a second theory: Er wird wohl … haben ; what speaks against it ; what you would say to the person ; the surprising truth | Auf einer Parkbank sitzt ein etwa fünfzigjähriger Mann im Anzug. Seine Schultern hängen, neben ihm steht ein Karton mit einer Zimmerpflanze. Er muss seine Stelle verloren haben. Oder er wird wohl den letzten Arbeitstag hinter sich gehabt haben, freiwillig. Dagegen spricht, dass er zum Himmel schaut und lächelt. Ich würde mich zu ihm setzen und fragen, wie die Pflanze heißt. Die Wahrheit? Er hat mir erzählt, dass er gerade im Lotto gewonnen hat. Die Pflanze war das Einzige, was er mitnehmen wollte. | On a park bench sits a man of about fifty in a suit. His shoulders are drooping, next to him is a box with a pot plant. He must have lost his job. Or he'll probably have had his last day at work, voluntarily. What speaks against the first theory is that he's looking at the sky and smiling. I'd sit down with him and ask what the plant is called. The truth? He told me that he'd just won the lottery. The plant was the only thing he wanted to take with him.
+
+== B2.8
+vt: umwelt4 | 1-50
+v+: die Großstadt | big city
+v+: die Lebensqualität | quality of life
+v+: die Grünfläche | green space
+v+: der Stadtplaner | city planner
+v+: die Sehenswürdigkeit | sight, attraction
+v+: das Viertel | neighbourhood
+v+: die Lärmbelästigung | noise pollution
+v+: begrünen | to plant with greenery
+v+: lebenswert | worth living in
+s: Wäre die Stadt grüner, würden mehr Familien bleiben. | If the city were greener, more families would stay. | Were the city greener, more families would stay.
+s: Die Stadt ist reich an Geschichte und arm an Parkplätzen. | The city is rich in history and poor in parking spaces.
+s: Hätte man rechtzeitig eingegriffen, stünde das Theater noch. | If someone had intervened in time, the theatre would still be standing. | Had they intervened in time, the theatre would still be standing.
+s: Ich bin von der Aussicht begeistert. | I'm thrilled by the view. | I'm delighted with the view.
+s: Viele sind auf ihr Auto angewiesen. | Many depend on their car. | Many people are dependent on their car.
+s: Sofern alle zustimmen, beginnen die Arbeiten im Mai. | Provided everyone agrees, work will begin in May. | As long as everyone agrees, work begins in May.
+s: Diese Stadt muss man erlebt haben. | You have to have experienced this city. | This is a city you must have experienced.
+s: Beinahe wäre ich in den falschen Zug gestiegen. | I almost got on the wrong train. | I nearly got on the wrong train.
+s: An Regentagen zeigt die Stadt ihr wahres Gesicht. | On rainy days the city shows its true face.
+s: Es ist höchste Zeit, dass etwas geschieht. | It's high time something happened. | It is high time that something happens.
+g: Berlin ist berühmt ___ seine Museen. | für / über / von | Berlin is famous for its museums. | berühmt für + accusative.
+g: Wir sind ___ dem Ergebnis zufrieden. | mit / über / von | We're satisfied with the result. | zufrieden mit + dative.
+g: Die Bewohner sind stolz ___ ihr Viertel. | auf / über / an | The residents are proud of their neighbourhood. | stolz auf + accusative.
+g: Die Luft ist schädlich ___ Kinder. | für / an / gegen | The air is harmful to children. | schädlich für.
+g: Wer ist ___ den Müll verantwortlich? | für / über / auf | Who is responsible for the rubbish? | verantwortlich für.
+g: Wenn es hier doch nur ruhiger ___! | wäre / ist / würde | If only it were quieter here! | A wish → wäre.
+g: Die Stadt ist abhängig ___ Tourismus. | vom / am / zum | The city is dependent on tourism. | abhängig von + dative → vom.
+g: Beinahe ___ wir uns verlaufen. | hätten / haben / wären | We almost got lost. | beinahe + Konjunktiv: it didn't happen; verlaufen takes haben.
+k: A tourist asks: "What should I see in two hours?" | An Ihrer Stelle würde ich auf den Markt gehen. / Alles. / Keine Ahnung, schauen Sie ins Internet. | an Ihrer Stelle würde ich = the kindest way to advise.
+h: Adjectives that want a preposition
+t: stolz, neidisch, angewiesen | auf + accusative
+t: zufrieden, einverstanden, vergleichbar | mit + dative
+t: begeistert, abhängig, überzeugt | von + dative
+t: reich, arm, interessiert | an + dative
+t: berühmt, verantwortlich, schädlich | für + accusative
+h: Unreal: four uses
+t: condition | **Wäre** es grüner, **bliebe** ich.
+t: wish | **Hätten** wir doch einen Park!
+t: almost | **Beinahe hätte** ich dich nicht erkannt.
+t: too … for | Es ist zu laut, **als dass** man schlafen **könnte**.
+h: Precise conditions
+t: sofern, vorausgesetzt | provided that
+t: es sei denn | unless
+t: selbst wenn | even if
+t: andernfalls, sonst | otherwise
+d: Die Stadtführung | Tour guide Ferdinand doesn't show the cathedral. He shows a car park.
+> Ferdinand | So, meine Damen und Herren, hier sehen Sie die schönste Sehenswürdigkeit unserer Stadt! | So, ladies and gentlemen, here you see the most beautiful sight in our city!
+> Touristin | Das ist ein Parkplatz. | That's a car park.
+> Ferdinand | Noch! Stellen Sie sich vor, er wäre ein Park. Mit alten Bäumen, Bänken und einem Bach. | For now! Imagine it were a park. With old trees, benches and a stream.
+> Tourist | Und warum ist er es nicht? | And why isn't it?
+> Ferdinand | Weil man 1962 glaubte, die Zukunft gehöre dem Auto. Hätte man damals die Kinder gefragt, sähe es hier anders aus. | Because in 1962 people believed the future belonged to the car. Had they asked the children back then, it would look different here.
+> Touristin | Gab es denn wirklich einen Bach? | Was there really a stream?
+> Ferdinand | Er fließt noch immer. Zwei Meter unter Ihren Füßen, in einem Rohr. Seien Sie mal leise! | It's still flowing. Two metres under your feet, in a pipe. Be quiet for a moment!
+> Tourist | Tatsächlich, ich höre ihn! | Indeed, I can hear it!
+> Ferdinand | Im Herbst stimmen wir darüber ab, ob er wieder ans Licht darf. Vorausgesetzt, es finden sich genug Leute. | In autumn we vote on whether it may come back to the light. Provided enough people can be found.
+> Touristin | Und wo sollen dann die Autos hin? | And where are the cars supposed to go then?
+> Ferdinand | Das fragen alle. Niemand hat 1962 gefragt, wo die Kinder hinsollen. | That's what everyone asks. In 1962 nobody asked where the children were supposed to go.
+> Tourist | Dürfen Touristen auch unterschreiben? | Can tourists sign too?
+> Ferdinand | Leider nicht. Aber Sie dürfen es weitererzählen. | Unfortunately not. But you may pass it on.
+? What is under the car park? | A stream in a pipe / A church / A garage | "Zwei Meter unter Ihren Füßen, in einem Rohr."
+? What will be decided in autumn? | Whether the stream is opened up / Who becomes mayor / Parking prices | "ob er wieder ans Licht darf"
+? What does Ferdinand criticise about 1962? | Nobody thought of the children / There were too many trees / Cars were too slow | "Niemand hat 1962 gefragt, wo die Kinder hinsollen."
+r: Eine Stadt kühlt sich ab | How cities fight the heat.
+> In heißen Nächten sinkt die Temperatur in dicht bebauten Vierteln kaum noch unter zwanzig Grad. Beton speichert die Wärme, Bäume fehlen. | On hot nights the temperature in densely built neighbourhoods hardly drops below twenty degrees. Concrete stores the heat, trees are missing.
+> Besonders gefährdet sind ältere Menschen und Kleinkinder. Selbst wenn wir heute alle Emissionen stoppten, würden die Hitzewellen zunächst weiter zunehmen. | Older people and small children are particularly at risk. Even if we stopped all emissions today, heatwaves would continue to increase at first.
+> Deshalb bauen Städte um. Wien verwandelt Parkplätze in „coole Straßen“ mit Wasserspielen und Schatten. | That's why cities are rebuilding. Vienna is turning parking spaces into "cool streets" with water features and shade.
+> In anderen Orten sollen sogenannte Schwammstädte entstehen: Regenwasser wird gespeichert, statt in der Kanalisation zu verschwinden, und steht den Bäumen in trockenen Wochen zur Verfügung. | Elsewhere so-called sponge cities are to be created: rainwater is stored instead of disappearing into the sewers and is available to the trees in dry weeks.
+> Begrünte Dächer können die Umgebung um mehrere Grad kühlen, sofern sie ausreichend bewässert werden. | Green roofs can cool the surroundings by several degrees, provided they're watered sufficiently.
+> Der Widerstand ist mitunter heftig, denn jeder neue Baum kostet einen halben Parkplatz. | Resistance is sometimes fierce, because every new tree costs half a parking space.
+> „Ein Baum ist die einzige Klimaanlage, die mit den Jahren besser wird“, sagt Stadtplanerin Noemi Kraft. | "A tree is the only air conditioner that gets better over the years," says city planner Noemi Kraft.
+? Why do cities stay hot at night? | Concrete stores heat / There is no wind / People cook | "Beton speichert die Wärme"
+? What is the idea of a sponge city? | Keeping rainwater for the trees / Building on water / Washing the streets | "Regenwasser wird gespeichert"
+? Why are some people against it? | They lose parking spaces / Trees are dirty / It's too cold | "jeder neue Baum kostet einen halben Parkplatz"
+a: Worauf kannst du in einer Stadt auf keinen Fall verzichten? | What could you never do without in a city? | auf / ich | Auf kleine Cafés, in denen man stundenlang sitzen darf. | Little cafés where you can sit for hours.
+a: Was wäre, wenn deine Stadt autofrei wäre? | What if your city were car-free? | dann / es / man / wäre / würde / könnte | Dann könnten die Kinder auf der Straße spielen, und man würde die Vögel hören. | Then children could play in the street and you'd hear the birds.
+a: Worauf bist du in deiner Heimatstadt stolz? | What are you proud of in your home town? | auf / ich bin / stolz / darauf | Ich bin stolz auf die Gastfreundschaft der Leute. | I'm proud of people's hospitality.
+a: Ich habe nur einen Tag in deiner Stadt. Was würdest du mir raten? | I only have one day in your city. What would you advise? | an deiner stelle / ich würde / du solltest / geh / zuerst / fang | An deiner Stelle würde ich früh aufstehen und zum alten Hafen gehen. | In your place I'd get up early and go to the old harbour.
+a: Was ist dir beinahe einmal passiert? | What almost happened to you once? | beinahe / fast / ich wäre / ich hätte | Beinahe wäre ich im falschen Land aus dem Zug gestiegen. | I almost got off the train in the wrong country.
+a: Lebst du lieber in der Großstadt oder auf dem Land? | Do you prefer living in the city or the country? | lieber / großstadt / land / vorausgesetzt / solange / einerseits | Lieber in der Großstadt, vorausgesetzt, es gibt einen Park in der Nähe. | In the city, provided there's a park nearby.
+f: Lead visitors through your city, but not to the famous sights: show its real face. | greet and surprise: … ; the first place: what it is, what it was ; an adjective with a preposition: berühmt für, stolz auf … ; what could be there: Wäre …, … ; what has to change: Es ist höchste Zeit, dass … ; your favourite place for the end | Willkommen! Die Pyramiden? Die sehen Sie morgen. Heute zeige ich Ihnen eine Brücke. Hier treffen sich jeden Abend Verliebte, Angler und Teeverkäufer. Früher fuhr hier eine Straßenbahn. Hätte man sie nicht abgeschafft, stünden wir jetzt nicht im Stau. Die Leute sind stolz auf ihren Fluss, und doch kommt man kaum ans Ufer. Es ist höchste Zeit, dass sich das ändert! Zum Schluss gehen wir aufs Dach meiner Tante. Von dort hören Sie um Mitternacht die ganze Stadt atmen, vorausgesetzt, mein Cousin spielt nicht Trompete. | Welcome! The pyramids? You'll see them tomorrow. Today I'll show you a bridge. Every evening lovers, anglers and tea sellers meet here. There used to be a tram. If it hadn't been abolished, we wouldn't be stuck in traffic now. People are proud of their river, and yet you can hardly get to the bank. It's high time that changed! Finally we'll go up to my aunt's roof. From there you can hear the whole city breathing at midnight, provided my cousin isn't playing the trumpet.
+
+== B2.4
+vt: gesellschaft4 | 1-42
+v: Gegenseitigkeit ; Offenheit ; Vielzahl ; Umfeld
+v+: die Partnerschaft | partnership
+v+: die Fernbeziehung | long-distance relationship
+v+: die Patchworkfamilie | blended family
+v+: das Zusammenleben | living together
+v+: die Kleinfamilie | nuclear family
+v+: die Rollenverteilung | division of roles
+v+: das Verständnis | understanding
+v+: der Kompromiss | compromise
+v+: sich trennen | to separate, to split up
+v+: gleichberechtigt | equal, with equal rights
+s: Er behauptete, er habe nichts davon gewusst. | He claimed he had known nothing about it. | He claimed that he knew nothing of it.
+s: Die Hoffnung auf eine Versöhnung gab sie nie auf. | She never gave up hope of a reconciliation.
+s: Wer liebt, der verzeiht. | Whoever loves forgives. | He who loves forgives. | Those who love forgive.
+s: Sie benimmt sich, als wäre nichts geschehen. | She behaves as if nothing had happened. | She acts as though nothing had happened.
+s: Er ist älter, als ich gedacht hatte. | He's older than I had thought. | He is older than I thought.
+s: Die Sorge um die Kinder verbindet sie bis heute. | Concern for the children connects them to this day.
+s: Über Erziehung sind die beiden geteilter Meinung. | The two are of divided opinion about parenting. | The two of them disagree about raising children.
+s: Eine Fernbeziehung ist nichts für Ungeduldige. | A long-distance relationship isn't for impatient people. | A long-distance relationship is not for the impatient.
+s: Die Frage ließ sich nicht länger vermeiden. | The question could no longer be avoided.
+s: Familie ist, wo man nicht anklopfen muss. | Family is where you don't have to knock.
+g: Sie sagte, sie ___ ihn nicht. (kennen) | kenne / kennt hat / kannst | She said she didn't know him. | Reported speech: er, sie + -e.
+g: Er sagte, er ___ keine Zeit gehabt. | habe / haben / hat er | He said he'd had no time. | Reported, past → habe … gehabt.
+g: Sie meinten, sie ___ bald kommen. | würden / werde / wird | They said they'd come soon. | Plural werden looks normal → take würden.
+g: Die Angst ___ dem Alleinsein ist weit verbreitet. | vor / über / von | The fear of being alone is widespread. | Angst vor + dative.
+g: Der Wunsch ___ Nähe ist menschlich. | nach / auf / für | The desire for closeness is human. | der Wunsch nach.
+g: ___ einmal lügt, dem glaubt man nicht. | Wer / Der / Was | Anyone who lies once isn't believed. | whoever → wer … dem.
+g: Er tut so, als ___ er mein Chef. | wäre / ob / ist | He acts as if he were my boss. | als without ob → verb right behind it.
+g: Je länger wir uns kennen, ___ weniger müssen wir reden. | desto / als / so dass | The longer we know each other, the less we need to talk. | je … desto.
+k: A couple argues in front of you and asks: "Who's right?" | Ich glaube, das müsst ihr unter euch klären. / Ganz klar sie! / Ihr solltet euch trennen. | unter euch klären = sort it out between yourselves.
+h: Reported speech: he says …
+t: ich | er habe, er sei, er könne, er wisse, er müsse
+t: now | Er sagt, er **sei** müde.
+t: past | Er sagt, er **habe** geschlafen, er **sei** gegangen.
+t: future | Er sagt, er **werde** kommen.
+t: plural looks the same? | Sie sagen, sie **hätten** Zeit, sie **kämen** später.
+h: Nouns with their prepositions
+t: auf + accusative | die Hoffnung auf, der Einfluss auf, der Neid auf
+t: vor + dative | die Angst vor, der Respekt vor
+t: nach + dative | der Wunsch nach, die Sehnsucht nach
+t: an + accusative | der Glaube an, die Erinnerung an
+t: zu + dative | die Beziehung zu, die Liebe zu
+h: Whoever
+t: Wer wagt, gewinnt. | Whoever dares wins.
+t: Wem es nicht schmeckt, der muss es nicht essen. | Whoever doesn't like it needn't eat it.
+t: Wen die Götter lieben, der stirbt jung. | Whom the gods love dies young.
+d: Sonntags bei den Hartmanns | A blended family tries to take a family photo.
+> Fotograf | So, bitte alle zusammen! Vater, Mutter, Kinder … wer gehört denn zu wem? | So, everyone together, please! Father, mother, children … who belongs to whom?
+> Katja | Das ist nicht ganz so einfach. Das sind meine zwei, das ist seiner, und die Kleine ist unsere. | It's not quite that simple. These are my two, that one's his, and the little one is ours.
+> Fotograf | Und die Dame dort? | And the lady over there?
+> Katja | Das ist die Ex-Frau meines Mannes. Sie hat den Kuchen mitgebracht. | That's my husband's ex-wife. She brought the cake.
+> Fotograf | Ah. Und Sie … verstehen sich? | Ah. And you … get along?
+> Katja | Besser, als die meisten erwarten. Anfangs hat sie behauptet, ich könne nicht kochen. | Better than most people expect. At first she claimed I couldn't cook.
+> Ines | Ich habe gesagt, du könnest keinen Kuchen backen. Und das ist bewiesen! | I said you couldn't bake cakes. And that's been proven!
+> Katja | Siehst du, sie lügt nie. Das schätze ich an ihr. | You see, she never lies. I appreciate that about her.
+> Jannis | Können wir endlich? Mein Bruder sagt, er müsse aufs Klo. | Can we finally get going? My brother says he needs the loo.
+> Fotograf | Dein Halbbruder? | Your half-brother?
+> Jannis | Wir haben keine halben Sachen. Entweder Bruder oder nicht. | We don't do things by halves. Either he's your brother or he isn't.
+> Fotograf | Gut! Dann rücken bitte alle zusammen. Wer zu wem gehört, lässt sich ohnehin nicht erkennen. | Good! Then please all move closer together. Who belongs to whom can't be told anyway.
+> Katja | Genau so soll es sein. | That's exactly how it should be.
+? Who is Ines? | The husband's ex-wife / Katja's sister / The photographer | "Das ist die Ex-Frau meines Mannes."
+? What does Katja like about her? | Her honesty / Her cooking / Her children | "sie lügt nie. Das schätze ich an ihr."
+? What does Jannis say about his brother? | There are no half-brothers for him / He can't stand him / He's too small | "Wir haben keine halben Sachen."
+r: Sechs Formen von Liebe | Short portraits from a city magazine.
+> Hannelore, 81, und Kurt, 84, haben sich im Pflegeheim kennengelernt. Ihre Kinder fanden, dafür seien sie zu alt. Geheiratet haben sie trotzdem. | Hannelore, 81, and Kurt, 84, met in the care home. Their children thought they were too old for that. They got married anyway.
+> Bo und Linus sehen sich alle drei Wochen, einer lebt in Zürich, der andere in Rostock. „Wir streiten nie über den Abwasch“, sagt Bo. „Dafür ist die Zeit zu schade.“ | Bo and Linus see each other every three weeks, one lives in Zurich, the other in Rostock. "We never argue about the washing-up," says Bo. "Our time is too precious."
+> Maren lebt allein und wird ständig gefragt, wann sie denn endlich jemanden finde. „Ich habe doch jemanden“, sagt sie dann. „Mich.“ | Maren lives alone and is constantly asked when she'll finally find someone. "But I have someone," she says then. "Me."
+> Familie Oyelaran teilt sich ein Haus mit zwei befreundeten Familien: sechs Erwachsene, sieben Kinder, eine Waschmaschine. Wer kocht, der bestimmt die Musik. | The Oyelaran family shares a house with two families they're friends with: six adults, seven children, one washing machine. Whoever cooks chooses the music.
+> Tobias und Silke sind seit vier Jahren geschieden und wohnen noch immer Tür an Tür, der Kinder wegen. „Als Nachbarn sind wir unschlagbar“, meint Silke. | Tobias and Silke have been divorced for four years and still live next door to each other, for the children's sake. "As neighbours we're unbeatable," says Silke.
+> Und Josef, 67, steht jeden Morgen um fünf auf, um mit seinem blinden Hund ans Meer zu gehen. „Er soll wissen, dass es noch da ist.“ | And Josef, 67, gets up at five every morning to go to the sea with his blind dog. "He should know that it's still there."
+> Was sie alle verbindet? Keiner von ihnen wollte sagen, dass es einfach sei. | What connects them all? None of them wanted to say that it was easy.
+? What did Hannelore and Kurt's children think? | They were too old to marry / They should move / They were perfect | "dafür seien sie zu alt"
+? Why do Bo and Linus never argue about washing-up? | Their time together is too precious / They have a machine / They eat out | "Dafür ist die Zeit zu schade."
+? What does nobody in the text claim? | That it's easy / That it's worth it / That they are happy | "Keiner von ihnen wollte sagen, dass es einfach sei."
+a: Was ist das Geheimnis einer guten Beziehung? | What's the secret of a good relationship? | dass / wer / die fähigkeit / man / das | Die Fähigkeit, sich zu entschuldigen, ohne „aber“ zu sagen. | The ability to apologise without saying "but".
+a: Könntest du eine Fernbeziehung führen? | Could you have a long-distance relationship? | ja / nein / ich könnte / solange / vielleicht / nur | Nur für eine begrenzte Zeit, mir fehlt sonst die Nähe. | Only for a limited time, otherwise I miss the closeness.
+a: Was sagen ältere Leute in deinem Land über die Jugend? Gib es wieder. | What do older people in your country say about the young? Report it. | sie sagen / dass / sie / sei / seien / hätten / habe | Sie sagen, die Jugend habe keinen Respekt mehr und hänge nur am Handy. | They say young people have no respect any more and are glued to their phones.
+a: Wie sind die Rollen in deiner Familie verteilt? | How are the roles divided in your family? | mein / meine / bei uns / wir / wer | Bei uns kocht mein Vater, und meine Mutter kümmert sich um die Finanzen. | In our family my father cooks and my mother takes care of the finances.
+a: Was bedeutet Familie für dich? | What does family mean to you? | familie / dass / das / wo / menschen | Familie sind die Menschen, bei denen ich nichts erklären muss. | Family are the people I don't need to explain anything to.
+a: Vervollständige: Wer immer recht haben will, … | Complete: whoever always wants to be right … | der / wer / ist / hat / bleibt | Wer immer recht haben will, der bleibt am Ende allein. | Whoever always wants to be right ends up alone.
+f: Report on a conflict between two people you know, neutrally, like a mediator. | who they are and what connects them ; what A says: Sie sagt, er habe … ; what B says: Er behauptet, sie sei … ; what is behind it: die Angst vor …, der Wunsch nach … ; your suggestion ; a general sentence with wer | Meine Tante und ihr Sohn reden seit Ostern kaum miteinander. Sie sagt, er habe sie beim Umzug im Stich gelassen. Er behauptet, sie habe ihm den Termin gar nicht mitgeteilt. Beide übertreiben vermutlich. Dahinter steckt wohl etwas anderes: bei ihr die Angst vor dem Alleinsein, bei ihm der Wunsch nach Unabhängigkeit. Ich habe vorgeschlagen, dass sie einmal pro Woche zusammen kochen, ohne über den Umzug zu sprechen. Wer gemeinsam Zwiebeln schneidet, der darf wenigstens weinen. | My aunt and her son have hardly spoken since Easter. She says he let her down when she moved. He claims she never told him the date. Both are presumably exaggerating. Something else is probably behind it: with her the fear of being alone, with him the desire for independence. I suggested that they cook together once a week without talking about the move. Those who chop onions together are at least allowed to cry.
+
+== B2.12
+new: Ernährung & Konsum | They say it's healthy | 🥕 | What we eat | judge claims about food and describe a chart | a nutrition expert who doubts every trend
+card: sollen and wollen: what others claim
+e: Haferflocken sollen den Blutdruck senken. | Haferflocken sind angeblich total gesund. | angeblich = supposedly. Your doubt in one word.
+e: Ich verzichte weitgehend auf Zucker. | Zucker? Lass ich weg. | weglassen = leave out. The everyday version of verzichten.
+role: Ernährungsberater mit Humor | You want to live healthier and have read a lot of nonsense online | Ask what is true and agree on three small changes
+trick: soll = the rumour speaks. will = he himself speaks. In both cases I'm not so sure.
+v: nahrhaft ; Nährstoff ; Verdauung ; Übergewichtige ; anbauen ; Dünger ; Überfluss ; preiswert ; Einzelhandel ; skeptisch
+v+: das Lebensmittel | food item
+v+: die Fertigpizza | frozen pizza
+v+: das Fertiggericht | ready meal
+v+: der Zusatzstoff | additive
+v+: das Mindesthaltbarkeitsdatum | best-before date
+v+: haltbar | long-lasting, non-perishable
+v+: verderben | to go off, to spoil
+v+: genießbar | edible
+v+: verschwenden | to waste
+v+: die Verschwendung | waste
+v+: der Vegetarier | vegetarian
+v+: vegan | vegan
+v+: das Eiweiß | protein; egg white
+v+: die Ballaststoffe | dietary fibre
+v+: die Massentierhaltung | factory farming
+v+: der Ökolandbau | organic farming
+v+: angeblich | supposedly
+v+: das Diagramm | chart, diagram
+v+: der Verbrauch | consumption
+v+: der Anstieg | rise
+v+: der Rückgang | decline
+v+: sich verdoppeln | to double
+v+: die Ernährungsgewohnheit | eating habit
+v+: fasten | to fast
+s: Kaffee soll das Leben verlängern. | Coffee is said to prolong life. | Coffee is supposed to extend life.
+s: Er will seit Jahren keinen Zucker gegessen haben. | He claims not to have eaten sugar for years. | He claims he hasn't eaten any sugar for years.
+s: Das Diagramm zeigt den Fleischverbrauch pro Person. | The chart shows meat consumption per person. | The diagram shows the meat consumption per person.
+s: Der Verbrauch ist seit 2010 deutlich zurückgegangen. | Consumption has clearly declined since 2010. | Consumption has fallen significantly since 2010.
+s: Ein Drittel aller Lebensmittel landet im Müll. | A third of all food ends up in the rubbish. | One third of all food ends up in the bin.
+s: So gesund es auch sein mag, es schmeckt mir nicht. | However healthy it may be, I don't like it. | As healthy as it may be, I don't like the taste.
+s: Wenn das auch stimmt, ist es doch übertrieben. | Even if that's true, it's still exaggerated.
+s: Bei falscher Lagerung verdirbt das Gemüse schnell. | If stored incorrectly, vegetables go off quickly. | When stored incorrectly, the vegetables spoil quickly.
+s: Der Joghurt ist seit gestern abgelaufen, aber noch genießbar. | The yoghurt expired yesterday but is still edible. | The yoghurt has been out of date since yesterday but it's still edible.
+s: Ohne Dünger würden die Erträge sinken. | Without fertiliser yields would fall. | Without fertilizer the yields would drop.
+s: Nicht alles, was natürlich ist, ist auch gesund. | Not everything that is natural is also healthy. | Not everything natural is healthy.
+s: Seit sie vegan lebt, kocht die ganze Familie anders. | Since she went vegan the whole family has cooked differently. | Since she's been living vegan the whole family cooks differently.
+s: Die Menge macht das Gift. | The dose makes the poison.
+s: Im Vergleich zum Vorjahr stieg der Anteil um fünf Prozent. | Compared to the previous year the share rose by five percent. | Compared with the previous year, the proportion rose by five percent.
+s: Kaum hatte ich die Diät begonnen, brachte mein Kollege Kuchen mit. | Hardly had I started the diet when my colleague brought cake. | I had hardly started the diet when my colleague brought in a cake.
+s: Man ist, was man isst. | You are what you eat.
+g: Brokkoli ___ gegen Krebs helfen. (people say) | soll / will / darf | Broccoli is said to help against cancer. | Others claim it → soll.
+g: Mein Onkel ___ noch nie krank gewesen sein. (he says so himself) | will / soll / lässt | My uncle claims never to have been ill. | He claims it about himself → will.
+g: Die Diät soll ihm sehr ___ haben. | geholfen / helfen / half | The diet is said to have helped him a lot. | About the past → participle + haben.
+g: Der Verbrauch ist ___ zehn Prozent gesunken. | um / auf / von dem | Consumption fell by ten percent. | by how much → um.
+g: Der Anteil stieg von fünf ___ zwölf Prozent. | auf / um / bis an | The share rose from five to twelve percent. | up to the new number → auf.
+g: ___ langer Lagerung verliert Obst Vitamine. | Bei / Wenn / Obwohl | With long storage fruit loses vitamins. | + noun, if/when → bei.
+g: So teuer Bio auch ___ mag, ich kaufe es. | sein / ist / wäre | However expensive organic may be, I buy it. | so … auch … mag + basic form.
+g: Trotz ___ Warnungen isst er weiter Zucker. (all) | aller / alle / allen | Despite all warnings he keeps eating sugar. | trotz + genitive plural → aller.
+g: Die ___ von Lebensmitteln ist ein Skandal. | Verschwendung / Verschwenden / Verschwendheit | The waste of food is a scandal. | verschwenden → die Verschwendung.
+g: Die Milch ist noch ___. | haltbar / haltlich / haltend | The milk still keeps. | can be kept → -bar.
+g: ___ weniger Fleisch wir essen, desto mehr Fläche bleibt frei. | Je / Umso / Desto | The less meat we eat, the more land stays free. | je … desto.
+g: Ich esse kein Fleisch, es ___ denn, meine Oma kocht. | sei / ist / wäre nicht | I don't eat meat, unless my grandma cooks. | fixed: es sei denn.
+k: Your hosts serve meat. You're vegetarian and they didn't know. | Das sieht toll aus! Ich esse zwar kein Fleisch, aber die Beilagen nehme ich gern. / Wissen Sie, wie Tiere leiden? / Das esse ich nicht. | First praise, then zwar … aber. And next time tell them before.
+h: I didn't say it, they did
+t: others claim | Er **soll** reich sein. | he is said to be rich
+t: he claims it himself | Er **will** reich sein. | he claims to be rich
+t: past | Er **soll** es gewusst **haben**. | he is said to have known
+t: past | Er **will** nichts gesehen **haben**. | he claims to have seen nothing
+h: Describe a chart
+t: what | Das Diagramm zeigt … | die Grafik
+t: up | steigen, zunehmen, sich verdoppeln | der Anstieg
+t: down | sinken, zurückgehen, abnehmen | der Rückgang
+t: by, to | um 10 % | auf 10 %
+n: um is the difference, auf is the result. Surprising: Auffällig ist, dass … At the end: Insgesamt lässt sich feststellen, dass …
+gs: The rumour: sollen | You heard it, but you don't swear by it. Then *sollen* says: people claim this. In English it's is said to, or is supposed to.
+gx: Knoblauch **soll** gesund sein. | Garlic is said to be healthy.
+gx: Sie **soll** in Rom leben. | They say she lives in Rome.
+gq: They say the soup is excellent. | Die Suppe soll ausgezeichnet sein. / Die Suppe will ausgezeichnet sein. / Die Suppe muss ausgezeichnet. | Others say it: *soll*.
+gs: His own claim: wollen | With *wollen*, the person says it about himself. And you hint that you have your doubts.
+gx: Er **will** alles allein gekocht haben. | He claims to have cooked everything alone.
+gx: Sie **will** ihn nicht gesehen haben. | She claims not to have seen him.
+gq: He claims to be a chef. | Er will Koch sein. / Er soll Koch sein. / Er muss Koch sein. | His own claim: *will*.
+gs: What was claimed about the past | For the past, put the participle and *haben* or *sein* at the end.
+gx: Er soll viel **getrunken haben**. | He is said to have drunk a lot.
+gx: Sie will um acht **gegangen sein**. | She claims to have left at eight.
+gq: The king is said to have eaten only eggs. | Der König soll nur Eier gegessen haben. / Der König soll nur Eier essen gehabt. / Der König hat nur Eier essen sollen gehabt. | Participle plus *haben* at the end.
+gr: others say it: **soll**; he says it himself: **will**
+gr: by how much: **um**; up to: **auf**
+d: Wunder aus der Dose | At a market stall. Mrs Petrov is hard to convince.
+> Verkäufer | Kommen Sie näher! Grüntee, Spirulina, Goldwurzel. Ein Löffel am Tag, und Sie fühlen sich wie zwanzig! | Come closer! Green tea, spirulina, golden root. One spoonful a day and you'll feel twenty!
+> Frau Petrov | Mit zwanzig hatte ich ständig Liebeskummer. Was soll das denn bewirken? | At twenty I was constantly lovesick. What is it supposed to do?
+> Verkäufer | Es soll den Stoffwechsel anregen, die Haut straffen und das Gedächtnis verbessern. | It's said to stimulate the metabolism, tighten the skin and improve the memory.
+> Frau Petrov | Soll? Wer sagt das? | Said to? Who says so?
+> Verkäufer | Nun, es gibt Studien. In Übersee. Ein Fischer will damit 110 geworden sein! | Well, there are studies. Overseas. A fisherman claims to have lived to 110 with it!
+> Frau Petrov | Vielleicht lag es am Fisch. Was kostet denn die Dose? | Maybe it was the fish. How much is the tin?
+> Verkäufer | Für Sie nur 49,90 statt 89. | For you just 49.90 instead of 89.
+> Frau Petrov | Zeigen Sie mal her. Zutaten: Brennnessel, Petersilie, Maisstärke, Farbstoff. Das wächst alles in meinem Garten, abgesehen vom Farbstoff. | Let me see. Ingredients: nettle, parsley, corn starch, colouring. All of that grows in my garden, apart from the colouring.
+> Verkäufer | Aber die Wirkung, gnädige Frau! | But the effect, madam!
+> Frau Petrov | Die Wirkung sehe ich: Ihr Portemonnaie wird dicker. Wissen Sie was? Kommen Sie am Samstag zu mir, ich koche Ihnen Brennnesselsuppe. | I can see the effect: your wallet gets fatter. You know what? Come to my place on Saturday, I'll make you nettle soup.
+> Verkäufer | Und die soll gesund sein? | And that's supposed to be healthy?
+> Frau Petrov | Sie soll vor allem schmecken. Und sie kostet nichts. | Above all it's supposed to taste good. And it costs nothing.
+? What does the fisherman claim? | That he lived to 110 thanks to it / That he invented it / That it tastes of fish | "Ein Fischer will damit 110 geworden sein!"
+? What does Mrs Petrov discover on the tin? | Ordinary plants from her garden / Poison / An old date | "Das wächst alles in meinem Garten"
+? What does she offer him? | Nettle soup / 49.90 euros / Parsley | "ich koche Ihnen Brennnesselsuppe"
+r: Was auf unseren Tellern geschieht | An article with numbers. Read it as if you had to present the chart.
+> Noch nie war die Auswahl an Lebensmitteln so groß, und noch nie wussten wir so wenig darüber. | Never has the choice of food been so great, and never have we known so little about it.
+> In Deutschland ist der Fleischverbrauch rückläufig: Lag er vor gut zehn Jahren noch bei über 60 Kilogramm pro Person und Jahr, waren es zuletzt nur noch gut 50. | In Germany meat consumption is declining: while it was still over 60 kilograms per person per year a good ten years ago, it was recently only a good 50.
+> Gleichzeitig hat sich die Produktion von Fleischersatz innerhalb weniger Jahre mehr als verdoppelt. | At the same time the production of meat substitutes has more than doubled within a few years.
+> Auffällig ist, was wir wegwerfen: rund elf Millionen Tonnen Lebensmittel im Jahr, mehr als die Hälfte davon in privaten Haushalten. | What's striking is what we throw away: around eleven million tonnes of food a year, more than half of it in private households.
+> Häufigster Grund soll ein Missverständnis sein: Viele halten das Mindesthaltbarkeitsdatum für ein Verfallsdatum. Dabei heißt es lediglich „mindestens haltbar bis“, nicht „tödlich ab“. | The most common reason is said to be a misunderstanding: many people take the best-before date for an expiry date. Yet it merely says "best before", not "deadly after".
+> Der Rat der Fachleute klingt altmodisch: sehen, riechen, schmecken. Erst danach wegwerfen. | The experts' advice sounds old-fashioned: look, smell, taste. Only then throw it away.
+> So kompliziert Ernährung auch diskutiert wird, die Nase ist noch immer das beste Messgerät. | However complicated the debate about nutrition may be, the nose is still the best measuring instrument.
+? What is happening to meat consumption? | It's going down / It's doubling / It stays the same | "ist der Fleischverbrauch rückläufig"
+? Who throws away most food? | Private households / Restaurants / Farms | "mehr als die Hälfte davon in privaten Haushalten"
+? What do many people misunderstand? | The best-before date / The price / The ingredients | "halten das Mindesthaltbarkeitsdatum für ein Verfallsdatum"
+a: Welches Lebensmittel soll in deinem Land besonders gesund sein? | Which food is said to be especially healthy in your country? | soll / sollen | Schwarzkümmel soll gegen alles helfen, außer gegen den Tod. | Black cumin is said to help against everything except death.
+a: Was hältst du von veganer Ernährung? | What do you think of a vegan diet? | ich / zwar / einerseits / ethisch / für | Ethisch finde ich sie überzeugend, im Alltag fällt sie mir schwer. | Ethically I find it convincing, in everyday life I find it hard.
+a: Wie könnte man Lebensmittelverschwendung verringern? | How could food waste be reduced? | indem / man könnte / man / durch | Indem Supermärkte übrig gebliebene Ware verschenken müssen. | By making supermarkets give away leftover goods.
+a: Wie haben sich die Ernährungsgewohnheiten in deiner Familie verändert? | How have eating habits changed in your family? | früher / heute / meine / wir / inzwischen | Früher aßen wir jeden Tag zusammen, heute isst jeder, wann er Zeit hat. | We used to eat together every day; today everyone eats when they have time.
+a: Auf welches Gericht würdest du nie verzichten, so ungesund es auch sein mag? | Which dish would you never give up, however unhealthy it may be? | auf / ich würde / die / den / das | Auf die frittierten Auberginen meiner Mutter. | My mother's fried aubergines.
+a: Beschreibe: 2010 aßen 2 Prozent vegetarisch, heute sind es 8. | Describe: in 2010 2 percent ate vegetarian, today it's 8. | anteil / gestiegen / zahl / vervierfacht / stieg / zugenommen | Der Anteil der Vegetarier ist von zwei auf acht Prozent gestiegen, er hat sich also vervierfacht. | The share of vegetarians rose from two to eight percent, so it has quadrupled.
+f: Present a chart about eating habits, real or invented, and comment on it. | topic and source ; the main development with numbers: von … auf …, um … ; something surprising: Auffällig ist, dass … ; possible reasons ; a claim you doubt: … soll … ; your conclusion and a question to the audience | Die Grafik zeigt, wie oft Studierende in der Woche selbst kochen. Die Zahlen stammen aus einer Umfrage in unserem Kurs. 2015 kochten sie durchschnittlich viermal pro Woche, heute nur noch zweimal; der Wert hat sich also halbiert. Auffällig ist, dass die Zahl der Kochvideos, die sie ansehen, gleichzeitig stark gestiegen ist. Zeitmangel soll der Hauptgrund sein. So plausibel das auch klingen mag, ich glaube eher an Bequemlichkeit. Insgesamt lässt sich feststellen: Wir schauen lieber zu, als selbst zu schneiden. Wie ist das bei Ihnen? | The chart shows how often a week students cook for themselves. The figures come from a survey in our course. In 2015 they cooked four times a week on average, today only twice; so the figure has halved. What's striking is that the number of cooking videos they watch has risen sharply at the same time. Lack of time is said to be the main reason. However plausible that may sound, I rather believe in laziness. Overall it can be said: we'd rather watch than chop ourselves. What about you?
+
+== B2.7
+vt: wissenschaft4 | 1-44
+v+: die Vorlesung | lecture
+v+: das Semester | semester
+v+: die Hausarbeit | term paper
+v+: die Immatrikulation | enrolment
+v+: das Studienfach | subject (at university)
+v+: die Prüfungsordnung | exam regulations
+v+: das Referat | talk, presentation (at school)
+v+: exmatrikulieren | to remove from the university register
+v+: durchfallen | to fail (an exam)
+s: Der Vortrag war so langweilig, dass einige einschliefen. | The lecture was so boring that some fell asleep. | The talk was so boring that some people fell asleep.
+s: Infolge des Streiks fielen alle Vorlesungen aus. | As a result of the strike all lectures were cancelled.
+s: Sie hielt ein ausgezeichnetes Referat über schwarze Löcher. | She gave an excellent talk on black holes. | She gave an excellent presentation about black holes.
+s: Die Arbeit ist fehlerfrei, aber nicht originell. | The paper is free of mistakes but not original. | The work is error-free but not original.
+s: Der Versuch ist misslungen, folglich müssen wir von vorn beginnen. | The experiment failed, so we have to start over. | The experiment failed, consequently we have to start from the beginning.
+s: Er stellte einen Antrag auf ein Urlaubssemester. | He applied for a semester off. | He submitted an application for a leave semester.
+s: Daraus lässt sich schließen, dass die Theorie stimmt. | From this it can be concluded that the theory is correct. | One can conclude from this that the theory is right.
+s: Das Thema ist zu komplex, als dass man es in fünf Minuten erklären könnte. | The topic is too complex to be explained in five minutes. | The subject is too complex to explain in five minutes.
+s: Bitte fassen Sie sich kurz. | Please be brief. | Please keep it short.
+s: Gibt es dazu unterschiedliche Forschungsmeinungen? | Are there different research opinions on that? | Are there differing scholarly opinions on this?
+g: Er war krank, ___ konnte er die Prüfung nicht schreiben. | folglich / sodass / weil | He was ill, consequently he couldn't take the exam. | Verb right behind it → folglich.
+g: Er war krank, ___ er die Prüfung nicht schreiben konnte. | sodass / folglich / deshalb | He was ill, so that he couldn't take the exam. | Verb at the end → sodass.
+g: Der Versuch ist leider ___lungen. | miss / un / nicht | Unfortunately the experiment failed. | gelingen = succeed, misslingen = fail.
+g: Die Aufgabe ist ___möglich in einer Stunde zu schaffen. | un / miss / in | The task is impossible to manage in an hour. | un- makes the opposite.
+g: Der Text ist inhalts___. (without content) | los / frei / arm an | The text is empty of content. | -los = without.
+g: Die Cafeteria ist rauch___. | frei / los / leer | The cafeteria is smoke-free. | -frei = pleasantly without.
+g: Wir müssen eine Auswahl ___. | treffen / machen an / nehmen | We have to make a selection. | eine Auswahl treffen.
+g: Die Forscher zogen daraus einen ___. | Schluss / Ende / Ergebnis | The researchers drew a conclusion from it. | einen Schluss ziehen.
+k: After your talk someone asks a question you can't answer. | Das ist eine gute Frage. Dem möchte ich nachgehen und mich bei Ihnen melden. / Das gehört nicht hierher. / Weiß ich nicht. | nachgehen = follow it up. Nobody expects you to know everything.
+h: So, therefore: the result
+t: verb at the end | sodass, so … dass
+t: verb next | folglich, infolgedessen, somit, demnach
+t: + noun | infolge des Streiks, infolge von Regen
+t: too … to | zu schwer, als dass man es verstehen könnte
+h: Say no with one syllable
+t: un- | unmöglich, ungenau, unsicher
+t: miss- | misslingen, missverstehen, das Misstrauen
+t: in-, ir-, il- | inkompetent, irrelevant, illegal
+t: -los | arbeitslos, fehlerlos, sinnlos
+t: -frei | zuckerfrei, rauchfrei, fehlerfrei
+h: Give a talk at university
+t: open | Mein heutiges Thema lautet …
+t: structure | Mein Vortrag gliedert sich in drei Teile.
+t: refer | Wie die Abbildung zeigt, …
+t: pass on | Soweit zu … Ich komme nun zu …
+t: close | Damit bin ich am Ende meiner Ausführungen.
+d: Sprechstunde | Student Elias sits in Professor Vogt's office. His term paper lies on the desk.
+> Professorin Vogt | Herr Sander, ich habe Ihre Hausarbeit mit Interesse gelesen. Besonders Seite sieben. | Mr Sander, I read your term paper with interest. Especially page seven.
+> Elias | Das freut mich. Darauf bin ich auch stolz. | I'm glad. I'm proud of that one too.
+> Professorin Vogt | Ich auch. Ich habe sie nämlich geschrieben. 2009. | So am I. Because I wrote it. In 2009.
+> Elias | Oh. | Oh.
+> Professorin Vogt | Haben Sie dafür eine Erklärung? | Do you have an explanation for that?
+> Elias | Ich hatte mir die Stelle notiert und infolge des Zeitdrucks vergessen, die Quelle anzugeben. | I had noted the passage down and, as a result of the time pressure, forgot to give the source.
+> Professorin Vogt | Streng genommen müsste ich Sie durchfallen lassen. Der Rest Ihrer Arbeit ist allerdings bemerkenswert. | Strictly speaking I'd have to fail you. The rest of your paper, however, is remarkable.
+> Elias | Der Rest ist auch wirklich von mir! | The rest really is by me!
+> Professorin Vogt | Das merkt man. Auf Seite zwölf widersprechen Sie mir nämlich. | You can tell. Because on page twelve you contradict me.
+> Elias | Ich wollte nicht unhöflich sein … | I didn't want to be rude …
+> Professorin Vogt | Im Gegenteil! Ihr Einwand ist so schlüssig, dass ich meine These überdenken muss. | On the contrary! Your objection is so conclusive that I have to rethink my thesis.
+> Elias | Heißt das, ich habe bestanden? | Does that mean I've passed?
+> Professorin Vogt | Sie überarbeiten Seite sieben bis Montag. Und danach unterhalten wir uns über eine Stelle als Hilfskraft. | You'll revise page seven by Monday. And then we'll talk about a job as my assistant.
+? What did Elias do wrong? | He copied without naming the source / He handed it in late / He insulted her | "vergessen, die Quelle anzugeben"
+? Why is the professor impressed? | He contradicts her convincingly / He quotes her / He writes neatly | "Ihr Einwand ist so schlüssig"
+? What might he get in the end? | A job as her assistant / A new topic / A scholarship | "eine Stelle als Hilfskraft"
+r: Das Experiment mit der Gummiente | How accidents drive science forward.
+> Wissenschaft gilt als planvoll. Viele ihrer größten Entdeckungen verdankt sie jedoch dem Zufall, folglich auch der Fähigkeit, sich zu wundern. | Science is considered methodical. Yet it owes many of its greatest discoveries to chance, and consequently also to the ability to wonder.
+> 1928 kehrte Alexander Fleming aus dem Urlaub zurück und fand in einer vergessenen Schale Schimmel. Ringsum waren alle Bakterien verschwunden: Das Penicillin war entdeckt. | In 1928 Alexander Fleming returned from holiday and found mould in a forgotten dish. All around it the bacteria had vanished: penicillin had been discovered.
+> 1992 verlor ein Frachter im Pazifik rund 29.000 Badetiere aus Plastik, darunter gelbe Enten. | In 1992 a freighter in the Pacific lost about 29,000 plastic bath toys, among them yellow ducks.
+> Was nach einem Missgeschick klingt, wurde zum Glücksfall für die Meeresforschung. Jahrelang meldeten Strandbesucher, wo Enten angespült wurden. | What sounds like a mishap became a stroke of luck for ocean research. For years beachgoers reported where ducks were washed ashore.
+> Aus den Fundorten ließ sich berechnen, wie schnell und auf welchen Wegen die Strömungen fließen. | From the places they were found it was possible to calculate how fast and by which routes the currents flow.
+> Nicht immer geht es so glimpflich aus. Unzählige misslungene Versuche verschwinden in Schubladen, sodass andere denselben Fehler wiederholen. | It doesn't always turn out so well. Countless failed experiments disappear into drawers, so that others repeat the same mistake.
+> Inzwischen gibt es Zeitschriften, die ausschließlich Fehlschläge veröffentlichen. Ihr Motto: Auch ein Irrtum ist ein Ergebnis. | There are now journals that publish only failures. Their motto: even a mistake is a result.
+? How did Fleming discover penicillin? | By chance, in a forgotten dish / In a planned experiment / On holiday at the sea | "fand in einer vergessenen Schale Schimmel"
+? What did the ducks show? | How ocean currents flow / How plastic breaks / Where ships sink | "wie schnell und auf welchen Wegen die Strömungen fließen"
+? Why should failures be published? | So others don't repeat them / To make fun of them / To earn money | "sodass andere denselben Fehler wiederholen"
+a: Was hast du studiert, oder was würdest du gern studieren? | What did you study, or what would you like to study? | ich habe / ich würde / ich studiere | Ich würde gern Geschichte studieren, obwohl es wenig Stellen gibt. | I'd like to study history although there are few jobs.
+a: Sollte ein Studium kostenlos sein? | Should university be free? | ja / nein / meiner / sonst / bildung | Ja, sonst entscheidet das Geld der Eltern über die Zukunft der Kinder. | Yes, otherwise the parents' money decides the children's future.
+a: Welche Erfindung hat die Welt am stärksten verändert? | Which invention changed the world the most? | die / der / das / weil | Der Buchdruck, weil Wissen dadurch für viele zugänglich wurde. | Printing, because it made knowledge accessible to many.
+a: Wie bereitest du dich auf einen Vortrag vor? | How do you prepare for a talk? | ich / zuerst / indem | Ich spreche ihn dreimal laut, einmal davon vor meiner Katze. | I say it out loud three times, once in front of my cat.
+a: Was ist dir einmal völlig misslungen? | What once failed completely for you? | mir / ich / mein / als | Mir ist einmal ein Kuchen so misslungen, dass der Hund ihn nicht wollte. | A cake of mine once failed so badly that the dog didn't want it.
+a: Könnten Sie das noch einmal genauer erläutern? | Could you explain that in more detail? | gern / natürlich / damit / also / anders / mit anderen | Gern. Mit anderen Worten: Die Stichprobe war zu klein. | Gladly. In other words: the sample was too small.
+f: Give a three-minute talk at university on a topic you know well, including one question from the audience. | name your topic and structure: gliedert sich in … ; part one: the basics ; part two: an experiment, number or example ; the consequence: folglich, sodass … ; close: Damit bin ich am Ende … ; answer a difficult question | Mein heutiges Thema lautet: Warum wir vergessen. Der Vortrag gliedert sich in zwei Teile. Zunächst zur Theorie: Schon im 19. Jahrhundert stellte Hermann Ebbinghaus fest, dass wir nach einem Tag mehr als die Hälfte des Gelernten verlieren. Wiederholt man es jedoch in wachsenden Abständen, bleibt es haften. Damit komme ich zur Praxis. Ich lerne Wörter nach einem, drei und sieben Tagen, sodass ich abends nur zehn Minuten brauche. Damit bin ich am Ende meiner Ausführungen. – Gilt das auch für Musik? – Eine gute Frage. Vermutlich ja, aber dem möchte ich nachgehen. | My topic today is: why we forget. The talk is divided into two parts. First, the theory: as early as the 19th century Hermann Ebbinghaus found that after one day we lose more than half of what we've learned. But if you repeat it at growing intervals, it sticks. That brings me to practice. I study words after one, three and seven days, so that I only need ten minutes in the evening. That brings me to the end of my remarks. – Does that also apply to music? – A good question. Presumably yes, but I'd like to follow that up.
+
+== B2.5
+vt: recht4 | 1-36
+vt: politik4 | 1-24
+v+: der Kundendienst | customer service
+v+: die Mahnung | payment reminder
+v+: die Frist | deadline
+v+: der Anspruch | claim, entitlement
+v+: das Widerrufsrecht | right of withdrawal
+v+: die Beratungsstelle | advice centre
+v+: die Gebühr | fee
+s: Die Rechnung ist innerhalb von 14 Tagen zu begleichen. | The invoice is to be settled within 14 days. | The bill must be paid within 14 days.
+s: Hier wird nicht geraucht! | No smoking here! | There is no smoking here!
+s: Sie haben Anspruch auf eine Erstattung. | You're entitled to a refund. | You are entitled to a refund.
+s: Der Vertrag ist fristgerecht gekündigt worden. | The contract was terminated in due time. | The contract has been terminated on time.
+s: Mir wurde versprochen, dass sich jemand meldet. | I was promised that someone would get in touch. | I was promised somebody would contact me.
+s: Ich behalte mir rechtliche Schritte vor. | I reserve the right to take legal action.
+s: Auf diesen Einwand wurde nicht eingegangen. | This objection was not addressed. | Nobody responded to this objection.
+s: Das Gericht zog mehrere Zeugen zu Rate. | The court consulted several witnesses.
+s: Der Fall ist für die Anwältin lösbar. | The case can be solved by the lawyer. | The case is solvable for the lawyer.
+s: Unwissenheit schützt vor Strafe nicht. | Ignorance does not protect against punishment. | Ignorance of the law is no excuse.
+g: Gestern ___ bis spät verhandelt. (no subject) | wurde / wurden / war es | Negotiations went on until late yesterday. | Nobody named, nothing named → wurde, always singular.
+g: ___ Kunden wurde nicht geholfen. | Den / Die / Der | The customers weren't helped. | helfen + dative: the dative stays in the passive.
+g: Mir ___ gekündigt. | wurde / wurden / wurde ich | I was given notice. | dative stays → mir wurde.
+g: Diese Klausel ist nicht ___. (can't be accepted) | akzeptabel / akzeptierlich / akzeptierend | This clause isn't acceptable. | Foreign verbs: -abel.
+g: Das Formular ist bis Montag ___. | einzureichen / einreichen / zu einreichen | The form is to be handed in by Monday. | ist … zu = must be: ein-zu-reichen.
+g: Ich möchte von meinem Recht Gebrauch ___. | machen / nehmen / tun | I'd like to make use of my right. | Gebrauch machen von.
+g: Das Gericht hat ein Urteil ___. | gefällt / gefallen / gemacht | The court has delivered a verdict. | ein Urteil fällen → gefällt.
+g: Der Schaden ___ sich leicht beheben. | lässt / wird / ist | The damage can easily be repaired. | sich lassen + verb = can be done.
+k: A company sends a reminder for a bill you already paid. | Der Betrag wurde am 3. Mai überwiesen. Den Beleg finden Sie im Anhang. / Lassen Sie mich in Ruhe! / (gar nicht antworten) | Date, fact, proof. Never ignore official letters in Germany!
+h: The passive without a subject
+t: Man arbeitet hier sonntags nicht. | Sonntags **wird** hier nicht **gearbeitet**.
+t: Man half ihm. | Ihm **wurde geholfen**.
+t: Man diskutierte lange. | Es **wurde** lange **diskutiert**.
+n: es only fills seat one. Something else there? Then es goes: Gestern wurde lange diskutiert.
+h: Four ways around the passive
+t: kann gelöst werden | **lässt sich** lösen
+t: kann gelöst werden | **ist** lös**bar**
+t: kann, muss gelöst werden | **ist zu** lösen
+t: wird gelöst | **man** löst es
+h: Fixed phrases for letters
+t: in Anspruch nehmen | make use of
+t: in Kenntnis setzen | inform
+t: zur Verfügung stellen | provide
+t: Widerspruch einlegen | file an objection
+t: eine Frist setzen | set a deadline
+d: Das Kleingedruckte | Mrs Yıldız visits an advice centre with a fat envelope.
+> Berater | Guten Tag, Frau Yıldız. Worum geht es denn? | Hello, Mrs Yıldız. What is it about?
+> Frau Yıldız | Um ein Fitnessstudio. Ich bin vor einem Jahr ausgezogen, und denen wurde rechtzeitig gekündigt. Trotzdem wird weiter abgebucht. | A gym. I moved away a year ago, and they were given notice in time. Still they keep debiting my account.
+> Berater | Haben Sie einen Nachweis, dass die Kündigung angekommen ist? | Do you have proof that the notice arrived?
+> Frau Yıldız | Mir wurde am Telefon gesagt, das sei nicht nötig. | I was told on the phone that wasn't necessary.
+> Berater | Das wird leider gern gesagt. Zeigen Sie mir bitte einmal den Vertrag. | Unfortunately that's what they like to say. Please show me the contract.
+> Frau Yıldız | Hier. Seite vier ist so klein gedruckt, dass sie nicht lesbar ist. | Here. Page four is printed so small that it isn't legible.
+> Berater | Dafür habe ich die hier. Aha: „Die Kündigung ist per Brieftaube einzureichen.“ | That's what I have this for. Aha: "Notice is to be submitted by carrier pigeon."
+> Frau Yıldız | Wie bitte? | I beg your pardon?
+> Berater | Kleiner Scherz. Da steht „per Einschreiben“. Solche Klauseln sind aber inzwischen unzulässig, eine E-Mail genügt. | A little joke. It says "by registered mail". But such clauses are no longer permitted, an e-mail is enough.
+> Frau Yıldız | Eine E-Mail habe ich geschickt! Am zweiten März, hier auf dem Handy. | I did send an e-mail! On 2 March, here on my phone.
+> Berater | Wunderbar. Dann haben Sie Anspruch auf Rückzahlung. Wir setzen ihnen eine Frist von vierzehn Tagen. | Wonderful. Then you're entitled to repayment. We'll set them a deadline of fourteen days.
+> Frau Yıldız | Und wenn nicht reagiert wird? | And if there's no reaction?
+> Berater | Dann schicken wir die Brieftaube. Sie heißt Rechtsanwältin Kern. | Then we'll send the carrier pigeon. Her name is Kern, attorney at law.
+? What is the gym doing wrong? | It keeps taking money / It's closed / It changed the price | "Trotzdem wird weiter abgebucht."
+? What saves Mrs Yıldız? | The e-mail on her phone / A letter / A witness | "Am zweiten März, hier auf dem Handy."
+? What is the next step? | A 14-day deadline / A court case / A new contract | "eine Frist von vierzehn Tagen"
+r: Darf man das? | A lawyer answers readers' questions.
+> Mein Nachbar spielt täglich zwei Stunden Trompete. Muss ich das hinnehmen? – Grundsätzlich ja. Musizieren gehört zum Leben, ist aber auf übliche Zeiten zu beschränken. Ruhezeiten sind einzuhalten. | My neighbour plays the trumpet for two hours every day. Do I have to put up with it? – In principle yes. Making music is part of life but has to be limited to usual times. Quiet hours must be observed.
+> Ich habe im Laden einen Pullover gekauft, der mir zu Hause nicht mehr gefällt. Muss er zurückgenommen werden? – Nein. Ein Widerrufsrecht besteht nur bei Käufen im Internet. Umtausch im Geschäft ist reine Kulanz. | I bought a jumper in a shop which I no longer like at home. Does it have to be taken back? – No. A right of withdrawal exists only for online purchases. Exchange in a shop is pure goodwill.
+> In meinem Arbeitsvertrag steht, über das Gehalt dürfe nicht gesprochen werden. Ist das zulässig? – In der Regel nicht. Solche Klauseln sind meist unwirksam. | My employment contract says that salaries may not be discussed. Is that permitted? – As a rule no. Such clauses are mostly invalid.
+> Mein Sohn, sechs, hat beim Spielen ein Auto zerkratzt. Wer haftet? – Kinder unter sieben gar nicht, und die Eltern nur, wenn sie ihre Aufsichtspflicht verletzt haben. | My son, six, scratched a car while playing. Who is liable? – Children under seven not at all, and the parents only if they neglected their duty of supervision.
+> Trotzdem empfehle ich, beim Besitzer zu klingeln und sich zu entschuldigen. | Still I recommend ringing the owner's bell and apologising.
+> Nicht alles, was rechtlich in Ordnung ist, ist auch anständig. | Not everything that is legally all right is also decent.
+> Die Antworten ersetzen keine Rechtsberatung im Einzelfall. | The answers don't replace legal advice in individual cases.
+? When can you always return something you don't like? | When you bought it online / When you bought it in a shop / Never | "Ein Widerrufsrecht besteht nur bei Käufen im Internet."
+? Who pays for the car if the parents watched properly? | Neither child nor parents / The child / The parents | "Kinder unter sieben gar nicht, und die Eltern nur, wenn …"
+? What does the lawyer advise anyway? | To apologise / To go to court / To move | "sich zu entschuldigen"
+a: Hast du dich schon einmal offiziell beschwert? Mit Erfolg? | Have you ever complained officially? Successfully? | ja / nein / einmal / ich habe / mir wurde / noch nie | Ja, bei der Bahn. Mir wurde die Hälfte des Preises erstattet. | Yes, to the railway. I was refunded half the price.
+a: Welches Gesetz würdest du einführen? | Which law would you introduce? | ich würde / ein gesetz / dass | Ich würde ein Gesetz einführen, das Werbung für Kinder verbietet. | I'd introduce a law banning advertising to children.
+a: Was wird in deinem Land bei Familienfesten gemacht? Benutze das Passiv. | What is done at family celebrations in your country? Use the passive. | wird / werden | Es wird gegessen, getanzt und bis in die Nacht geredet. | There's eating, dancing and talking into the night.
+a: Ihr Widerspruch ist leider zu spät eingegangen. | Unfortunately your objection arrived too late. | ich / laut / der / die frist / können / das | Das kann nicht sein. Ich habe ihn am dritten Mai per Einschreiben geschickt. | That can't be. I sent it on 3 May by registered mail.
+a: Sind Strafen sinnvoll, oder gibt es bessere Wege? | Are punishments useful or are there better ways? | strafen / einerseits / meiner / sinnvoll / ich / kommt | Meiner Ansicht nach ist Wiedergutmachung oft wirksamer als Haft. | In my view making amends is often more effective than prison.
+a: Darf man deiner Meinung nach lügen, um jemanden zu schützen? | In your opinion, may you lie to protect someone? | ja / nein / manchmal / wenn / ich / kommt | Manchmal ja, sofern niemand anderem dadurch geschadet wird. | Sometimes yes, provided nobody else is harmed by it.
+f: Write a formal complaint out loud: a company owes you something. | subject and reference number ; the facts in order, in the passive: … wurde … ; what you were promised: Mir wurde … ; your right: Ich habe Anspruch auf … ; your deadline ; polite but firm ending | Betreff: Flug 482, Buchungsnummer K7M2P. Sehr geehrte Damen und Herren, am 4. Juni wurde der oben genannte Flug ohne Begründung gestrichen. Mir wurde am Schalter mündlich zugesichert, dass sämtliche Kosten übernommen werden. Bis heute wurde auf meine beiden Schreiben nicht reagiert. Nach geltendem Recht habe ich Anspruch auf eine Entschädigung. Ich setze Ihnen hierfür eine Frist bis zum 15. Juli. Sollte bis dahin keine Zahlung eingegangen sein, behalte ich mir rechtliche Schritte vor. Die Belege sind beigefügt. Mit freundlichen Grüßen | Subject: flight 482, booking number K7M2P. Dear Sir or Madam, on 4 June the above-mentioned flight was cancelled without explanation. At the counter I was assured orally that all costs would be covered. To this day there has been no reaction to my two letters. Under applicable law I'm entitled to compensation. I hereby set you a deadline of 15 July. Should no payment have been received by then, I reserve the right to take legal action. The receipts are enclosed. Yours faithfully
+
+== B2.13
+new: Gesundheit & Medizin | Anyone, something, with and without | 🩹 | Body and medicine | talk with doctors in detail and discuss medicine | a doctor who takes her time
+card: irgend-, niemand, mancher: indefinite words
+e: Ich leide seit Längerem unter Schlafstörungen. | Ich schlaf seit Ewigkeiten total schlecht. | seit Ewigkeiten = for ages. For the doctor take the left one.
+e: Es geht mir gesundheitlich wieder besser. | Ich bin wieder fit! ; Ich bin wieder auf den Beinen. | auf den Beinen sein = to be up and about again.
+role: Ärztin in der Sprechstunde | You sleep badly and have headaches | Describe it precisely, ask about the treatment and discuss alternatives
+trick: irgend- is a wildcard: put it in front of wer, was, wo, wann, wie and you don't have to know.
+vt: gesundheit4 | 1-44
+v+: die Behandlung | treatment
+v+: die Nebenwirkung | side effect
+v+: die Naturheilkunde | natural medicine
+v+: die Spritze | injection
+v+: das Placebo | placebo
+v+: der Hausarzt | family doctor
+v+: die Vorsorge | preventive care
+v+: die Schlafstörung | sleep disorder
+v+: heilen | to heal, to cure
+v+: wirksam | effective
+v+: die Einnahme | taking (of medicine)
+v+: abraten von | to advise against
+s: Irgendjemand hat meine Krücken mitgenommen. | Somebody has taken my crutches. | Someone took my crutches.
+s: Ich habe irgendwo gelesen, dass Lachen heilt. | I read somewhere that laughing heals. | I've read somewhere that laughter heals.
+s: Davon würde ich Ihnen dringend abraten. | I'd strongly advise you against that. | I would strongly advise against it.
+s: Wirken die Tabletten nicht, müssen wir die Dosis erhöhen. | If the tablets don't work, we have to increase the dose. | If the pills don't work we'll have to increase the dosage.
+s: Manche schwören auf Naturheilkunde, andere halten nichts davon. | Some swear by natural medicine, others don't think much of it. | Some people swear by natural medicine, others think nothing of it.
+s: Ohne Rezept bekommen Sie das nicht. | You can't get that without a prescription. | You won't get that without a prescription.
+s: Der Ausschlag juckt vor allem nachts. | The rash itches mainly at night. | The rash itches especially at night.
+s: Mit etwas Geduld heilt der Bruch von selbst. | With a little patience the fracture will heal by itself. | With some patience the break heals on its own.
+s: Gegen Viren ist ein Antibiotikum wirkungslos. | An antibiotic is useless against viruses. | Antibiotics are ineffective against viruses.
+s: Ich bin gegen Penicillin allergisch. | I'm allergic to penicillin. | I am allergic to penicillin.
+s: Haben Sie irgendwelche Vorerkrankungen? | Do you have any pre-existing conditions? | Do you have any previous illnesses?
+s: Es gibt nichts, was nicht auch Nebenwirkungen hätte. | There's nothing that doesn't have side effects too. | There is nothing without side effects.
+s: Nach der Operation durfte sie niemanden empfangen. | After the operation she wasn't allowed to see anyone. | After the surgery she was not allowed to receive anybody.
+s: Ein Hausarzt kennt seine Patienten oft besser als sie sich selbst. | A family doctor often knows his patients better than they know themselves.
+s: Ist das bei Ihnen in der Familie schon einmal vorgekommen? | Has that ever occurred in your family? | Has this happened in your family before?
+s: Der Glaube an die Behandlung kann selbst heilen. | Faith in the treatment can itself heal. | Believing in the treatment can itself cure.
+g: Hat ___ ein Pflaster? | irgendjemand / irgendwas / irgendwo | Does anyone have a plaster? | a person → irgendjemand.
+g: Hier riecht es nach ___. | irgendetwas / irgendwer / irgendwohin | It smells of something here. | a thing → irgendetwas.
+g: Ich habe mit ___ darüber gesprochen. (nobody) | niemandem / niemandes / niemanden | I've talked to nobody about it. | mit + dative → niemandem.
+g: Ich kenne hier ___. (nobody) | niemanden / niemandem / niemandes | I know nobody here. | accusative → niemanden.
+g: ___ helfen Tabletten, anderen Tee. (some people) | Manchen / Manche / Mancher | Tablets help some, tea helps others. | helfen + dative plural → Manchen.
+g: Das kann ___ passieren. (anyone) | jedem / jeder / jeden | That can happen to anyone. | passieren + dative → jedem.
+g: ___ regelmäßige Bewegung wird der Rücken nicht besser. | Ohne / Mit / Gegen | Without regular exercise your back won't get better. | ohne + accusative.
+g: Mit ein wenig Ruhe ___ du schnell gesund. | wirst / wurdest / werde | With a little rest you'll get well quickly. | du → wirst.
+g: Ich rate Ihnen ___ einer Operation ab. | von / gegen / vor | I advise you against an operation. | abraten von + dative.
+g: Er leidet ___ Asthma. | an / von / mit | He suffers from asthma. | an einer Krankheit leiden.
+g: Die Tabletten sind vor dem Essen ___. | einzunehmen / einnehmen / zu einnehmen | The tablets are to be taken before meals. | ist … zu: ein-zu-nehmen.
+g: ___ muss es doch eine Lösung geben! (somewhere) | Irgendwo / Irgendwer / Irgendwas | There must be a solution somewhere! | a place → irgendwo.
+k: The doctor suggests an operation. You're unsure. | Gäbe es auch eine andere Möglichkeit? Ich würde gern eine zweite Meinung einholen. / Nein danke, tschüss. / Machen Sie einfach. | eine zweite Meinung is normal in Germany. Nobody is offended.
+h: Somebody, nobody, some
+t: | who does it | accusative | dative
+t: somebody | jemand | jemanden | jemandem
+t: nobody | niemand | niemanden | niemandem
+t: everyone | jeder | jeden | jedem
+t: some (people) | manche | manche | manchen
+h: The wildcard irgend-
+t: irgendjemand, irgendwer | somebody, anybody
+t: irgendetwas, irgendwas | something, anything
+t: irgendwo, irgendwohin, irgendwoher | somewhere, to, from
+t: irgendwann | some time
+t: irgendwie | somehow
+t: irgendein, irgendwelche | some … or other
+h: With and without, as a whole condition
+t: **Wenn** man übt, geht es. | **Mit** Übung geht es.
+t: **Wenn** man nicht übt, geht es nicht. | **Ohne** Übung geht es nicht.
+t: **Wenn** es brennt, … | **Bei** Feuer …
+gs: The wildcard | When you don't know who, what or where, put *irgend* in front. It works with almost every question word.
+gx: **Irgendwer** hat geklingelt. | Someone rang.
+gx: Ich habe es **irgendwo** gesehen. | I saw it somewhere.
+gq: some day, some time | irgendwann / irgendwie / irgendwohin | *wann* asks for the time.
+gs: Somebody and nobody change too | *jemand* and *niemand* take the endings you know from *der*. Accusative EN, dative EM.
+gx: Ich sehe **niemanden**. | I see nobody.
+gx: Ich helfe **jemandem**. | I'm helping somebody.
+gq: I'm talking to somebody. (mit) | Ich spreche mit jemandem. / Ich spreche mit jemanden. / Ich spreche mit jemandes. | *mit* takes the dative: EM.
+gs: A condition in one word | Instead of a long *wenn* sentence you can use *mit*, *ohne* or *bei* and a noun. Short and elegant.
+gx: **Ohne** Brille sehe ich nichts. | If I don't wear glasses, I see nothing.
+gx: **Bei** Fieber bleiben Sie zu Hause. | If you have a fever, stay at home.
+gq: If you have pain, take one tablet. | Bei Schmerzen nehmen Sie eine Tablette. / Ohne Schmerzen nehmen Sie eine Tablette. / Seit Schmerzen nehmen Sie eine Tablette. | If you have: *bei*.
+gr: **irgend-** + question word = some-, any-
+gr: niemand**en** (accusative), niemand**em** (dative)
+d: Irgendwas mit dem Kopf | Mr Brandl has been putting off the doctor for months.
+> Dr. Sayed | Herr Brandl, was führt Sie zu mir? | Mr Brandl, what brings you to me?
+> Herr Brandl | Irgendwas stimmt mit meinem Kopf nicht. Seit Wochen dieser Druck, besonders nachmittags. | Something's wrong with my head. For weeks this pressure, especially in the afternoon.
+> Dr. Sayed | Leiden Sie sonst unter irgendwelchen Beschwerden? | Are you suffering from any other complaints?
+> Herr Brandl | Nein. Na ja, ich schlafe schlecht. Und der Kiefer knackt. Und irgendwie bin ich ständig müde. | No. Well, I sleep badly. And my jaw clicks. And somehow I'm always tired.
+> Dr. Sayed | „Nein“ ist ein schönes Wort. Haben Sie mit jemandem darüber gesprochen? | "No" is a lovely word. Have you talked to anyone about it?
+> Herr Brandl | Mit niemandem. Im Internet stand, es sei entweder Stress oder eine seltene Tropenkrankheit. | To no one. The internet said it was either stress or a rare tropical disease.
+> Dr. Sayed | Waren Sie denn in den Tropen? | Have you been to the tropics, then?
+> Herr Brandl | In Bad Salzuflen. | To Bad Salzuflen.
+> Dr. Sayed | Dann beginnen wir mit dem Stress. Mit großer Wahrscheinlichkeit knirschen Sie nachts mit den Zähnen. | Then let's start with the stress. In all probability you grind your teeth at night.
+> Herr Brandl | Und dafür brauche ich Tabletten? | And I need tablets for that?
+> Dr. Sayed | Davon würde ich zunächst abraten. Eine Schiene vom Zahnarzt, und abends eine Stunde ohne Bildschirm. Ohne diese Stunde hilft auch die Schiene nicht. | I'd advise against that for now. A splint from the dentist, and an hour without a screen in the evening. Without that hour the splint won't help either.
+> Herr Brandl | Eine ganze Stunde? Was soll ich da machen? | A whole hour? What am I supposed to do?
+> Dr. Sayed | Irgendetwas, was Sie mit zwölf gern gemacht haben. | Something you liked doing when you were twelve.
+> Herr Brandl | Da habe ich Modellflugzeuge gebaut … Meine Frau wird begeistert sein. | I used to build model aeroplanes … My wife will be thrilled.
+? What does the doctor suspect? | He grinds his teeth at night / A tropical disease / A flu | "knirschen Sie nachts mit den Zähnen"
+? What does she recommend instead of tablets? | A splint and an hour without a screen / More sleep and coffee / A trip | "Eine Schiene … eine Stunde ohne Bildschirm"
+? What will Mr Brandl probably do in the evening? | Build model aeroplanes / Watch TV / Go for a run | "Da habe ich Modellflugzeuge gebaut"
+r: Die Kraft der leeren Pille | Why something works although there's nothing in it.
+> Zwei Patientinnen haben die gleichen Kopfschmerzen und bekommen die gleiche Tablette. Nur steckt in einer davon kein Wirkstoff. Nach einer Stunde geht es beiden besser. | Two patients have the same headache and get the same tablet. Only one of them contains no active ingredient. After an hour both feel better.
+> Das Phänomen heißt Placeboeffekt, und es ist keine Einbildung: Das Gehirn schüttet messbar körpereigene Schmerzmittel aus. | The phenomenon is called the placebo effect, and it's not imaginary: the brain measurably releases the body's own painkillers.
+> Große Pillen wirken stärker als kleine, teure besser als billige, und eine Spritze schlägt sie alle. | Big pills work better than small ones, expensive ones better than cheap ones, and an injection beats them all.
+> Noch erstaunlicher: Manchen hilft das Scheinmedikament sogar dann, wenn man ihnen offen sagt, dass nichts darin ist. | Even more astonishing: the sham drug even helps some people when they're openly told there's nothing in it.
+> Entscheidend ist offenbar die Zuwendung. Wem ein Arzt zuhört, dem geht es nachweislich schneller besser. | What matters is apparently attention. People whose doctor listens to them demonstrably get better faster.
+> Es gibt allerdings auch das Gegenteil. Wer den Beipackzettel gründlich liest, bekommt häufiger die Nebenwirkungen, die darin stehen. | But there's also the opposite. People who read the package leaflet thoroughly more often get the side effects listed in it.
+> Gegen Krebs oder einen Beinbruch hilft kein Placebo. Aber ohne Vertrauen hilft auch die beste Medizin nur halb. | No placebo helps against cancer or a broken leg. But without trust even the best medicine only half works.
+? What happens in the brain? | It releases its own painkillers / It falls asleep / Nothing | "schüttet messbar körpereigene Schmerzmittel aus"
+? What works best according to the text? | An injection / A small pill / A cheap pill | "eine Spritze schlägt sie alle"
+? What can happen when you read the leaflet? | You get the side effects / You get well faster / You fall asleep | "bekommt häufiger die Nebenwirkungen"
+a: Was führt Sie zu mir? | What brings you to me? | ich habe / ich leide / seit / mir / irgendetwas / mein | Ich leide seit drei Wochen unter starken Kopfschmerzen, vor allem morgens. | I've been suffering from severe headaches for three weeks, mainly in the morning.
+a: Nehmen Sie regelmäßig irgendwelche Medikamente? | Do you take any medication regularly? | ja / nein / keine / nur / gegen | Nur im Frühling etwas gegen Heuschnupfen. | Only something against hay fever in spring.
+a: Was hältst du von Naturheilkunde? | What do you think of natural medicine? | ich / manches / zwar / bei / viel / wenig / nichts | Bei einer Erkältung viel, bei einer Lungenentzündung nichts. | For a cold a lot, for pneumonia nothing.
+a: Welches Hausmittel hat deine Familie gegen alles? | Which home remedy does your family have for everything? | meine / honig / tee / zwiebel / mit / bei uns / wir | Meine Oma schwört auf heiße Zitrone mit Honig und Ingwer. | My grandma swears by hot lemon with honey and ginger.
+a: Was würdest du tun, wenn dein Arzt dir nicht zuhört? | What would you do if your doctor didn't listen to you? | ich würde / dann | Ich würde es offen ansprechen und mir notfalls eine andere Praxis suchen. | I'd bring it up openly and if necessary look for another practice.
+a: Ohne was kannst du nicht gesund bleiben? | What can't you stay healthy without? | ohne | Ohne Schlaf und ohne meine Freunde. | Without sleep and without my friends.
+f: Play a long consultation with a doctor: you have had a problem for weeks. Play both people. | describe it precisely: where, since when, when it's worse ; answer about medicines and family ; the doctor's guess: Mit großer Wahrscheinlichkeit … ; ask about side effects and alternatives ; the doctor advises against something: Davon rate ich ab ; what you agree on | Was führt Sie zu mir? – Seit etwa fünf Wochen habe ich nach dem Essen Magenschmerzen, vor allem abends. – Nehmen Sie irgendwelche Medikamente? – Nur gelegentlich Schmerzmittel gegen Migräne. – Auf nüchternen Magen? – Ja, meistens. – Dann dürfte das die Ursache sein. Davon rate ich dringend ab. – Gibt es eine Alternative ohne starke Nebenwirkungen? – Ja, und zusätzlich sollten Sie regelmäßig essen. Ohne Frühstück geht es nicht. – Und wenn es nicht besser wird? – Dann machen wir in zwei Wochen eine Magenspiegelung. – Einverstanden. Könnten Sie mir das bitte aufschreiben? | What brings you to me? – For about five weeks I've had stomach pains after eating, mainly in the evening. – Are you taking any medication? – Only occasionally painkillers for migraine. – On an empty stomach? – Yes, mostly. – Then that's probably the cause. I strongly advise against it. – Is there an alternative without strong side effects? – Yes, and you should also eat regularly. It won't work without breakfast. – And if it doesn't get better? – Then we'll do a gastroscopy in two weeks. – Agreed. Could you write that down for me, please?
+
+== B2.9
+vt: kunst4 | 1-60
+v+: die Handlung | plot
+v+: der Roman | novel
+v+: die Verfilmung | film adaptation
+v+: das Zitat | quotation
+v+: der Schriftsteller | writer
+v+: die Erzählung | story, tale
+v+: fesselnd | gripping
+v+: das Happy End | happy ending
+s: Der Roman handelt von einer Frau, die niemandem traut. | The novel is about a woman who trusts nobody. | The novel is about a woman who doesn't trust anyone.
+s: Die Handlung ist schnell erzählt. | The plot is quickly told.
+s: Gestört hat mich lediglich das vorhersehbare Ende. | The only thing that bothered me was the predictable ending.
+s: Was mir besonders gefiel, war die Sprache. | What I particularly liked was the language. | What I especially liked was the language.
+s: Das Werk gilt als Meilenstein der modernen Kunst. | The work is considered a milestone of modern art. | The work is regarded as a milestone in modern art.
+s: Ohne Vorkenntnisse versteht man das Stück kaum. | Without prior knowledge you can hardly understand the play.
+s: Man kann das Bild auf verschiedene Weise deuten. | The picture can be interpreted in various ways. | You can interpret the picture in different ways.
+s: Kafka wollte, dass man seine Manuskripte verbrennt. | Kafka wanted his manuscripts to be burned. | Kafka wanted people to burn his manuscripts.
+s: Dieses Buch kann ich nur jedem ans Herz legen. | I can only warmly recommend this book to everyone. | I can wholeheartedly recommend this book to everyone.
+s: Auf der Bühne war es so still, dass man eine Nadel hätte fallen hören. | It was so quiet on stage that you could have heard a pin drop.
+g: Der Film basiert ___ einer wahren Geschichte. | auf / an / von | The film is based on a true story. | basieren auf + dative.
+g: Worum ___ es in dem Buch? | geht / handelt / spielt | What is the book about? | es geht um.
+g: Das Buch ___ von einem Dieb. | handelt / geht / erzählt um | The book is about a thief. | handeln von.
+g: Die Geschichte ___ in Wien um 1900. | spielt / steht / handelt | The story is set in Vienna around 1900. | spielen = be set in.
+g: Was mich störte, ___ die Länge. | war / waren es / wurde | What bothered me was the length. | The was-sentence is seat one → war.
+g: Er gilt ___ bester Dichter seiner Zeit. | als / für / wie | He is considered the best poet of his time. | gelten als.
+g: Selten ___ ich so gelacht. | habe / ich habe / bin | I've rarely laughed so much. | Selten takes seat one, then the verb.
+g: Im Vergleich ___ Buch enttäuscht der Film. | zum / mit / als | Compared with the book the film disappoints. | im Vergleich zu → zum.
+k: A friend asks about a play you found terrible. He's in it. | Mutig, was ihr da gemacht habt! Über den Schluss müssen wir reden. / Furchtbar! / Ich bin eingeschlafen. | Mutig! is what Germans say when they need time to think.
+h: Talk about a book or film
+t: title and kind | „…“ ist ein Roman von …
+t: place, time | Die Geschichte spielt in …
+t: plot | Es geht um … / Im Mittelpunkt steht …
+t: praise | Besonders gelungen ist …
+t: criticism | Weniger überzeugend fand ich …
+t: verdict | Ich kann das Buch nur empfehlen. / Muss man nicht gelesen haben.
+h: Casual or formal?
+t: to get | kriegen | erhalten
+t: to understand | kapieren | nachvollziehen
+t: to look at | angucken | betrachten
+t: to begin | losgehen | beginnen
+t: boring | öde | wenig fesselnd
+t: a lot of | jede Menge | zahlreiche
+h: Put it first to make it loud
+t: normal | Ich habe das nie gesagt.
+t: loud | **Nie** habe ich das gesagt!
+t: louder | **Was ich nie gesagt habe, ist** das.
+d: Kunst oder Kabelrolle? | In a museum of modern art, in front of a grey box.
+> Herr Lipp | Was soll das sein? | What's that supposed to be?
+> Frau Lipp | Pst, Gerhard! „Ohne Titel, 2019“. Ich finde, es strahlt etwas Einsames aus. | Shh, Gerhard! "Untitled, 2019". I think it radiates something lonely.
+> Herr Lipp | Es strahlt etwas Graues aus. | It radiates something grey.
+> Frau Lipp | Man muss es deuten! Die Kiste steht für unsere Gesellschaft. Verschlossen, kalt, mit einer kleinen Öffnung für die Hoffnung. | You have to interpret it! The box stands for our society. Closed, cold, with a small opening for hope.
+> Herr Lipp | Die Öffnung hat ein Kabel. | The opening has a cable.
+> Student | Entschuldigen Sie, ich habe zufällig mitgehört. Ihre Interpretation ist brillant! Darf ich das in meiner Seminararbeit zitieren? | Excuse me, I happened to overhear. Your interpretation is brilliant! May I quote that in my term paper?
+> Frau Lipp | Selbstverständlich, junger Mann. Siehst du, Gerhard? | Of course, young man. You see, Gerhard?
+> Techniker | Vorsicht bitte! Ich müsste mal an die Kiste. | Careful, please! I need to get at the box.
+> Frau Lipp | Sie dürfen das Werk doch nicht anfassen! | But you mustn't touch the work!
+> Techniker | Das ist der Sicherungskasten, gnädige Frau. Das Werk hängt da drüben. | That's the fuse box, madam. The work is hanging over there.
+> Herr Lipp | Nie habe ich mich in einem Museum so gut unterhalten. | Never have I been so well entertained in a museum.
+> Student | Die Interpretation nehme ich trotzdem. | I'll take the interpretation anyway.
+? What is the grey box really? | A fuse box / A work of art / A suitcase | "Das ist der Sicherungskasten"
+? What does the student want to do? | Quote Mrs Lipp / Buy the box / Call a guard | "Darf ich das in meiner Seminararbeit zitieren?"
+? How does Mr Lipp feel in the end? | Well entertained / Bored / Angry | "Nie habe ich mich in einem Museum so gut unterhalten."
+r: Die Frau, die Bücher verlieh | A short story.
+> Im Hof unseres Hauses wohnte Fräulein Aust, und Fräulein Aust besaß zweitausend Bücher. Wer eines leihen wollte, musste etwas dalassen: keinen Ausweis, kein Geld, sondern eine Geschichte. | In the courtyard of our building lived Miss Aust, and Miss Aust owned two thousand books. Anyone who wanted to borrow one had to leave something: no ID, no money, but a story.
+> Ich war neun und hatte nichts erlebt. Also log ich. Ich erzählte, mein Vater sei Seiltänzer. | I was nine and had experienced nothing. So I lied. I said my father was a tightrope walker.
+> Sie hörte aufmerksam zu, schrieb alles in ein blaues Heft und gab mir „Die Schatzinsel“. | She listened attentively, wrote everything in a blue notebook and gave me "Treasure Island".
+> Jahrelang trug ich Lügen in den Hof und Bücher hinaus. Mit vierzehn gestand ich ihr alles. | For years I carried lies into the courtyard and books out of it. At fourteen I confessed everything to her.
+> Fräulein Aust lachte. „Dein Vater verkauft Versicherungen, er hat mir selbst eine verkauft. Was glaubst du, warum ich mitgeschrieben habe?“ | Miss Aust laughed. "Your father sells insurance, he sold me some himself. Why do you think I wrote it all down?"
+> Als sie starb, hinterließ sie mir das Heft. Auf der ersten Seite stand: „Gesammelte Werke eines Lügners, der Schriftsteller werden wird.“ | When she died she left me the notebook. On the first page it said: "Collected works of a liar who will become a writer."
+> Dies ist mein siebter Roman. Der Seiltänzer kommt darin vor. | This is my seventh novel. The tightrope walker appears in it.
+? What did you have to pay for a book? | A story / Money / Your ID | "sondern eine Geschichte"
+? Did Miss Aust know the truth? | Yes, from the beginning / No, never / Only after his confession | "er hat mir selbst eine verkauft"
+? What became of the boy? | A writer / A tightrope walker / An insurance man | "Dies ist mein siebter Roman."
+a: Welches Buch oder welcher Film hat dich geprägt? | Which book or film shaped you? | der film / das buch / ein / mich / es geht | „Der kleine Prinz“. Es geht um einen Jungen, der die Erwachsenen nicht versteht. | "The Little Prince". It's about a boy who doesn't understand grown-ups.
+a: Worum geht es in deiner Lieblingsserie? | What is your favourite series about? | es geht / um / sie spielt / sie handelt / im mittelpunkt | Im Mittelpunkt steht eine Familie, die ein Geheimnis hat. | At the centre is a family with a secret.
+a: Ist ein Film je besser als das Buch? | Is a film ever better than the book? | ja / nein / selten / manchmal / im vergleich | Selten. Im Kopf habe ich immer die besseren Schauspieler. | Rarely. In my head I always have the better actors.
+a: Ist das Kunst, oder kann das weg? Was ist für dich Kunst? | Is it art or can it go? What is art to you? | kunst / für mich / wenn / was / dass | Für mich ist Kunst das, was mich am nächsten Tag noch beschäftigt. | For me art is what still occupies me the next day.
+a: Welche Geschichte erzählt man Kindern in deinem Land? | What story do people tell children in your country? | die / von / es / eine / man | Die von Goha, der seinen Esel sucht, während er auf ihm sitzt. | The one about Goha, who looks for his donkey while sitting on it.
+a: Sag es lauter: Ich habe nie so etwas Schönes gesehen. | Say it louder: I've never seen anything so beautiful. | nie habe / noch nie habe / nie zuvor | Noch nie habe ich so etwas Schönes gesehen! | Never have I seen anything so beautiful!
+f: Review a book, film or series for the radio: make people want it, or warn them. | title, author, kind ; where and when it's set: spielt in … ; the plot, without the ending ; what is well done: Besonders gelungen … ; what is weak: Was mich störte, war … ; your verdict in one strong sentence | „Der Jakubijân-Bau“ heißt der Roman, den ich Ihnen heute vorstelle, geschrieben von dem Zahnarzt Alaa al-Aswani. Die Geschichte spielt in einem einzigen Haus in Kairo: unten die Reichen, auf dem Dach die Armen. Im Mittelpunkt stehen Menschen, die alle etwas verbergen. Besonders gelungen ist, wie der Autor mit wenigen Sätzen ein ganzes Leben zeichnet. Was mich störte, war mitunter der grausame Ton. Doch selten habe ich eine Stadt so genau beschrieben gesehen. Wer verstehen will, wie viele Welten in ein Treppenhaus passen, sollte dieses Buch lesen. | "The Yacoubian Building" is the novel I'm presenting today, written by the dentist Alaa al-Aswany. The story is set in a single building in Cairo: the rich below, the poor on the roof. At the centre are people who all have something to hide. Particularly successful is how the author sketches a whole life in a few sentences. What bothered me was the sometimes cruel tone. Yet rarely have I seen a city described so precisely. Anyone who wants to understand how many worlds fit into one stairwell should read this book.
+
+== B2.10
+vt: alltag4 | 1-46
+v: den Faden verlieren ; im Stich lassen ; auf dem Laufenden halten ; ins Schwarze treffen ; Bescheid wissen
+v+: die Mundart | dialect
+v+: das Hochdeutsch | standard German
+v+: der Akzent | accent
+v+: die Redensart | saying
+v+: das Sprichwort | proverb
+v+: einheitlich | uniform, consistent
+v+: mehrsprachig | multilingual
+v+: das Vorurteil | prejudice
+s: Während man im Norden schweigt, redet man im Rheinland gern. | While people are silent in the north, people in the Rhineland like talking. | Whereas people in the north are quiet, people in the Rhineland like to talk.
+s: Im Gegensatz zu meinem Bruder spreche ich keinen Dialekt. | Unlike my brother I don't speak a dialect. | In contrast to my brother, I don't speak dialect.
+s: Ich verstehe nur Bahnhof. | It's all Greek to me. | I don't understand a thing.
+s: Die in der Schweiz gesprochene Sprache klingt für viele fremd. | The language spoken in Switzerland sounds foreign to many.
+s: Reden wir nicht länger um den heißen Brei herum! | Let's stop beating about the bush! | Let's stop beating around the bush!
+s: Das Gesagte lässt sich nicht zurücknehmen. | What has been said can't be taken back. | What was said cannot be taken back.
+s: Man lernt nie aus. | You never stop learning. | You live and learn.
+s: Jetzt geht es um die Wurst! | Now it's all or nothing! | Now it's crunch time!
+s: Ich wollte nur mal kurz Hallo sagen. | I just wanted to say hello quickly. | I just wanted to say a quick hello.
+s: Wer hätte gedacht, dass ich einmal auf Deutsch träume? | Who would have thought that I'd dream in German one day? | Who would have thought I would dream in German some day?
+g: Der Süden ist katholisch, der Norden ___ evangelisch. | hingegen / obwohl / sodass | The south is Catholic, the north on the other hand Protestant. | Contrast inside the sentence → hingegen.
+g: Im Gegensatz ___ Berlin ist München teuer. | zu / mit / von | Unlike Berlin, Munich is expensive. | im Gegensatz zu + dative.
+g: Alle ___ bekommen eine E-Mail. (everyone affected) | Betroffenen / Betroffener / Betreffen | Everyone affected gets an e-mail. | Participle as a noun: alle + -en.
+g: Der ___ hat immer recht. (travelling person) | Reisende / Reisender / Gereiste | The traveller is always right. | der + reisend + e.
+g: Die Geburts___ ist um acht. (party) | tagsfeier / tagfeier / tagesfeier | The birthday party is at eight. | Linking -s-: der Geburtstag + s + Feier.
+g: Ich warte auf die Arbeits___. (permit) | erlaubnis / serlaubnis / lauben | I'm waiting for the work permit. | Arbeit always takes -s-: Arbeitserlaubnis.
+g: Die von allen ___ Entscheidung kam endlich. (awaited) | erwartete / erwartende / erwartet | The decision awaited by all finally came. | Done by others → participle + e.
+g: Er hat mal wieder den ___ verloren. (train of thought) | Faden / Zug / Draht | He's lost his thread once again. | den Faden verlieren.
+k: A Bavarian talks to you and you understand nothing. | Entschuldigung, könnten Sie das bitte auf Hochdeutsch sagen? / Sprechen Sie Deutsch? / Hä? | Hochdeutsch is the magic word. Everybody can switch.
+h: One thing and its opposite
+t: verb at the end | **Während** er redet, schweigt sie.
+t: inside the sentence | Er redet, sie **hingegen** schweigt.
+t: inside the sentence | Er redet, sie **dagegen** schweigt.
+t: + noun | **Im Gegensatz zu** ihm schweigt sie.
+h: Say hello, from north to south
+t: Hamburg | Moin!
+t: Köln | Tach! Tschö!
+t: Berlin | Tach! Na, allet jut?
+t: Bayern, Österreich | Servus! Grüß Gott! Griaß di!
+t: Schweiz | Grüezi! Salü!
+h: One thing, many names
+t: bread roll | Brötchen, Semmel, Schrippe, Weck
+t: butcher | Metzger, Fleischer, Schlachter
+t: Saturday | Samstag, Sonnabend
+t: potato | Kartoffel, Erdapfel
+t: January | Januar, Jänner (Austria)
+h: The little glue -s-
+t: always after | -ung, -heit, -keit, -schaft, -tum | die Wohnung**s**tür, die Freiheit**s**liebe
+t: often | Arbeit, Geburt, Liebe | der Arbeit**s**platz, der Liebe**s**brief
+t: never after | most short die words | die Stadtmauer, die Nachtschicht
+d: Das Brötchenproblem | A bakery in Munich. Hauke comes from Hamburg, Frau Huber from Giesing.
+> Hauke | Moin! | Moin!
+> Frau Huber | Grüß Gott! Es ist fünf Uhr nachmittags, junger Mann. | Grüß Gott! It's five in the afternoon, young man.
+> Hauke | Moin sagt man den ganzen Tag. Ich hätte gern vier Brötchen. | You say "Moin" all day long. I'd like four bread rolls.
+> Frau Huber | Was für Dinger? | Four what?
+> Hauke | Brötchen. Klein, rund, da vorne. | Rolls. Small, round, over there.
+> Frau Huber | Ach, Semmeln! Warum sagen S’ das nicht gleich? | Oh, Semmeln! Why don't you say so right away?
+> Hauke | Habe ich doch. Und einen Berliner, bitte. | I did. And a Berliner, please.
+> Frau Huber | Mit Menschen handeln wir hier nicht. | We don't trade in people here.
+> Hauke | Das da, mit Marmelade drin! | That one there, with jam in it!
+> Frau Huber | Ein Krapfen! Mei, ihr da oben habt's es auch nicht leicht. Sonst noch was? | A Krapfen! Goodness, you up there don't have it easy either. Anything else?
+> Hauke | Wissen Sie was? Sie bringen mir jeden Tag ein Wort bei, und ich kaufe jeden Tag vier Semmeln. | You know what? You teach me one word a day, and I buy four Semmeln every day.
+> Frau Huber | Passt! Morgen lernen wir „Oachkatzlschwoaf“. | Deal! Tomorrow we'll learn "Oachkatzlschwoaf".
+> Hauke | Und was heißt das? | And what does that mean?
+> Frau Huber | Schwanz vom Eichhörnchen. Brauchen tut man's nie, aber danach gehören Sie dazu. | Squirrel's tail. You never need it, but after that you belong.
+? What is a "Semmel"? | A bread roll / A jam doughnut / A squirrel | "Ach, Semmeln!"
+? What deal do they make? | A word a day for four rolls a day / Free doughnuts / German lessons for money | "Sie bringen mir jeden Tag ein Wort bei"
+? Why should Hauke learn the squirrel word? | To belong / To buy one / To say hello | "danach gehören Sie dazu"
+r: Warum Deutsch nicht gleich Deutsch ist | The last text of the course. You can read this now.
+> Wer glaubt, in Deutschland, Österreich und der Schweiz werde eine einheitliche Sprache gesprochen, der hat noch nie in Basel einen Kaffee bestellt. | Anyone who believes that one uniform language is spoken in Germany, Austria and Switzerland has never ordered a coffee in Basel.
+> Jahrhundertelang bestand das deutschsprachige Gebiet aus Hunderten kleiner Staaten, und jeder Berg, jeder Fluss trennte eine Mundart von der nächsten. | For centuries the German-speaking area consisted of hundreds of small states, and every mountain, every river separated one dialect from the next.
+> Erst Luthers im 16. Jahrhundert erschienene Bibelübersetzung verbreitete eine Sprache, die man in Nord und Süd verstand. | Only Luther's Bible translation, published in the 16th century, spread a language that was understood in north and south.
+> Während der Dialekt in Norddeutschland vielerorts verschwunden ist, gilt er in der Schweiz als selbstverständlich, vom Bauern bis zur Professorin. | While dialect has disappeared in many places in northern Germany, in Switzerland it is taken for granted, from farmer to professor.
+> Inzwischen verändern die Zugewanderten die Sprache mit. „Yalla“ und „Habibi“ versteht in Berlin jedes Schulkind. | Meanwhile newcomers are helping to change the language. Every schoolchild in Berlin understands "Yalla" and "Habibi".
+> Sprachpfleger schimpfen darüber. Dabei hat das Deutsche schon immer genommen, was ihm gefiel: das Fenster aus dem Lateinischen, das Büro aus dem Französischen, den Zucker aus dem Arabischen. | Language purists grumble about it. Yet German has always taken what it liked: the window from Latin, the office from French, sugar from Arabic.
+> Eine Sprache gehört nicht denen, die in ihr geboren wurden, sondern allen, die sie sprechen. Also auch Ihnen. | A language doesn't belong to those who were born into it but to all who speak it. So it belongs to you too.
+? Why are there so many dialects? | There were many small states for centuries / Because of Luther / Because of tourists | "aus Hunderten kleiner Staaten"
+? Where does the word "Zucker" come from? | Arabic / Latin / French | "den Zucker aus dem Arabischen"
+? Who does a language belong to? | Everyone who speaks it / Native speakers / Professors | "sondern allen, die sie sprechen"
+a: Welche Redensart gefällt dir am besten? Erkläre sie. | Which saying do you like best? Explain it. | das heißt / bedeutet / sagt man / wenn / „ / mir | „Ich verstehe nur Bahnhof.“ Das sagt man, wenn man gar nichts versteht. | "I only understand train station." You say that when you understand nothing at all.
+a: Was ist in deiner Sprache anders als im Deutschen? | What's different in your language compared with German? | während / im gegensatz / bei uns / hingegen / dagegen / in meiner | Im Gegensatz zum Deutschen schreibt man bei uns von rechts nach links. | Unlike German, we write from right to left.
+a: In welcher Sprache zählst du, schimpfst du und träumst du? | In which language do you count, swear and dream? | ich / auf / in | Ich zähle auf Arabisch, schimpfe auf Englisch und träume inzwischen manchmal auf Deutsch. | I count in Arabic, swear in English and by now sometimes dream in German.
+a: Kriegste dit hin? | (Berlin) Can you manage that? | klar / ja / nein / kein problem / logo / kriege / hilfe / schon | Klar, das kriege ich schon hin! | Sure, I'll manage it!
+a: Welches Vorurteil über Deutsche stimmt, und welches nicht? | Which prejudice about Germans is true and which isn't? | dass / stimmt / sie / pünktlich / humor | Dass sie Regeln lieben, stimmt oft. Dass sie keinen Humor haben, hingegen nicht. | That they love rules is often true. That they have no sense of humour, on the other hand, isn't.
+a: Was rätst du jemandem, der heute mit Deutsch anfängt? | What do you advise someone starting German today? | ich / sprich / hab / man / fang / lern / mach / keine | Sprich vom ersten Tag an laut, und hab keine Angst vor Fehlern. | Speak out loud from day one and don't be afraid of mistakes.
+f: The very last talk: give a speech at your own B2 party. In German, of course. | greet your guests and thank someone ; your first day with German: a funny memory ; the hardest moment: Beinahe hätte ich … ; what the language has given you ; a contrast between then and now: Während ich damals …, … ; your next goal and a toast | Liebe Freunde, danke, dass ihr gekommen seid! Mein erster deutscher Satz lautete: „Ich bin ein Apfel.“ Ich wollte eigentlich einen kaufen. Beinahe hätte ich beim Dativ aufgegeben, und ohne euch hätte ich es auch getan. Diese Sprache hat mir nicht nur ein Zeugnis, sondern auch Freunde geschenkt. Während ich damals vor jedem Telefonat eine Stunde lang geübt habe, rufe ich heute einfach an und verliere höchstens mal den Faden. Mein nächstes Ziel: ein ganzes Fußballspiel auf Bairisch verstehen. Man lernt nie aus! Erhebt eure Gläser: auf die Fehler, denn sie haben mich hierhergebracht. Prost! | Dear friends, thank you for coming! My first German sentence was: "I am an apple." I actually wanted to buy one. I almost gave up at the dative, and without you I would have. This language has given me not only a certificate but also friends. While back then I practised for an hour before every phone call, today I just call and at most lose my thread. My next goal: to understand a whole football match in Bavarian. You never stop learning! Raise your glasses: to the mistakes, because they brought me here. Cheers!

@@ -20,14 +20,14 @@ LEAD=["Auf Deutsch sagt man: ","Das Wort heißt: ","Und jetzt noch einmal: ","Sp
 x=[t for t in T if not (OUT/f"{t['key']}.mp3").exists()]; n0=len(x); print(n0,"to retry",flush=True)
 for r in range(rounds):
     best={}
-    for b in batches(sorted(x,key=lambda t:len(t["text"])),24):
+    for b in by_length(sorted(x,key=lambda t:len(t["text"]))):
         lead=[LEAD[r%4] if len(t["text"])<16 else "" for t in b]
         ws=waves(m,tokens_batch(m,[l+say_text(t["text"]) for l,t in zip(lead,b)],cfg=[0.2,0.5,0.35][r%3],temp=0.6 if r<8 else 0.75,seed=9000+r))
         cand=[]
         for t,l,w in zip(b,lead,ws):
-            seg=segments(w,gap=0.13 if l else 0.2)[:10]; L=len(key(t["text"])); ok=lambda d: L/24-0.1<=d<=L/6+0.9
+            seg=segments(w,gap=0.13 if l else 0.2)[:16]; L=len(key(t["text"])); ok=lambda d: L/24-0.1<=d<=L/6+0.9
             for i in (range(1,len(seg)) if l else range(min(1,len(seg)))):
-                for j in range(i,min(len(seg),i+(2 if l else 9))):
+                for j in range(i,min(len(seg),i+(2 if l else 16))):
                     if ok(seg[j][1]-seg[i][0]): cand.append((t,w[max(0,int((seg[i][0]-0.05)*24000)):int((seg[j][1]+0.13)*24000)]))
         for cb in batches(cand,24):
             for (t,w),(h,p) in zip(cb,ear.hear([c[1] for c in cb],limit=12+max(len(c[0]["text"]) for c in cb)//2)):

@@ -1,14 +1,15 @@
 # Bravolingo
 
-My personal German teacher as a phone app, A1 to B2: 62 units and a bank of about
-6,500 words. The interface is in English. A1 follows the topic order of *Menschen*.
+My personal German teacher as a phone app, A1 to B2: 85 course lessons and a bank of about
+6,500 words. The interface is in English. A1 to B1 follow the topic order of
+*Menschen*, B2 follows *Sicher!*.
 All lessons are original.
 
 - **Home:** today's plan, one big button for the next step
-- **Course:** picture units, from the rule to the test. Every A1 lesson is a full course
+- **Course:** picture units, from the rule to the test. Every lesson is a full course
   lesson with 14 steps or so: all topic words in packs, a conversation to listen to, a
   text to read, questions you answer about yourself and a talk at the end
-- **Grammar:** 62 guided lessons. One idea at a time, examples, a quick check, then
+- **Grammar:** 85 guided lessons. One idea at a time, examples, a quick check, then
   the rules to say from memory
 - **Talk:** spoken or typed sessions with an AI partner that corrects you and tells
   you at the end if you were okay. Needs your own Claude API key

@@ -52,14 +52,21 @@ todo=[t for t in T if not (OUT/f"{t['key']}.mp3").exists() and fail.get(t["key"]
 print(f"{len(T)} texts, {len(todo)} to record",flush=True)
 m=load_voice(); ear=Ear(); pool=ThreadPoolExecutor(4); done=0; ds=0.0
 def batches(x,n): return [x[i:i+n] for i in range(0,len(x),n)]
+def by_length(x,room=1400):
+    """Sorted texts in batches that fit the graphics memory: long sentences in smaller ones"""
+    out=[]
+    for t in x:
+        if out and len(out[-1])<24 and (len(out[-1])+1)*max(len(t["text"]),len(out[-1][-1]["text"]))<=room: out[-1].append(t)
+        else: out.append([t])
+    return out
 def attempt(ts,round):
     """best checked take per key"""
     ts=sorted(ts,key=lambda t:len(t["text"])); best={}
-    for b in batches(ts,24):
+    for b in by_length(ts):
         tk=tokens_batch(m,[say_text(t["text"]) for t in b],cfg=0.2 if round%2==0 else 0.35,temp=0.6 if round<4 else 0.75,seed=1000*round+len(b[0]["text"])+sum(map(ord,b[0]["key"])))
         cand=[]
         for t,w in zip(b,waves(m,tk)):
-            seg=segments(w,gap=0.13 if len(t["text"])<25 else 0.2)[:8]
+            seg=segments(w,gap=0.13 if len(t["text"])<25 else 0.2)[:16]
             if not seg: continue
             st=[0]+([1] if len(seg)>1 and seg[0][1]-seg[0][0]<0.35 else [])
             for i in st:
@@ -69,7 +76,7 @@ def attempt(ts,round):
         for cb in batches(cand,24):
             for (t,w,d),(txt,pde) in zip(cb,ear.hear([c[1] for c in cb],limit=10+max(len(c[0]["text"]) for c in cb)//2)):
                 e=dist(t["text"],txt); L=len(t["text"])
-                if e>(0.0 if L<25 or round<2 else 0.05): continue
+                if e>(0.0 if L<25 else 0.05 if round>1 else 0.02 if L>=80 else 0.0): continue
                 if L>=20 and pde<0.8: continue
                 sc=e*10+(1-pde)*(1 if L>=12 else 0.2)+d*0.05   # exact, German, no tail
                 if t["key"] not in best or sc<best[t["key"]][0]: best[t["key"]]=(sc,w)
