@@ -141,7 +141,7 @@ s: Ich hätte gern ein Zimmer mit Blick auf den See. | I'd like a room with a vi
 s: Wir haben eine kleine Insel mit weißem Sand gefunden. | We found a small island with white sand.
 s: Meine Kinder möchten unbedingt in den Zoo. | My children absolutely want to go to the zoo. | My kids really want to go to the zoo.
 s: Haben Sie schon gebucht? | Have you already booked? | Have you booked yet?
-g: Das ist ein ___ Strand. | schöner / schöne / schönes | That's a beautiful beach. | der Strand → ein schöner: the -er comes from der.
+g: Hier war früher ein ___ Hafen. | kleiner / kleine / kleines | There used to be a small harbour here. | der Hafen → ein kleiner: the -er comes from der.
 g: Wir haben eine ___ Wanderung gemacht. | lange / langen / langer | We went on a long hike. | die Wanderung → -e.
 g: Ich suche ein ___ Zelt. | kleines / kleiner / kleine | I'm looking for a small tent. | das Zelt → -es.
 g: Sie hat einen ___ Rucksack gekauft. | großen / großer / großes | She bought a big rucksack. | She bought it: einen → -en.
@@ -203,7 +203,7 @@ s: Eine Tüte Chips und zwei Flaschen Saft, bitte. | A bag of crisps and two bot
 s: Ist das Brot von heute frisch? | Is today's bread fresh?
 s: Wie viel wiegt das Stück? | How much does the piece weigh?
 s: Kann ich mit Karte zahlen? | Can I pay by card? | Can I pay with a card?
-g: Ich nehme den ___ Käse. | frischen / frische / frischer | I'll take the fresh cheese. | den → -en.
+g: Ich probiere den ___ Schinken. | frischen / frische / frischer | I'll try the fresh ham. | den → -en.
 g: Die ___ Tomaten sind reif. | roten / rote / roter | The red tomatoes are ripe. | die (plural) → -en.
 g: Das ___ Brot ist von gestern. | dunkle / dunkles / dunklen | The dark bread is from yesterday. | das → -e.
 g: Ich möchte 200 ___ Schinken. | Gramm / Gramms / Grammen | I'd like 200 grams of ham. | Gramm, Kilo, Liter never change. And no "of"!

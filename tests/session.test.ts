@@ -133,3 +133,14 @@ describe("session runtime", () => {
     expect(st.total).toBe(echt.filter((e) => e.kind !== "echtCard").length);
   });
 });
+
+describe("no lesson repeats itself", () => {
+  const twice = (a: string[]) => a.filter((x, i) => a.indexOf(x) !== i);
+  for (const l of lektionen)
+    it(l.id, () => {
+      expect(twice(l.gaps.map((g) => g.text))).toEqual([]);
+      expect(twice(l.sentences.map((s) => s.de))).toEqual([]);
+      expect(twice(l.vocab.map((v) => v[0]))).toEqual([]);
+      for (const g of l.gaps) expect(twice(g.options)).toEqual([]);
+    });
+});

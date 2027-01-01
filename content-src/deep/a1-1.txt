@@ -290,7 +290,7 @@ s: Mein Opa ist achtundsiebzig Jahre alt. | My grandpa is seventy-eight years ol
 s: Was macht dein Onkel beruflich? | What does your uncle do for a living? | What does your uncle do for work?
 s: Unsere Stadt hat dreihunderttausend Einwohner. | Our city has three hundred thousand inhabitants. | Our city has 300,000 inhabitants.
 g: Das ist ___ Oma. | meine / mein / meinen | That is my grandma. | die Oma → meine.
-g: Das sind ___ Eltern. | meine / mein / meinen | Those are my parents. | Plural → meine.
+g: Hier wohnen ___ Großeltern. | meine / mein / meinen | My grandparents live here. | Plural → meine.
 g: Wie heißt ___ Bruder? | dein / deine / deinen | What is your brother's name? | der Bruder → dein.
 g: ___ ihr Englisch? | Sprecht / Sprichst / Sprechen | Do you all speak English? | ihr keeps the e: ihr sprecht. Only du and er change to i.
 g: Mein Vater ___ drei Sprachen. | spricht / sprecht / sprichst | My father speaks three languages. | er / sie: e → i: spricht.
@@ -657,7 +657,7 @@ g: Ich ___ gut schwimmen. | kann / könne / kannt | I can swim well. | ich kann:
 g: ___ ihr Schach spielen? | Könnt / Können / Kannst | Can you all play chess? | ihr → könnt.
 g: Meine Eltern ___ sehr gut tanzen. | können / kann / könnt | My parents can dance very well. | they → können.
 g: Kannst du heute ___? | kochen / kochst / gekocht | Can you cook today? | After können, the second verb is in the basic form, at the end.
-g: Ich spiele ___ Fußball. | gern / gut gern / lieb | I like playing football. | verb + gern = like doing it.
+g: Ich höre ___ Musik. | gern / gut gern / lieb | I like listening to music. | verb + gern = like doing it.
 g: Ich mag Tee, aber ich trinke ___ Kaffee. | lieber / gern / am liebsten | I like tea, but I prefer coffee. | lieber = rather, comparing two.
 g: Er ___ gern Bücher. | liest / lest / lese | He likes reading books. | lesen: e → ie: du liest, er liest.
 g: Sie ___ am Wochenende Freunde. | trifft / trefft / treffe | She meets friends at the weekend. | treffen: e → i: er / sie trifft.
@@ -840,7 +840,7 @@ s: Er isst gern Fisch mit Kartoffeln. | He likes eating fish with potatoes. | He
 s: Zum Abendessen möchten wir Pizza essen. | We'd like to eat pizza for dinner. | For dinner we would like to eat pizza. | For dinner we'd like to eat pizza.
 s: Trinkst du den Kaffee mit Milch und Zucker? | Do you drink your coffee with milk and sugar? | Do you take your coffee with milk and sugar?
 s: Die Suppe ist zu salzig und nicht mehr heiß. | The soup is too salty and not hot any more. | The soup is too salty and no longer hot.
-g: Was ___ du trinken? | möchtest / möchte / magst | What would you like to drink? | du möchtest = polite "would you like".
+g: ___ du einen Kaffee trinken? | Möchtest / Möchte / Möchten | Would you like to drink a coffee? | du möchtest = polite "would you like".
 g: ___ du Fisch? | Magst / Mögst / Mag | Do you like fish? | mögen: ich mag, du magst, er mag.
 g: Er ___ kein Bier. | mag / mögt / möge | He doesn't like beer. | er mag: no ending, like kann.
 g: Wir ___ gern Suppe. | essen / isst / esst | We like eating soup. | wir → full verb.
@@ -943,7 +943,7 @@ g: Der Zug fährt um neun ___. | ab / an / aus | The train leaves at nine. | abf
 g: Wir kommen um elf in Hamburg ___. | an / ab / ein | We arrive in Hamburg at eleven. | ankommen = arrive.
 g: ___ Sie bitte hier aus! | Steigen / Aussteigen / Steigt | Please get off here! | The front part goes to the end: steigen … aus.
 g: Wo ___ wir um? | steigen / umsteigen / steigt | Where do we change trains? | umsteigen splits: steigen … um.
-g: Ich ___ dich heute Abend an. | rufe / anrufe / ruft | I'll call you this evening. | anrufen: ich rufe … an.
+g: Ich ___ meine Mutter am Sonntag an. | rufe / anrufe / ruft | I'll call my mother on Sunday. | anrufen: ich rufe … an.
 g: Kannst du mich ___? | abholen / holen ab / holst ab | Can you pick me up? | With können the verb is back together: abholen.
 g: Wir fahren mit ___ Bus. | dem / der / den | We go by bus. | mit + der Bus → mit dem Bus.
 g: Fährst du mit ___ U-Bahn? | der / dem / die | Do you go by underground? | mit + die U-Bahn → mit der U-Bahn.
@@ -1038,7 +1038,7 @@ s: Ich habe nur einen Kaffee getrunken. | I only drank a coffee. | I only had a 
 s: Sie hat eine E-Mail an den Chef geschrieben. | She wrote an e-mail to the boss. | She has written an email to the boss. | She wrote an email to the boss.
 s: Hast du mit deiner Mutter gesprochen? | Did you talk to your mother? | Have you spoken with your mother? | Did you speak with your mother? | Have you talked to your mother?
 s: Ich habe den Bus genommen. | I took the bus.
-g: Ich habe gestern lange ___. | gearbeitet / gearbeit / arbeitet | I worked for a long time yesterday. | arbeit- ends in t, so -et: gearbeitet.
+g: Sie hat am Samstag ___. | gearbeitet / gearbeit / arbeitet | She worked on Saturday. | arbeit- ends in t, so -et: gearbeitet.
 g: Was ___ du heute gemacht? | hast / bist / habst | What did you do today? | machen → haben. du hast.
 g: Wir haben Pizza ___. | gegessen / geesst / geessen | We ate pizza. | essen → gegessen, with an extra g.
 g: Er hat einen Tee ___. | getrunken / getrinkt / getrinken | He drank a tea. | trinken → getrunken.
