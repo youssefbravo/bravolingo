@@ -76,7 +76,7 @@ def attempt(ts,round):
     return best
 for group in batches(todo,96):
     left=group
-    for r in range(6):
+    for r in range(3):  # what is left goes to retry.py
         if not left or time.time()-t0>A.seconds: break
         got=attempt(left,r+(fail.get(left[0]["key"],0)))
         jobs=[(k,m.watermarker.apply_watermark(w,sample_rate=24000)) for k,(_,w) in got.items()]
@@ -84,6 +84,6 @@ for group in batches(todo,96):
         left=[t for t in left if t["key"] not in got]
         print(f"{time.time()-t0:.0f}s done {done}/{len(todo)} ({ds/60:.0f} min audio), round {r}: {len(got)} ok, {len(left)} left {[t['text'][:30] for t in left[:5]]}",flush=True)
     if time.time()-t0>A.seconds: break
-    for t in left: fail[t["key"]]=fail.get(t["key"],0)+6
+    for t in left: fail[t["key"]]=fail.get(t["key"],0)+8
     json.dump(fail,open(FAIL,"w"))
 print("paused" if time.time()-t0>A.seconds else "finished",flush=True)

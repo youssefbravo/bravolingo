@@ -2,7 +2,14 @@
    src/content/deep.json, added to the unit of the same id.   Run: npm run deep
      == id
      v: word ; word            topic words, looked up in the word bank
-     vt: theme                 every word of a word-bank topic, except those already listed
+     vt: theme | 1-40          words of a word-bank topic, most frequent first, except those already listed
+   The order of the lessons here is the order of the course. A lesson that isn't in
+   content-src/units at all starts with:
+     new: German title | topic | picture | English name | You can ... | who you talk to
+     card: title of the grammar card
+     e: textbook | real ; real | note
+     role: who | scene | goal
+     trick: memory hook         (gs/gx/gq steps and gr rules are its grammar lesson)
      v+: German | English      words the bank doesn't have
      s: German | English | more accepted English ...
      g: gap ___ | right / wrong / wrong | English | reason
@@ -54,19 +61,29 @@ for (const file of readdirSync(SRC).filter((f) => f.endsWith(".txt")).sort()) {
       u = out[id] = { vocab: [], sentences: [], gaps: [], picks: [], parts: [], steps: [], rules: [], asks: [] };
       return;
     }
-    const m = /^(v\+|vt|v|s|g|k|h|t|p|n|gs|gx|gq|gr|d|r|a|f|num|>|\?):?\s+(.*)$/.exec(line);
+    const m = /^(new|card|role|trick|e|v\+|vt|v|s|g|k|h|t|p|n|gs|gx|gq|gr|d|r|a|f|num|>|\?):?\s+(.*)$/.exec(line);
     if (!m) return bad("can't read");
     const [, tag, text] = m, c = cells(text);
     const need = (n) => (c.length < n || c.slice(0, n).some((x) => !x) ? (bad(`needs ${n} parts`), false) : true);
-    if (tag === "v") for (const q of text.split(";").map((x) => x.trim()).filter(Boolean)) {
+    if (tag === "new") need(6) && (u.unit = { title: c[0], topic: c[1], pic: c[2], name: c[3], can: c[4], partner: c[5], level: level.toUpperCase(), echt: [], roleplay: null, card: "", trick: "" });
+    else if (["card", "role", "trick", "e"].includes(tag) && !u.unit) bad("only for a new lesson");
+    else if (tag === "card" || tag === "trick") u.unit[tag] = text;
+    else if (tag === "role") need(3) && (u.unit.roleplay = { who: c[0], scene: c[1], goal: c[2] });
+    else if (tag === "e") need(3) && u.unit.echt.push({ book: c[0], real: c[1].split(" ; ").map((x) => x.trim()), note: c[2] });
+    else if (tag === "v") for (const q of text.split(";").map((x) => x.trim()).filter(Boolean)) {
       const w = word(q, level);
       if (w) u.vocab.push(w); else errors.push(`${at}: not in the bank: ${q}`);
     }
     else if (tag === "vt") {
-      const ws = LEVELS.flatMap((l) => bank[l]).filter((w) => w.theme === text);
+      const [from, to] = (c[1] ?? "1-999").split("-").map(Number);
+      const ws = LEVELS.flatMap((l) => bank[l]).filter((w) => w.theme === c[0]).sort((x, y) => x.r - y.r).slice(from - 1, to);
       if (!ws.length) bad("no such topic");
-      const have = new Set(u.vocab.map((v) => v[0]));
-      for (const w of ws) if (!have.has(label(w)) && !have.has(w.de)) u.vocab.push([label(w), w.en]);
+      // Synonyms stay in the word bank: here they would make two right answers.
+      const have = new Set(u.vocab.flatMap((v) => [v[0], `=${v[1].toLowerCase()}`]));
+      for (const w of ws) if (!have.has(label(w)) && !have.has(w.de) && !have.has(`=${w.en.toLowerCase()}`) && w.en.length < 40) {
+        u.vocab.push([label(w), w.en]);
+        have.add(`=${w.en.toLowerCase()}`);
+      }
     }
     else if (tag === "v+") need(2) && u.vocab.push([c[0], c[1]]);
     else if (tag === "s") need(2) && u.sentences.push({ de: c[0], en: c[1], alt: c.slice(2) });
@@ -91,7 +108,8 @@ for (const file of readdirSync(SRC).filter((f) => f.endsWith(".txt")).sort()) {
 /* Every lesson has to be a full one. */
 const norm = (s) => ` ${s.toLowerCase().replace(/[^\p{L}\d ]/gu, " ").replace(/\s+/g, " ").trim()} `;
 for (const [id, u] of Object.entries(out)) {
-  const min = { vocab: 28, sentences: 10, gaps: 8, asks: 6 };
+  const min = u.unit ? { vocab: 28, sentences: 16, gaps: 12, asks: 6, steps: 3, rules: 2, picks: 1, parts: 1 } : { vocab: 28, sentences: 10, gaps: 8, asks: 6 };
+  if (u.unit && (u.unit.echt.length < 2 || !u.unit.roleplay || !u.unit.card || !u.unit.trick)) errors.push(`${id}: e, role, card or trick is missing`);
   for (const [k, n] of Object.entries(min)) if (u[k].length < n) errors.push(`${id}: ${k} ${u[k].length} < ${n}`);
   for (const k of ["dialog", "read"]) if (!u[k] || u[k].lines.length < 6 || u[k].questions.length < 3) errors.push(`${id}: ${k} is missing or too short`);
   if (!u.talk) errors.push(`${id}: no final talk`);

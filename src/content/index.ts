@@ -6,11 +6,11 @@ import l1 from "./l1";
 import l2 from "./l2";
 import l3 from "./l3";
 import units from "./units.json";
-import { deepen } from "./deep";
+import { deepen, inCourseOrder, newUnits } from "./deep";
 
 const first = [l1, l2, l3].map((l, i) => ({ ...l, level: "A1.1" as const, label: `Lektion ${i + 1}` }));
 
-export const lektionen: Lektion[] = [...first, ...(units as unknown as Lektion[])].map(deepen);
+export const lektionen: Lektion[] = inCourseOrder([...first, ...(units as unknown as Lektion[]), ...newUnits]).map(deepen);
 
 export const LEVELS: { id: Level; name: string; bank: BankLevel }[] = [
   { id: "A1.1", name: "First steps", bank: "a1" },

@@ -1,5 +1,7 @@
 /* Plain English names and pictures for units and word topics.
    [picture, English title, what you can do afterwards] */
+import { deep } from "./deep";
+
 export interface UnitName { pic: string; en: string; can: string }
 
 const U: Record<string, [string, string, string]> = {
@@ -69,6 +71,8 @@ const U: Record<string, [string, string, string]> = {
 
 export const unitName = (l: { id: string; title: string; topic: string }): UnitName => {
   const n = U[l.id];
+  const d = deep[l.id]?.unit;
+  if (d) return { pic: d.pic, en: d.name, can: d.can };
   return n ? { pic: n[0], en: n[1], can: n[2] } : { pic: "📘", en: l.title, can: l.topic };
 };
 
@@ -112,4 +116,4 @@ const PARTNERS: Record<string, string> = {
   "B2.1": "a debate partner on the radio", "B2.2": "a colleague over coffee", "B2.3": "a friend", "B2.4": "a social worker", "B2.5": "a local politician",
   "B2.6": "your boss", "B2.7": "an IT support person", "B2.8": "your sceptical uncle", "B2.9": "a museum guide", "B2.10": "a Berlin pub landlord",
 };
-export const partnerName = (id: string, fallback: string) => PARTNERS[id] ?? fallback;
+export const partnerName = (id: string, fallback: string) => PARTNERS[id] ?? deep[id]?.unit?.partner ?? fallback;

@@ -216,7 +216,11 @@ export function buildStation(l: Lektion, kind: StationKind, seed = Date.now(), p
     case "read": {
       const st = l[kind];
       if (!st) return [];
-      const own = shuffle(range(st.lines.length).filter((i) => { const n = st.lines[i].de.split(" ").length; return n > 2 && n < 13; }), rand);
+      const words = (i: number) => st.lines[i].de.split(" ").length;
+      const long = range(st.lines.length).filter((i) => words(i) > 2).sort((x, y) => words(x) - words(y));
+      const short = long.filter((i) => words(i) < 13);
+      // Texts at higher levels have few short lines: then the shortest ones are said out loud.
+      const own = shuffle(short.length > 3 ? short : long.slice(0, 4), rand);
       return [
         { kind: "story", key: `${kind}:${l.id}`, lektion: l.id, story: st, listen: kind === "dialog" },
         ...st.questions.map((q, i): Exercise => ({
